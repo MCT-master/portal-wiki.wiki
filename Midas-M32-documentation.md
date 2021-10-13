@@ -5,40 +5,6 @@ Jakob Høydal, Arvid Falch, Kristian Wentzel, Joseph Clemente
 # Introduction
 The Midas M32 is one of the most popular entry-level digital audio mixers. It can do a broad spectrum of functions. Some are useful and others are less functional for the MCT-student’s daily use. In this guide, the most basic functions for understanding a digital mixer-workflow are covered, so you will be prepared to understand how to work with the mixer.  Some in-depth functions will also be covered, to make your workflow easier, or to learn more about what you can do with the mixer. 
 
-# Table of Contents
-### 1. Basic mixer operations
-    1.1 Layers
-    1.2 Select-button
-    1.3 Linking channels
-    1.4 Show Control
-    1.5 Channel assignments and naming
-    1.6 Channel processing 
-        1.6.1 Config/preamp
-        1.6.2 Gate
-        1.6.3 Dynamics
-        1.6.4 Equalizer
-        1.6.5 Bus Send
-        1.6.6 Main Bus
-    1.7 DCA Groups and busses
-        1.7.1 Buses
-        1.7.2 DCA Groups
-        1.7.3 Groups 
-### 2. FX uses 
-    2.1 Inserts
-    2.2 Delay/Reverb/etc.
-### 3. Aux/Send/Receive 
-    3.1 FX processing 
-    3.2 Aux assignments
-    3.3 Headphone output/mix
-### 4. Routing 
-### 5. Connection and controlling the mixer from outside sources
-    5.1 Remote Control
-    5.2 DAW Control
-### 6. Special features/ Cool things to know
-    6.1 Talkback
-    6.2 Function buttons
-### 7. Conclusion / Troubleshooting 
-
 # 1. Basic mixer operations
 
 A digital mixer is quite different from an analog mixer, but still it’s also similar to how an analog mixer is constructed. This part of the guide covers how to operate a digital mixer, and how the basic functions of a digital mixer works. 
@@ -84,11 +50,9 @@ Once you press the button, you will receive a warning (shown below), and after y
 ## 1.4 Show Control
 Maybe the most useful function in a digital mixer is the ability to recall and store shows. This means that all your settings, faders and so on will be saved so it can be recalled. On the M32, this is quite easy since it has its own dedicated buttons for it. Under the Talkback function on the right side of the mixer, we have Show Control. If you hit View, a screen will show. Here you can load and save scenes from the mixers local memory, or from a USB drive. The USB comes in handy when you want to take a show to a different mixer. Remember: Do not overwrite shows that are custom for the mixer. There are plenty of available slots to save your file. 
 
-
-////FIGURE 1.4\\\\
-
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1x7y6ybAyWHnsTYHjqZ-B8U67-8rhCTd8" alt="Whoops!" width="auto" />
+</figure>
 
 ## 1.5 Channel assignments and naming
 
@@ -109,13 +73,12 @@ On the left side, you can easily change the color and symbol, as well as changin
 To access channel processing, be sure to push SEL on the channel you wish to process. 
 The channel processing is accessed on the top left on the mixer. Also remember that to activate the channel processing you will have to press the corresponding button, for example EQ for equalizer or GATE for the gate. You can dial in any changes on the channel processing panels, but unless the main button of each panel is selected the changes will not affect the signal. When the button is lit you will be able to audition the processing. This is great for A/B listening. You can also view your processing on the screen, press VIEW on the panel you’re working on to see what you are doing visually. 
 
-
-
-
 ### 1.6.1 Config/Preamp: 
 On this panel you can control the input gain, add phantom power (48v) and polarity flip the signal if there are phase issues. There’s also a hipass filter (LOW CUT) which is not part of the designated EQ setup. 
 
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1BKKp65TjZio5jl4I1CtGrv_O-EK7gQWj" alt="Whoops!" width="auto" />
+</figure>
  
 ### 1.6.2 Gate: 
 A traditional gate with expander and ducking functions. Press VIEW for more functionalities in the display. 
@@ -125,38 +88,31 @@ A compressor/limiter. From this panel you can control the threshold. Press VIEW 
 
 The GATE and DYNAMICS also share a meter displaying the threshold for the gate and gain reduction for the compressor.
 
-
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1TbB1d2OcuvUCEs1l5bonQnE6gtGH0LiI" alt="Whoops!" width="auto" />
+</figure>
 
 ### 1.6.4 Equalizer: 
 4 band EQ. Separated into Low, Lo Mid, Hi Mid and High. 
 Width sets the Q factor, then dial in the frequency and add or decrease gain. The different modes are set with the MODE button and resemble traditional Low pass, High pass and Band Pass filters. 
 
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1FkkiGTZowmbNGZpoGpLevOUxy6gZS1Fq" alt="Whoops!" width="auto" />
+</figure>
 
 ### 1.6.5 Bus Sends
 Here you can send your selected channel to any bus the old fashioned way. Because the buses are stereo tracks, button 1/3 controls how much you send to the stereo bus and button 2/4 controls panning. Look further down in the Buses section to learn how to do it the easy way. 
 
-
-
-
-
-
 ### 1.6.6 Main Bus
 This panel is for sending to the stereo mix. When an input channel is selected you have to press MAIN STEREO on this panel to send the audio to the main stereo out. This should be the first step in troubleshooting when you're unable to hear a signal. 
 
-
-
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=13RLjDxvhncz8qBDgBe09-cOXiO2u0e2t" alt="Whoops!" width="auto" />
+</figure>
 
 PORTAL TIP: To avoid feedback in the portal, we do not send the microphones to the main stereo output, just to the zoom bus. 
 
-
 ## 1.7 DCA Groups and buses
-
 
 ### 1.7.1 Buses
 Buses are output tracks that are sent out of the mixer. We can select which and how much of the input channels we want to send to a bus. In the portal we use buses to send audio to zoom or Lola (the RME). There are 16 buses on the Midas, but as we usually send stereo tracks out of the mixer it is more convenient to think of them as 8 stereo buses. 
@@ -366,9 +322,9 @@ In the M32 Edit or M32 Mix application, you connect to the same network as the m
 
 Now you have complete control over all the basic mix-functions and routing functions. 
 
-////FIGURE 5.1\\\\
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1v9-iIH4BISwX9IHcVtUtL7qiputVR3aP" alt="Whoops!" width="auto" />
+</figure>
 
 ## 5.2 DAW Control
 
@@ -378,9 +334,9 @@ To set up a virtual soundcheck, you first have to connect your computer to the M
 Then you have to be in DAW Control. This is done by going to Setup, selecting Remote in the tabs, and enable “REMOTE BUTTON” in the bottom left. 
 You can also change between playback or recording. This can be changed in the bottom left, where it says Record and Play. This enables either virtual soundcheck or record mode from the DAW/computer. 
 
-////FIGURE 5.2\\\\
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1Rj8FnvOuP85nXCT1tRwrm859hcgqnPbN" alt="Whoops!" width="auto" />
+</figure>
 
 # 6 Extra features
 
@@ -391,11 +347,13 @@ The in-built talkback function is located on the top right side of the mixer. He
 
 At the monitor, you can see we can assign the talkbacks to different locations. Since we have two channels, we can assign Talk A differently to Talk B. This is done in the tabs at Talkback A and B. Talkback destinations assign where you send it. Latching means that you only tap the Talk A or B once to latch it. If this isn’t enabled, you tap-to-talk Talk A or B to talk. 
 
-////FIGURE 6.1.1\\\\
-////FIGURE 6.1.2\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1chY5bAzyoJxcVgi47pmwN5ckinsKyVLe" alt="Whoops!" width="auto" />
+</figure>
 
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1zq80gnEqQBFC_43Wi8Dve_yPrsKV0K_H" alt="Whoops!" width="auto" />
+</figure>
 
 ## 6.2 Function buttons / Assign
 
@@ -403,7 +361,9 @@ To the right of the mixer, you have function buttons. On the mixer, they are cal
 
 To configure these buttons, you hit the view button on the bottom right of the Assign area. The monitor will now show the configure window for all of the function-buttons. As you can see in the image below, you can set all of the buttons to do it’s own thing over three layers. To change function buttons in a different layer, select the tab Set A, B and C. 
 
-/////FIGURE 6.2\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1Qb8lz_daV6flIt01SIL5b_un8RRmaNZz" alt="Whoops!" width="auto" />
+</figure>
 
 # 7. Conclusion and troubleshooting 
 
