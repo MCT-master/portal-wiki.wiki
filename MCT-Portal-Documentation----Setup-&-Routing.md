@@ -12,7 +12,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 
 
-<table style="border:solid; margin:0;"><tr><td>
+<table style="border:solid 5; margins:0;"><tr><td>
     <img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_MIDAS_indications.jpg" 
      width="600" 
      height="400"
