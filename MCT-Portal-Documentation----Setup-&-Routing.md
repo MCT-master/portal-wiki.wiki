@@ -45,7 +45,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 Below is a full routing plan for the Portal.
 
-![Routing Plan][[https://github.com/MCT-master/mct-master.github.io/assets/image/2021_10_13_joachipo_routing_plan.jpg|alt=octocat]]
+[[https://github.com/MCT-master/mct-master.github.io/assets/image/2021_10_13_joachipo_routing_plan.jpg]]
 
 
 ![Routing Plan](assets/image/2021_10_13_joachipo_routing_plan.jpg)
