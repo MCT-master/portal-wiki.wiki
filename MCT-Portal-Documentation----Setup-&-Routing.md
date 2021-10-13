@@ -2,7 +2,7 @@
 
 The following is a brief guide to setting up **Audio** & **Video** for a Portal session.
  
-<font color='red'>**Audio:**</font>
+### <font color='red'>**>>> Audio**</font>
 
 1. **Switch on the MIDAS M32 digital mixing console.**
 
@@ -18,7 +18,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 3. **Switch on the main Genelec speakers (FOH) to each side of the NEC 4x TV screen.**
 
-<font color='blue'>**Video:**</font>
+### <font color='blue'>**>>> Video**</font>
 
 1. **Turn on the screens**
 
@@ -33,7 +33,6 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
     * **Input 1** to **Output 1** 
     * **Input 2** to **Output 2**.
-
 
 ![HDMI Matrix](https://drive.google.com/file/d/1ozuodg4cYrMVuZtX32aK7YN_X3D3kjUQ/view?usp=sharing)
 
