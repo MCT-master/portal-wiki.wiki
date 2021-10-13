@@ -10,6 +10,8 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
     * Press the button **inputs 17-32** and slide up **channels 23 and 24** to get the audio from zoom (these channels are linked so only one fader needs to be slid up). Then press the button **Sel** on top of one of those channels and make sure that the **Main Stereo** button is on (to the left of the screen). Press the button **Buses 1-8** and make sure the faders for **channels 1 and 2** are up.
     * Finally turn up the **Main** fader (situated on the right of the digital mixing console).
 
+<img style="border:orange; border-width:5px; border-style:solid;"> 
+
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_MIDAS_indications.jpg" 
      width="600" 
      height="400"
