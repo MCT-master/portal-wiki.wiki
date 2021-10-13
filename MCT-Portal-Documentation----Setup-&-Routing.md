@@ -40,7 +40,6 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 4. **Make sure that the Main Zoom computer is on (Zoom PC 1).**
 
     * Finally, go to the **iPad**, swipe the screen and enter the code: **000000**. 
-
     * Open the **Zoom** app, and press **Meet now**.
 
 ## Routing Plan
