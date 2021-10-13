@@ -15,6 +15,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
      width="600" 
      height="400"
      border="5px solid red"
+     margin="50%";
      alt="Midas M32"/>
 
 2. **Switch on the SD8 Stagebox (situated under the **NEC 4x TV** screen).**
