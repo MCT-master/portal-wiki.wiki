@@ -10,11 +10,15 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
     * Press the button **inputs 17-32** and slide up **channels 23 and 24** to get the audio from zoom (these channels are linked so only one fader needs to be slid up). Then press the button **Sel** on top of one of those channels and make sure that the **Main Stereo** button is on (to the left of the screen). Press the button **Buses 1-8** and make sure the faders for **channels 1 and 2** are up.
     * Finally turn up the **Main** fader (situated on the right of the digital mixing console).
 
-![Midas M32](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/7e361915b35671de9d3261d2ab724e21afb089aa/assets/image/2021_10_13_joachipo_routing_plan.jpg) 
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_MIDAS_indications.jpg" 
+     width="600" 
+     height="400" alt="Midas M32"/>
 
 2. **Switch on the SD8 Stagebox (situated under the **NEC 4x TV** screen).**
 
-![SD8 Stagebox](https://drive.google.com/file/d/1YTK_GtXq65HydOm5EkzmEM8_ULdfP72y/view?usp=sharing)
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_STAGEBOX.jpg" 
+     width="600" 
+     height="400" alt=SD8 Stagebox/>
 
 3. **Switch on the main Genelec speakers (FOH) to each side of the NEC 4x TV screen.**
 
@@ -34,7 +38,9 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
     * **Input 1** to **Output 1** 
     * **Input 2** to **Output 2**.
 
-![HDMI Matrix](https://drive.google.com/file/d/1ozuodg4cYrMVuZtX32aK7YN_X3D3kjUQ/view?usp=sharing)
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_HDMImatrix.jpg" 
+     width="600" 
+     height="400" alt=HDMI Matrix/>
 
 4. **Make sure that the Main Zoom computer is on (Zoom PC 1).**
 
@@ -45,7 +51,5 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 Below is a full routing plan for the Portal.
 
-[[https://github.com/MCT-master/mct-master.github.io/assets/image/2021_10_13_joachipo_routing_plan.jpg]]
 
-
-![Routing Plan](assets/image/2021_10_13_joachipo_routing_plan.jpg)
+![Routing Plan](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/7e361915b35671de9d3261d2ab724e21afb089aa/assets/image/2021_10_13_joachipo_routing_plan.jpg)
