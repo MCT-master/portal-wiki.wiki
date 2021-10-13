@@ -145,6 +145,189 @@ Also, if you ever wonder what is being sent to a bus, just push SEL (the bus you
 ### 1.7.2 DCA Groups
 DCA groups are a simple way to control the volume of any group of tracks. The fader of a DCA group is only a control signal, so there are no stereo tracks in the DCA. Use one DCA for each group you need to control. To access and choose which input channels to control with a DCA group, press and hold (important) SEL and then press SEL on the input channels you wish to control with the DCA fader. You can choose as many as you want. This enables you to set a balanced mix on the input channels but still be able to reduce or increase the volume on the group as a whole without losing the balance between the tracks. DCA groups can also contain FX tracks. There are 8 DCA groups on the MIDAS, 
 
+# 2. Effects
+In addition to the dual dynamics and EQ section of each channel strip, the Midas M32 includes 16 FX “plug-ins” accessible from the display screen. You can also use external effects via the AUX in/out section behind the console. Here is a tutorial in how you can add FX to your channels or busses in Midas:
+
+## 2.1 Internal effects
+The Midas M32 has 8 stereo signal processing effects engines under the hood, which is accessed via the display screen. Here you can choose between 16 FX “plug-ins”. These effects can be assigned to any input, group, or output mix bus. The M32 use 40-bit floating point digital signal processing. Most of the effects are based on physical modeling of classic audio hardware. The effects also include a 31-band graphical EQ which can be controlled with the motorized faders. Below is also an overview of the different effects included.
+
+///Figure 2.1.1\\\
+
+You access and choose effects by pressing the [EFFECTS] button among the ‘Screen Selection Buttons’ to the right of the main display. In the Effects screen, you select which effect is to be used for each of the 8 different effect slots. Here you can configure their input and output paths, monitor the levels, and adjust the different effect parameters.
+
+NB! FX 1-4 can be insert or side-chain effects. FX 5-8 are insert only – you cannot put reverbs here, or some of the power-intensive effects.
+
+
+
+
+
+
+The EFFECTS screen controls various aspects of the eight effects processors. On this screen the user can select specific types of effects for the eight internal effects processors, configure their input and output paths, monitor their levels, and adjust the various effects parameters.
+
+The EFFECTS screen contains the following separate tabs:
+
+home: The home screen provides a general overview of the virtual effects rack, displaying what effect has been inserted in each of the eight slots, as well as displaying input/output paths for each slot and the I/O signal levels.
+
+fx1-8: These eight duplicate screens display all of the relevant data for the eight separate effects processors, allowing the user to adjust all parameters for the selected effect.
+
+
+As stated in the user manual, the Effects section is divided into different tabs. We have the ‘home’ tab, and a tab for each of the different effect slots. (‘fx1’ through ‘fx8’). The ‘home’ tab shows a high-level overview of the eight effect processor slots. Here you can choose effects for each slot and see an overview of which effect you have assigned to which source/destination, together with its input and output volume. You can also mute the effect from this page
+
+////FIGURE 2.1.2\\\
+
+Below are two step-by-step tutorials in how to choose a side-chain/send effect and an insert effect. Reverb and delays are typical send effects, while compressors and EQ are typical insert effects.
+
+### 2.1.1 Side-chain / Send (slot 1-4)
+For the send effect, I’m going to use mix bus 7-8 and choose a reverb on slot 1 as an example:
+ Scroll the sixth encoder so that it highlights the first slot ‘fx1’.
+ Scroll the fifth encoder to the ‘Hall Reverb’ and press the encoder to confirm.
+Scroll the first encoder to choose Bus 7 (left input) and press the encoder to choose. Then scroll the second encoder to choose Bus 8 (right input) and press to choose. 
+You can set both inputs to the same channel for mono input to stereo output. For this example, we assume you want to add reverb to a stereo source.
+Pressing the third and/or fourth encoder will mute the effect.
+Press the sixth encoder or press the right arrow to jump to the ‘fx1’ tab for setting the parameters of the reverb.
+Send every channel you want to have reverb to mix bus 7 and 8 by using the ‘Bus Sends’ of the chosen channels.
+For mono sources (vocals etc), send the channel to both bus 7 and 8.
+For stereo sources (keyboards, laptop etc), send the left channel to bus 7 and the right channel to bus 8
+
+### 2.1.1 Input (slot 1-8)
+
+For the input effect, I’m going to choose a compressor on slot 5 as an example:
+
+Scroll the sixth encoder so that it highlights the fifth slot ‘fx5’. 
+Scroll the fifth encoder to the ‘Leisure Compressor’ and press the encoder to confirm. 
+Scroll the first encoder to choose which channel you want to place the compressor. Choose another channel with the second encoder for stereo input, alternatively leave it ‘Off’. 
+Pressing the third and/or fourth encoder will deactivate (mute) the insert. 
+Press the sixth encoder or press the right arrow repeatedly to jump to the ‘fx5’ tab for setting the parameters of the compressor. 
+If you want insert effects on slot 1-4, you choose ‘Insert’ as the source with the first and second encoder.
+When using insert effects on slot 1-4, you will have to view the channel settings for the channel you want to insert the effect. 
+Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC with the sixth encoder. For stereo effects, select and press Fx5R:LEC on the second (right) channel. 
+Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
+You can also choose to set inserts for FX 5-8 via the channel view.
+
+////FIGURE 2.1.3\\\\
+
+TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots.
+
+You can also choose the Main M/C as sources for FX slots 1-4 in addition to Insert and Mix Bus 1-16. For FX slots 5-8 you can choose Main M/C, Main LR, Matrix 1-6 in addition to the 32 Channels and 16 Mix Buses.
+
+### 2.1.2 Input (slot 1-8)
+
+For the input effect, I’m going to choose a compressor on slot 5 as an example:
+
+Scroll the sixth encoder so that it highlights the fifth slot ‘fx5’. 
+Scroll the fifth encoder to the ‘Leisure Compressor’ and press the encoder to confirm. 
+Scroll the first encoder to choose which channel you want to place the compressor. Choose another channel with the second encoder for stereo input, alternatively leave it ‘Off’.
+Pressing the third and/or fourth encoder will deactivate (mute) the insert. 
+Press the sixth encoder or press the right arrow repeatedly to jump to the ‘fx5’ tab for setting the parameters of the compressor.
+If you want insert effects on slot 1-4, you choose ‘Insert’ as the source with the first and second encoder. 
+When using insert effects on slot 1-4, you will have to view the channel settings for the channel you want to insert the effect. 
+Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC with the sixth encoder. For stereo effects, select and press Fx5R:LEC on the second (right) channel. 
+Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
+You can also choose to set inserts for FX 5-8 via the channel view.
+
+
+TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots. 
+
+You can also choose the Main M/C as sources for FX slots 1-4 in addition to Insert and Mix Bus 1-16. For FX slots 5-8 you can choose Main M/C, Main LR, Matrix 1-6 in addition to the 32 Channels and 16 Mix Buses
+
+
+## 2.2 Inserts
+
+If you want to use external hardware to process the channels on the Midas M32, you can use the 6 AUX in/outs behind the console for send/return of external effects. Such external effects could be rack/outboard units, guitar effect pedals or analog synthesizers with Audio In for using its analog filter, among others. 
+
+////Figure 2.2.1\\\\
+
+Here is an example of how to connect an external chorus pedal to the M32 as an insert through AUX 1-2:
+
+Plug AUX Out 1-2 to the Left and Right Inputs of your chorus pedal respectively. 
+ Just use AUX 1 if the external effect only has a mono input. 
+Plug the Left and Right Output of your chorus pedal back to the AUX In 1-2 respectively.  
+Just use AUX 1 if the external effect only has a mono output. 
+When using external effects as inserts, you will have to view the channel settings for the channel you want to insert the effect. This is the same procedure as for inserting the internal effects. 
+Go to the ‘Config’ tab of the chosen channel, then select and press ‘AUX 1’ with the sixth encoder. For stereo effects, select and press ‘AUX 2’ on the second (right) channel. 
+Press the fifth encoder to activate the insert and scroll it to place the effect Post or Pre the EQ/Dynamics block.
+
+
+## 2.3 An overview of the plug-ins
+
+Here is a list of some of the included effects with the original hardware inspiration or description in parenthesis. Some might have been replaced on newer firmware.
+
+////Figure 2.3.1\\\\
+Leisure Compressor (Teletronix’ LA-2A Leveling Amplifier)
+
+////Figure 2.3.2\\\\
+Ultimo Compressor (1176LN Limiting Amplifier)  
+
+////Figure 2.3.3\\\\
+Fair Compressor (Fairchild 670 Tube Compressor)  
+
+////Figure 2.3.4\\\\
+Combinator (5-band multiband compressor)  
+
+////Figure 2.3.5\\\\
+XTEC EQ1 (Pultec EQP-1a)  
+
+////Figure 2.3.6\\\\
+XTEC EQ5 (Pultec MEQ5)  
+
+////Figure 2.3.7\\\\
+Sub Octaver (Sub-harmonics generation)  
+
+////Figure 2.3.8\\\\
+Edison EX1 (Stereo field manipulation)  
+
+////Figure 2.3.9\\\\
+Sound Maximizer (Sonic Maximizer 482i)  
+
+////Figure 2.3.10\\\\
+Dimensional Chorus (Roland Dimension-D)  
+
+////Figure 2.3.11\\\\
+Modulation Delay (Delay/Chorus/Reverb)  
+
+////Figure 2.3.12\\\\
+Lexicon 480L (Lexicon 480L – Rich Plate, Room, Rich Chamber)  
+
+////Figure 2.3.13\\\\
+Exciters (Aphex Aural Exciter)  
+
+////Figure 2.3.14\\\\
+Enhancers (SPL Vitalizer)  
+
+////Figure 2.3.15\\\\
+TruEQ Stereo GEQ (Klark Teknik DN360)
+
+This 31-band Graphical EQ (with master fader) can be controlled by the M32’s motorized faders, with channel LCDs showing the corresponding filter frequencies!
+
+////Figure 2.3.16\\\\
+Vintage room (Quantec QRS)  
+
+////Figure 2.3.17\\\\
+Plate Reverb (Lexicon PCM70)  
+
+////Figure 2.3.18\\\\
+3-Tap Delay (Stereo tap-delay with sub-divisions)  
+
+////Figure 2.3.19\\\\
+Hall Reverb (Lexicon 480L)  
+
+////Figure 2.3.20\\\\
+Flanger & Delay (Lexicon PCM70)  
+
+////Figure 2.3.21\\\\
+Wave Designer (SPL Transient Designer)  
+
+////Figure 2.3.22\\\\
+Stereo Precision Limiter (Sony Oxford Dynamics)  
+
+////Figure 2.3.23\\\\
+De-Esser (SPL 1239)  
+
+////Figure 2.3.24\\\\
+Vintage Reverb (EMT250 Plate Reverb)  
+
+////Figure 2.3.25\\\\
+Chorus & Chamber (Lexicon PCM70)
 
 
 
