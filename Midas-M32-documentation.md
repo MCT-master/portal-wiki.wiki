@@ -44,7 +44,7 @@ Linking channels will link a currently selected even-numbered channel with the c
 Once you press the button, you will receive a warning (shown below), and after you confirm, both channels will be linked. You can follow the same process to unlink the channels as well.
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1TFRwMgMVL4ce_thPt7DJ-VPSccfsFbYS" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1w3QrKWwR56qxx1IzBR_J_fBPIsjiaEEQ" alt="Whoops!" width="auto" />
 </figure>
 
 ## 1.4 Show Control
