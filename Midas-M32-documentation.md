@@ -46,14 +46,24 @@ A digital mixer is quite different from an analog mixer, but still it’s also s
 ## 1.1 Layers
 You can access different layers on this mixer for both the inputs and the buses. These layer buttons are located to the left of the input channels for input layers and to the left of the bus channels for the bus layers. Once a layer is selected, the mixer will display the levels of that specific layer as previously saved. You can view the input layers below.
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1Ks6A0nqwbZ3QujMe-zeSetvEhY-iXm32" alt="Whoops!" width="auto" />
+</figure>
+
 As you can see, the four different layers are inputs 1-16, inputs 17-32, AUX in USB, and the bus master. You can view the bus layers below.
 
-For our purposes, the most important layers here are bus 1-8, bus 9-16, and group dca 1-8.
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1GdY6HwtZJN2L7YpUOkHpK4eORqX1Y0jS" alt="Whoops!" width="auto" />
+</figure>
 
+For our purposes, the most important layers here are bus 1-8, bus 9-16, and group dca 1-8.
 
 ## 1.2 Select button
 While working on each different channel of the mixer, be sure that the “SEL” button on the top is lit up. This is the select button, and it allows you to make adjustments to the channel that is selected, as well as the channel that it is linked to. 
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1n6Hc52CYxZZDaVsAPllV2bf0nIOPrgu6" alt="Whoops!" width="auto" />
+</figure>
 
 Once the select button is activated, every control on the upper portion of the mixer to the left of the screen will affect the selected channel. This includes config/preamp, gate, dynamics, equalizer, bus sends, recorder, and the main bus.
 
@@ -61,9 +71,15 @@ Once the select button is activated, every control on the upper portion of the m
 
 Linking channels will link a currently selected even-numbered channel with the channel one higher than it. When this happens, both channels will share the exact same functionality and settings, including volume and everything on the upper left side of the mixer. To link channels, start on the “Home” screen and find the “Link” command on the bottom left.
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1Q9dsJZNedszqT-hUeahL46lgDX0uXSDC" alt="Whoops!" width="auto" />
+</figure>
 
 Once you press the button, you will receive a warning (shown below), and after you confirm, both channels will be linked. You can follow the same process to unlink the channels as well.
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1TFRwMgMVL4ce_thPt7DJ-VPSccfsFbYS" alt="Whoops!" width="auto" />
+</figure>
 
 ## 1.4 Show Control
 Maybe the most useful function in a digital mixer is the ability to recall and store shows. This means that all your settings, faders and so on will be saved so it can be recalled. On the M32, this is quite easy since it has its own dedicated buttons for it. Under the Talkback function on the right side of the mixer, we have Show Control. If you hit View, a screen will show. Here you can load and save scenes from the mixers local memory, or from a USB drive. The USB comes in handy when you want to take a show to a different mixer. Remember: Do not overwrite shows that are custom for the mixer. There are plenty of available slots to save your file. 
@@ -78,10 +94,15 @@ Maybe the most useful function in a digital mixer is the ability to recall and s
 
 Once you decide what a channel will be used for, you may name the channel, give it a corresponding icon, and color code it for convenience and ease of use. To start you must go to the “Setup” menu.
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=19p6z80yKYBGTjgC42rRZ4aii1w72Qepv" alt="Whoops!" width="auto" />
+</figure>
+
 On the left side, you can easily change the color and symbol, as well as changing the channel you’re editing as you go. On the right, you can change the name of the channel. Once you press the rightmost knob, a keyboard will appear that will allow you to type the new name.
 
-
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1yuY8D6t16okRhv5Fc8W3Kh-JzxvYWlsw" alt="Whoops!" width="auto" />
+</figure>
 
 ## 1.6 Channel Processing
 
