@@ -13,7 +13,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/master/assets/image/2021_10_13_sofiagon_MIDAS_indications.jpg" 
      width="600" 
      height="400"
-     style="border:solid"
+     style='border: 1px solid #fff !important;'
      alt="Midas M32"/>
 
 2. **Switch on the SD8 Stagebox (situated under the **NEC 4x TV** screen).**
