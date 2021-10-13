@@ -128,14 +128,13 @@ In addition to the dual dynamics and EQ section of each channel strip, the Midas
 ## 2.1 Internal effects
 The Midas M32 has 8 stereo signal processing effects engines under the hood, which is accessed via the display screen. Here you can choose between 16 FX “plug-ins”. These effects can be assigned to any input, group, or output mix bus. The M32 use 40-bit floating point digital signal processing. Most of the effects are based on physical modeling of classic audio hardware. The effects also include a 31-band graphical EQ which can be controlled with the motorized faders. Below is also an overview of the different effects included.
 
-///Figure 2.1.1\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1YsJdlZ52H4AdOcKz_1nPZbqlpvGg3_uc" alt="Whoops!" width="auto" />
+</figure>
 
 You access and choose effects by pressing the [EFFECTS] button among the ‘Screen Selection Buttons’ to the right of the main display. In the Effects screen, you select which effect is to be used for each of the 8 different effect slots. Here you can configure their input and output paths, monitor the levels, and adjust the different effect parameters.
 
 NB! FX 1-4 can be insert or side-chain effects. FX 5-8 are insert only – you cannot put reverbs here, or some of the power-intensive effects.
-
-
-
 
 
 
@@ -150,7 +149,9 @@ fx1-8: These eight duplicate screens display all of the relevant data for the ei
 
 As stated in the user manual, the Effects section is divided into different tabs. We have the ‘home’ tab, and a tab for each of the different effect slots. (‘fx1’ through ‘fx8’). The ‘home’ tab shows a high-level overview of the eight effect processor slots. Here you can choose effects for each slot and see an overview of which effect you have assigned to which source/destination, together with its input and output volume. You can also mute the effect from this page
 
-////FIGURE 2.1.2\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1oNImXxUUTXKsjhUMWkqEDvSWfiRb6f4B" alt="Whoops!" width="auto" />
+</figure>
 
 Below are two step-by-step tutorials in how to choose a side-chain/send effect and an insert effect. Reverb and delays are typical send effects, while compressors and EQ are typical insert effects.
 
@@ -181,7 +182,9 @@ Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC
 Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
 You can also choose to set inserts for FX 5-8 via the channel view.
 
-////FIGURE 2.1.3\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1eEwnSNnRiqasWdbfF2OyZKJRmd-smY9t" alt="Whoops!" width="auto" />
+</figure>
 
 TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots.
 
@@ -212,7 +215,9 @@ You can also choose the Main M/C as sources for FX slots 1-4 in addition to Inse
 
 If you want to use external hardware to process the channels on the Midas M32, you can use the 6 AUX in/outs behind the console for send/return of external effects. Such external effects could be rack/outboard units, guitar effect pedals or analog synthesizers with Audio In for using its analog filter, among others. 
 
-////Figure 2.2.1\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1chYJBNnrOdZc8rIHPCpCbL87JTLOhhxV" alt="Whoops!" width="auto" />
+</figure>
 
 Here is an example of how to connect an external chorus pedal to the M32 as an insert through AUX 1-2:
 
@@ -229,81 +234,126 @@ Press the fifth encoder to activate the insert and scroll it to place the effect
 
 Here is a list of some of the included effects with the original hardware inspiration or description in parenthesis. Some might have been replaced on newer firmware.
 
-////Figure 2.3.1\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1e9b0XpTtLu-ddJQAT3_FtDBixnlsTQ80" alt="Whoops!" width="auto" />
+</figure>
 Leisure Compressor (Teletronix’ LA-2A Leveling Amplifier)
 
-////Figure 2.3.2\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1a4nSS9_LyiEpCHfHc2EfEeybipSJ0lp5" alt="Whoops!" width="auto" />
+</figure>
 Ultimo Compressor (1176LN Limiting Amplifier)  
 
-////Figure 2.3.3\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=19547c3TUUEp1-_sHxQ3GBg2-6eTIfbCa" alt="Whoops!" width="auto" />
+</figure>
 Fair Compressor (Fairchild 670 Tube Compressor)  
 
-////Figure 2.3.4\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1yjqXBHVhVaDAa3w4pd0vh0oZEsHSytei" alt="Whoops!" width="auto" />
+</figure>
 Combinator (5-band multiband compressor)  
 
-////Figure 2.3.5\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1XsdH-xMatd91YM0CQy5nNFzzxw2yjCAQ" alt="Whoops!" width="auto" />
+</figure>
 XTEC EQ1 (Pultec EQP-1a)  
 
-////Figure 2.3.6\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1bHMvVj88zMI024_SUX533DIe68Q9xe3K" alt="Whoops!" width="auto" />
+</figure>
 XTEC EQ5 (Pultec MEQ5)  
 
-////Figure 2.3.7\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1Une6Uof-pNyVIuCP1NaucKAGpP1dYdZ6" alt="Whoops!" width="auto" />
+</figure>
 Sub Octaver (Sub-harmonics generation)  
 
-////Figure 2.3.8\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=13UE-9Fys_yKmcuW6QOHC5EZFO4Kt1R9_" alt="Whoops!" width="auto" />
+</figure>
 Edison EX1 (Stereo field manipulation)  
 
-////Figure 2.3.9\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=11HJG06XjrpbxeDWqUcQlc03hZu5IoeHv" alt="Whoops!" width="auto" />
+</figure>
 Sound Maximizer (Sonic Maximizer 482i)  
 
-////Figure 2.3.10\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=10jwx40TVacMyx248e359Tr_AKnqv44n7" alt="Whoops!" width="auto" />
+</figure>
 Dimensional Chorus (Roland Dimension-D)  
 
-////Figure 2.3.11\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1lkomk-tR946Bc1oM8rGNzg1zWHbUfHun" alt="Whoops!" width="auto" />
+</figure>
 Modulation Delay (Delay/Chorus/Reverb)  
 
-////Figure 2.3.12\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1D0htyfhOpMO6Yj-4evCooZTBJoba5pE7" alt="Whoops!" width="auto" />
+</figure>
 Lexicon 480L (Lexicon 480L – Rich Plate, Room, Rich Chamber)  
 
-////Figure 2.3.13\\\\
-Exciters (Aphex Aural Exciter)  
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1QbBSyHWJr8E1cxr5cWtKpIK6bXOUqBQx" alt="Whoops!" width="auto" />
+</figure>
+Exciters (Aphex Aural Exciter) 
 
-////Figure 2.3.14\\\\
-Enhancers (SPL Vitalizer)  
-
-////Figure 2.3.15\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1kngZS_7uFluJ6eaFcmsgPvmnlOBgSO1z" alt="Whoops!" width="auto" />
+</figure>
 TruEQ Stereo GEQ (Klark Teknik DN360)
 
 This 31-band Graphical EQ (with master fader) can be controlled by the M32’s motorized faders, with channel LCDs showing the corresponding filter frequencies!
 
-////Figure 2.3.16\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1tRjjOTP2PPlXrUNThDdMUzjcaMn1uY8f" alt="Whoops!" width="auto" />
+</figure>
 Vintage room (Quantec QRS)  
 
-////Figure 2.3.17\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1TR-UphHmiGN9NHygsg41Xwl03Wz1Q1kp" alt="Whoops!" width="auto" />
+</figure>
 Plate Reverb (Lexicon PCM70)  
 
-////Figure 2.3.18\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=18F7ZKXFgojHgSkxeM9ae8u13XmbU_gRO" alt="Whoops!" width="auto" />
+</figure>
 3-Tap Delay (Stereo tap-delay with sub-divisions)  
 
-////Figure 2.3.19\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1qCJqqJ_9lr2W2HGKjYVJCnQAYmU8QjaP" alt="Whoops!" width="auto" />
+</figure>
 Hall Reverb (Lexicon 480L)  
 
-////Figure 2.3.20\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1N0oAmPjIwAKxDsoX9Mb0l9Llw7ctazFL" alt="Whoops!" width="auto" />
+</figure>
 Flanger & Delay (Lexicon PCM70)  
 
-////Figure 2.3.21\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1YMYk72PGf8kQNyXVE5lKumHPkIgminxN" alt="Whoops!" width="auto" />
+</figure>
 Wave Designer (SPL Transient Designer)  
 
-////Figure 2.3.22\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1cxrOHmZ6N8naYEYO10mCXKj6YscL-_Aw" alt="Whoops!" width="auto" />
+</figure>
 Stereo Precision Limiter (Sony Oxford Dynamics)  
 
-////Figure 2.3.23\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1lv3NhWdGEqZaCiLwxuZk6_7CMsowfW8y" alt="Whoops!" width="auto" />
+</figure>
 De-Esser (SPL 1239)  
 
-////Figure 2.3.24\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1guue_6A5tIZ8vQa6AXGnaw_9IW1yhCE_" alt="Whoops!" width="auto" />
+</figure>
 Vintage Reverb (EMT250 Plate Reverb)  
 
-////Figure 2.3.25\\\\
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1mbPfmLg7x7wf_q79Rxqf14-7OvvEIcv0" alt="Whoops!" width="auto" />
+</figure>
 Chorus & Chamber (Lexicon PCM70)
 
 
