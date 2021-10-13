@@ -2,7 +2,7 @@
 
 The following is a brief guide to setting up **Audio** & **Video** for a Portal session.
  
-### <font color='red'>**>>> Audio**</font>
+### <font color='red'>**Audio**</font>
 
 1. **Switch on the MIDAS M32 digital mixing console.**
 
@@ -18,7 +18,7 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 3. **Switch on the main Genelec speakers (FOH) to each side of the NEC 4x TV screen.**
 
-### <font color='blue'>**>>> Video**</font>
+### <font color='blue'>**Video**</font>
 
 1. **Turn on the screens**
 
@@ -45,4 +45,4 @@ The following is a brief guide to setting up **Audio** & **Video** for a Portal 
 
 Below is a full routing plan for the Portal.
 
-![Routing Plan](https://drive.google.com/file/d/1SWiqsHcAOidCnxfB5LG32m0_O1bRIzIV/view?usp=sharing)
+![Routing Plan](assets/image/2021_10_13_joachipo_routing_plan.jpg)
