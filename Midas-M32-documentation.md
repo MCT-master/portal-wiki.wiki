@@ -205,6 +205,9 @@ Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC
 Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
 You can also choose to set inserts for FX 5-8 via the channel view.
 
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1wZCS1bCEeerynZVZjKdCV7Sq39rhoXC9" alt="Whoops!" width="auto" />
+</figure>
 
 TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots. 
 
