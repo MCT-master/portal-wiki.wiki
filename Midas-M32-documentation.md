@@ -73,17 +73,17 @@ On the left side, you can easily change the color and symbol, as well as changin
 To access channel processing, be sure to push SEL on the channel you wish to process. 
 The channel processing is accessed on the top left on the mixer. Also remember that to activate the channel processing you will have to press the corresponding button, for example EQ for equalizer or GATE for the gate. You can dial in any changes on the channel processing panels, but unless the main button of each panel is selected the changes will not affect the signal. When the button is lit you will be able to audition the processing. This is great for A/B listening. You can also view your processing on the screen, press VIEW on the panel you’re working on to see what you are doing visually. 
 
-### 1.6.1 Config/Preamp: 
+### 1.6.1 Config/Preamp
 On this panel you can control the input gain, add phantom power (48v) and polarity flip the signal if there are phase issues. There’s also a hipass filter (LOW CUT) which is not part of the designated EQ setup. 
 
 <figure style="float: none">
    <img src="https://drive.google.com/uc?&id=1BKKp65TjZio5jl4I1CtGrv_O-EK7gQWj" alt="Whoops!" width="auto" />
 </figure>
  
-### 1.6.2 Gate: 
+### 1.6.2 Gate
 A traditional gate with expander and ducking functions. Press VIEW for more functionalities in the display. 
 
-### 1.6.3 Dynamics:
+### 1.6.3 Dynamics
 A compressor/limiter. From this panel you can control the threshold. Press VIEW to get more control and functions in the display. 
 
 The GATE and DYNAMICS also share a meter displaying the threshold for the gate and gain reduction for the compressor.
@@ -92,7 +92,7 @@ The GATE and DYNAMICS also share a meter displaying the threshold for the gate a
    <img src="https://drive.google.com/uc?&id=1TbB1d2OcuvUCEs1l5bonQnE6gtGH0LiI" alt="Whoops!" width="auto" />
 </figure>
 
-### 1.6.4 Equalizer: 
+### 1.6.4 Equalizer
 4 band EQ. Separated into Low, Lo Mid, Hi Mid and High. 
 Width sets the Q factor, then dial in the frequency and add or decrease gain. The different modes are set with the MODE button and resemble traditional Low pass, High pass and Band Pass filters. 
 
@@ -431,7 +431,7 @@ Pitch
 
 # 3. Routing
 
-## 3.1 General routing in and out of the mixer¨
+## 3.1 General routing in and out of the mixer
 To route in the M32, you push the “routing” button to the left of the screen. When routing, you can only route in octet blocks. This means that you can only route in blocks of eight for source, and can't split them up in smaller blocks. 
 
 Input
