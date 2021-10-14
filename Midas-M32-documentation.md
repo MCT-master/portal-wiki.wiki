@@ -297,7 +297,7 @@ Lexicon 480L (Lexicon 480L – Rich Plate, Room, Rich Chamber)
 <figure style="float: none">
    <img src="https://drive.google.com/uc?&id=1QbBSyHWJr8E1cxr5cWtKpIK6bXOUqBQx" alt="Whoops!" width="auto" />
 </figure>
-Exciters (Aphex Aural Exciter) 
+Exciters (Aphex Aural Exciter) & Enhancers (SPL Vitalizer)  
 
 <figure style="float: none">
    <img src="https://drive.google.com/uc?&id=1kngZS_7uFluJ6eaFcmsgPvmnlOBgSO1z" alt="Whoops!" width="auto" />
@@ -356,13 +356,128 @@ Vintage Reverb (EMT250 Plate Reverb)
 </figure>
 Chorus & Chamber (Lexicon PCM70)
 
+As the Midas M32 keep getting more powerful from firmware updates since it’s release in 2014, the above list is no longer complete. Below is a table of all the included effects as of firmware 4.06:
+
+Reverbs
+* Hall Reverb
+* Ambience
+* Rich Plate Reverb
+* Room Reverb
+* Chaber Reverb
+* Plate Reverb
+* Vintage Reverb
+* Vintage Room
+* Gated Reverb
+
+***
+
+Reverse Reverb
+
+***
+
+Delays
+* Stereo Delay
+* Triple Delay
+* Rhythm Delay
+
+***
+
+Modulation
+* Stereo Chorus
+* Stereo Flanger
+* Stereo Phaser
+* Dimension-C
+* Mood Filter
+* Rotary Speaker
+* Tremolo / Panner
+* Subovtaver
+* Delay + Chamber
+* Chorus + Chamber
+* Flanger + Chamber
+* Delay + Chorus
+* Delay + Flanger
+* Modulation Delay
+
+***
+
+Equalizers 
+* Dual Graphic EQ
+* Stereo Graphic EQ
+* Dual TruEQ
+* Dual DeEsser
+* Stereo DeEsser
+* Stereo Xtec EQ1
+* Dual Xtec EQ1
+* Stereo Xtec EQ5
+* Stereo Xtec EQ5
+Dynamics
+* Wave Designer
+* Precision Limiter
+* Combinator
+* Dual Combinator
+* Fair Comp
+* M/S Fair Comp
+* Dual Fair Comp
+* Leisure Comp
+* Dual Leisure Comp
+* Ultimo Comp
+* Dual Ultimo Comp
+* Dual Enhancer
+* Stereo Enhancer
+* Dual Exciter
+* Stereo Exciter
+
+***
+
+Imaging 
+* Stereo Imager
+* Edison EX1
+* Sound Maxer
+
+***
+
+Harmonics
+* Dual Guitar Amp
+* Stereo Guitar Amp
+* Dual Tube Stage
+* Stereo Tube Stage
+
+***
+
+Pitch
+* Dual Pitch Shifter
+* Stereo Pitch
 
 
+# 3. Routing
+
+## 3.1 General routing in and out of the mixer¨
+To route in the M32, you push the “routing” button to the left of the screen. When routing, you can only route in octet blocks. This means that you can only route in blocks of eight for source, and can't split them up in smaller blocks. 
+
+Input
+* Local 
+    * XLR inputs on the mixer
+* AES50
+    * Stageboxes connected through the AES50 socket on the back
+* Card
+    * The chosen expansion card. USB card installed in the MCT mixer.  
 
 
-# 5 Connecting and controlling the mixer from outside sources
+## 3.2 Headphone routing
+When using the portal for telematic music performance, it will probably be desirable that every musician use headphones for monitoring to avoid feedback issues. This can be done by sending two buses through XLR Out to a headphone amplifier.
 
-## 5.1 Remote Control
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1advqQR9YiSuAabN4pklQPMg2ijC7LXt-" alt="Whoops!" width="auto" />
+</figure>
+
+Choose two unused Mix Buses for routing to the headphone amplifier. For this example, we’ll use Mix Bus 7-8 for Left and Right. Then send all desired channels to either or both Mix Buses.
+By default, Mix Bus 1-14 is routed to XLR Out 1-14 respectively. XLR 15-16 are linked to Main Out L+R. In the Portal, we usually use Mix Bus 1-2 for sending to Zoom, and Mix Bus 8-9 for sending to RME Input 1-8.
+In the Portal, XLR Out 1-8 are physically connected to Stage Box 1 by the screens, and XLR Out 9-16 are physically connected to Stage Box 2 by the RME Interface and LoLa PC.
+If you want to change Post/Pre EQ (for Mix Bus 1-8) or Post/Pre Fader (for Mix Bus 9-16), you can do this in the ‘Sends’ tab of a channel. You’ll probably want your monitoring to be Pre Fader. All Mix Buses 1-8 are Pre Fader, but be sure to check this setting when using Mix Buses 9-16.
+
+# 4. Connecting and controlling the mixer from outside sources
+
+## 4.1 Remote Control
 Besides using the faders and buttons on the mixer, the M32 can also be controlled by using a computer or tablet. This makes the mixer available on any computer or tablet on the same network, so you can change almost all parameters without being physically beside the mixer. BUT this applies only to parameters you are using while mixing. This means that you can't change settings or configurations remotely. 
 
 For doing remote control, you need to connect the device to the mixer. This can be a wifi router or a switch. You plug the router, switch or wifi access point through the “Ethernet” RJ45-plug on the back side of the mixer. The other end of the cat5/6/7 cable should be plugged in one of the LAN ports, not WAN on your router. 
@@ -376,7 +491,7 @@ Now you have complete control over all the basic mix-functions and routing funct
    <img src="https://drive.google.com/uc?&id=1v9-iIH4BISwX9IHcVtUtL7qiputVR3aP" alt="Whoops!" width="auto" />
 </figure>
 
-## 5.2 DAW Control
+## 4.2 DAW Control
 
 Sending and receiving audio from a Digital Audio Workstation (DAW) is fairly easy on the M32. You can both record 32 channels from the M32 and use it as a sound interface, or you can send 32 channels to the M32 to use something called “Virtual Soundcheck”. Virtual Soundcheck (VS) can be used to pre-produce and pre-mix audio stems, that you will later mix live. It’s also handy when you want to get to know the mixer, and experiment on it. VS lets you play around and get the mix you want, without using sources that's linear/live. 
 To set up a virtual soundcheck, you first have to connect your computer to the M32. This can be done easily through the usb-card on the back of the M32. You also have to configure the routing in the mixer. To do this, you go to Routing, select Input from the tabs, and select the channels you want to have input from the card. 
@@ -388,9 +503,9 @@ You can also change between playback or recording. This can be changed in the bo
    <img src="https://drive.google.com/uc?&id=1Rj8FnvOuP85nXCT1tRwrm859hcgqnPbN" alt="Whoops!" width="auto" />
 </figure>
 
-# 6 Extra features
+# 5. Extra features
 
-## 6.1 Talkback
+## 5.1 Talkback
 
 There are multiple ways of doing talkback to the sources in the mixer. But the easiest way is to use the in-built talkback. Here you have multiple functions built in already, so you can configure the talkback to whatever bus or output you want. 
 The in-built talkback function is located on the top right side of the mixer. Here we have two channels, Talk A and Talk B. We also have a XLR microphone input, a level control, and a view button. The view button shows a page on the monitor, so you can control where and how the talkback sends. 
@@ -405,7 +520,7 @@ At the monitor, you can see we can assign the talkbacks to different locations. 
    <img src="https://drive.google.com/uc?&id=1zq80gnEqQBFC_43Wi8Dve_yPrsKV0K_H" alt="Whoops!" width="auto" />
 </figure>
 
-## 6.2 Function buttons / Assign
+## 5.2 Function buttons / Assign
 
 To the right of the mixer, you have function buttons. On the mixer, they are called Assign. You can configure these buttons to control different parameters in the mixer. This includes effects, sends, MIDI, remote, mute and more. This is handy when you want to change parameters easily without going into menus and configurations. You also have three layers of function buttons. This is Layer A, B and C. Each layer can contain its own functions. 
 
@@ -415,7 +530,7 @@ To configure these buttons, you hit the view button on the bottom right of the A
    <img src="https://drive.google.com/uc?&id=1Qb8lz_daV6flIt01SIL5b_un8RRmaNZz" alt="Whoops!" width="auto" />
 </figure>
 
-# 7. Conclusion and troubleshooting 
+# 6. Conclusion and troubleshooting 
 
 After reading this guide, we hope you will know how to operate the most basic functions, and some more advanced functions. Of course this guide does not cover all of the features the Midas M32 has, and you will stumble upon challenges. The best way to learn how the mixer works is to use it. Ask other students, and you can together discover how to solve a challenge. 
 
