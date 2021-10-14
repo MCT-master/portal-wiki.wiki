@@ -167,29 +167,6 @@ Send every channel you want to have reverb to mix bus 7 and 8 by using the ‘Bu
 For mono sources (vocals etc), send the channel to both bus 7 and 8.
 For stereo sources (keyboards, laptop etc), send the left channel to bus 7 and the right channel to bus 8
 
-### 2.1.1 Input (slot 1-8)
-
-For the input effect, I’m going to choose a compressor on slot 5 as an example:
-
-Scroll the sixth encoder so that it highlights the fifth slot ‘fx5’. 
-Scroll the fifth encoder to the ‘Leisure Compressor’ and press the encoder to confirm. 
-Scroll the first encoder to choose which channel you want to place the compressor. Choose another channel with the second encoder for stereo input, alternatively leave it ‘Off’. 
-Pressing the third and/or fourth encoder will deactivate (mute) the insert. 
-Press the sixth encoder or press the right arrow repeatedly to jump to the ‘fx5’ tab for setting the parameters of the compressor. 
-If you want insert effects on slot 1-4, you choose ‘Insert’ as the source with the first and second encoder.
-When using insert effects on slot 1-4, you will have to view the channel settings for the channel you want to insert the effect. 
-Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC with the sixth encoder. For stereo effects, select and press Fx5R:LEC on the second (right) channel. 
-Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
-You can also choose to set inserts for FX 5-8 via the channel view.
-
-<figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1eEwnSNnRiqasWdbfF2OyZKJRmd-smY9t" alt="Whoops!" width="auto" />
-</figure>
-
-TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots.
-
-You can also choose the Main M/C as sources for FX slots 1-4 in addition to Insert and Mix Bus 1-16. For FX slots 5-8 you can choose Main M/C, Main LR, Matrix 1-6 in addition to the 32 Channels and 16 Mix Buses.
-
 ### 2.1.2 Input (slot 1-8)
 
 For the input effect, I’m going to choose a compressor on slot 5 as an example:
