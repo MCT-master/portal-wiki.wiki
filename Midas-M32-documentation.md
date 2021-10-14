@@ -157,38 +157,39 @@ Below are two step-by-step tutorials in how to choose a side-chain/send effect a
 
 ### 2.1.1 Side-chain / Send (slot 1-4)
 For the send effect, I’m going to use mix bus 7-8 and choose a reverb on slot 1 as an example:
- Scroll the sixth encoder so that it highlights the first slot ‘fx1’.
- Scroll the fifth encoder to the ‘Hall Reverb’ and press the encoder to confirm.
-Scroll the first encoder to choose Bus 7 (left input) and press the encoder to choose. Then scroll the second encoder to choose Bus 8 (right input) and press to choose. 
-You can set both inputs to the same channel for mono input to stereo output. For this example, we assume you want to add reverb to a stereo source.
-Pressing the third and/or fourth encoder will mute the effect.
-Press the sixth encoder or press the right arrow to jump to the ‘fx1’ tab for setting the parameters of the reverb.
-Send every channel you want to have reverb to mix bus 7 and 8 by using the ‘Bus Sends’ of the chosen channels.
-For mono sources (vocals etc), send the channel to both bus 7 and 8.
-For stereo sources (keyboards, laptop etc), send the left channel to bus 7 and the right channel to bus 8
+1. Scroll the sixth encoder so that it highlights the first slot ‘fx1’.
+2. Scroll the fifth encoder to the ‘Hall Reverb’ and press the encoder to confirm.
+3. Scroll the first encoder to choose Bus 7 (left input) and press the encoder to choose. Then scroll the second encoder to choose Bus 8 (right input) and press to choose. 
+    - You can set both inputs to the same channel for mono input to stereo output. For this example, we assume you want to add reverb to a stereo source.
+4. Pressing the third and/or fourth encoder will mute the effect.
+5. Press the sixth encoder or press the right arrow to jump to the ‘fx1’ tab for setting the parameters of the reverb.
+6. Send every channel you want to have reverb to mix bus 7 and 8 by using the ‘Bus Sends’ of the chosen channels.
+    - For mono sources (vocals etc), send the channel to both bus 7 and 8.
+    - For stereo sources (keyboards, laptop etc), send the left channel to bus 7 and the right channel to bus 8
 
 ### 2.1.2 Input (slot 1-8)
 
 For the input effect, I’m going to choose a compressor on slot 5 as an example:
 
-Scroll the sixth encoder so that it highlights the fifth slot ‘fx5’. 
-Scroll the fifth encoder to the ‘Leisure Compressor’ and press the encoder to confirm. 
-Scroll the first encoder to choose which channel you want to place the compressor. Choose another channel with the second encoder for stereo input, alternatively leave it ‘Off’.
-Pressing the third and/or fourth encoder will deactivate (mute) the insert. 
-Press the sixth encoder or press the right arrow repeatedly to jump to the ‘fx5’ tab for setting the parameters of the compressor.
-If you want insert effects on slot 1-4, you choose ‘Insert’ as the source with the first and second encoder. 
-When using insert effects on slot 1-4, you will have to view the channel settings for the channel you want to insert the effect. 
-Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC with the sixth encoder. For stereo effects, select and press Fx5R:LEC on the second (right) channel. 
-Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
-You can also choose to set inserts for FX 5-8 via the channel view.
+1. Scroll the sixth encoder so that it highlights the fifth slot ‘fx5’. 
+2. Scroll the fifth encoder to the ‘Leisure Compressor’ and press the encoder to confirm. 
+3. Scroll the first encoder to choose which channel you want to place the compressor. Choose another channel with the second encoder for stereo input, alternatively leave it ‘Off’.
+4. Pressing the third and/or fourth encoder will deactivate (mute) the insert. 
+5. Press the sixth encoder or press the right arrow repeatedly to jump to the ‘fx5’ tab for setting the parameters of the compressor.
+6. If you want insert effects on slot 1-4, you choose ‘Insert’ as the source with the first and second encoder. 
+7. When using insert effects on slot 1-4, you will have to view the channel settings for the channel you want to insert the effect. 
+8. Go to the ‘Config’ tab of the chosen channel, then select and press Fx5L:LEC with the sixth encoder. For stereo effects, select and press Fx5R:LEC on the second (right) channel. 
+9. Press the fifth encoder to activate the insert and scroll it to place the insert Post or Pre the EQ/Dynamics block.  
+    - You can also choose to set inserts for FX 5-8 via the channel view.
 
-<figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1wZCS1bCEeerynZVZjKdCV7Sq39rhoXC9" alt="Whoops!" width="auto" />
+<figure style="float: right">
+   <img src="https://drive.google.com/uc?&id=1wZCS1bCEeerynZVZjKdCV7Sq39rhoXC9" alt="Whoops!" width="225" />
 </figure>
+  
 
-TIP: When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots. 
+> **TIP:** When in the ‘Effects’ screen, you can press the [UTILITY] button to the right of the screen to save and load presets for the different FX slots.  
 
-You can also choose the Main M/C as sources for FX slots 1-4 in addition to Insert and Mix Bus 1-16. For FX slots 5-8 you can choose Main M/C, Main LR, Matrix 1-6 in addition to the 32 Channels and 16 Mix Buses
+> _You can also choose the Main M/C as sources for FX slots 1-4 in addition to Insert and Mix Bus 1-16. For FX slots 5-8 you can choose Main M/C, Main LR, Matrix 1-6 in addition to the 32 Channels and 16 Mix Buses_
 
 
 ## 2.2 Inserts
@@ -196,18 +197,18 @@ You can also choose the Main M/C as sources for FX slots 1-4 in addition to Inse
 If you want to use external hardware to process the channels on the Midas M32, you can use the 6 AUX in/outs behind the console for send/return of external effects. Such external effects could be rack/outboard units, guitar effect pedals or analog synthesizers with Audio In for using its analog filter, among others. 
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1chYJBNnrOdZc8rIHPCpCbL87JTLOhhxV" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1chYJBNnrOdZc8rIHPCpCbL87JTLOhhxV" alt="Whoops!" width="650" />
 </figure>
 
 Here is an example of how to connect an external chorus pedal to the M32 as an insert through AUX 1-2:
 
-Plug AUX Out 1-2 to the Left and Right Inputs of your chorus pedal respectively. 
- Just use AUX 1 if the external effect only has a mono input. 
-Plug the Left and Right Output of your chorus pedal back to the AUX In 1-2 respectively.  
-Just use AUX 1 if the external effect only has a mono output. 
-When using external effects as inserts, you will have to view the channel settings for the channel you want to insert the effect. This is the same procedure as for inserting the internal effects. 
-Go to the ‘Config’ tab of the chosen channel, then select and press ‘AUX 1’ with the sixth encoder. For stereo effects, select and press ‘AUX 2’ on the second (right) channel. 
-Press the fifth encoder to activate the insert and scroll it to place the effect Post or Pre the EQ/Dynamics block.
+1. Plug AUX Out 1-2 to the Left and Right Inputs of your chorus pedal respectively. 
+    - Just use AUX 1 if the external effect only has a mono input. 
+2. Plug the Left and Right Output of your chorus pedal back to the AUX In 1-2 respectively.  
+    - Just use AUX 1 if the external effect only has a mono output. 
+3. When using external effects as inserts, you will have to view the channel settings for the channel you want to insert the effect. This is the same procedure as for inserting the internal effects. 
+4. Go to the ‘Config’ tab of the chosen channel, then select and press ‘AUX 1’ with the sixth encoder. For stereo effects, select and press ‘AUX 2’ on the second (right) channel. 
+5. Press the fifth encoder to activate the insert and scroll it to place the effect Post or Pre the EQ/Dynamics block.
 
 
 ## 2.3 An overview of the plug-ins
@@ -215,126 +216,150 @@ Press the fifth encoder to activate the insert and scroll it to place the effect
 Here is a list of some of the included effects with the original hardware inspiration or description in parenthesis. Some might have been replaced on newer firmware.
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1e9b0XpTtLu-ddJQAT3_FtDBixnlsTQ80" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1e9b0XpTtLu-ddJQAT3_FtDBixnlsTQ80" alt="Whoops!" width="1000" />
 </figure>
-Leisure Compressor (Teletronix’ LA-2A Leveling Amplifier)
+
+* Leisure Compressor (Teletronix’ LA-2A Leveling Amplifier)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1a4nSS9_LyiEpCHfHc2EfEeybipSJ0lp5" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1a4nSS9_LyiEpCHfHc2EfEeybipSJ0lp5" alt="Whoops!" width="1000" />
 </figure>
-Ultimo Compressor (1176LN Limiting Amplifier)  
+
+* Ultimo Compressor (1176LN Limiting Amplifier)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=19547c3TUUEp1-_sHxQ3GBg2-6eTIfbCa" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=19547c3TUUEp1-_sHxQ3GBg2-6eTIfbCa" alt="Whoops!" width="1000" />
 </figure>
-Fair Compressor (Fairchild 670 Tube Compressor)  
+
+* Fair Compressor (Fairchild 670 Tube Compressor)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1yjqXBHVhVaDAa3w4pd0vh0oZEsHSytei" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1yjqXBHVhVaDAa3w4pd0vh0oZEsHSytei" alt="Whoops!" width="1000" />
 </figure>
-Combinator (5-band multiband compressor)  
+
+* Combinator (5-band multiband compressor)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1XsdH-xMatd91YM0CQy5nNFzzxw2yjCAQ" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1XsdH-xMatd91YM0CQy5nNFzzxw2yjCAQ" alt="Whoops!" width="1000" />
 </figure>
-XTEC EQ1 (Pultec EQP-1a)  
+
+* XTEC EQ1 (Pultec EQP-1a)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1bHMvVj88zMI024_SUX533DIe68Q9xe3K" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1bHMvVj88zMI024_SUX533DIe68Q9xe3K" alt="Whoops!" width="1000" />
 </figure>
-XTEC EQ5 (Pultec MEQ5)  
+
+* XTEC EQ5 (Pultec MEQ5)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1Une6Uof-pNyVIuCP1NaucKAGpP1dYdZ6" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1Une6Uof-pNyVIuCP1NaucKAGpP1dYdZ6" alt="Whoops!" width="1000" />
 </figure>
-Sub Octaver (Sub-harmonics generation)  
+
+* Sub Octaver (Sub-harmonics generation)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=13UE-9Fys_yKmcuW6QOHC5EZFO4Kt1R9_" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=13UE-9Fys_yKmcuW6QOHC5EZFO4Kt1R9_" alt="Whoops!" width="1000" />
 </figure>
-Edison EX1 (Stereo field manipulation)  
+
+* Edison EX1 (Stereo field manipulation)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=11HJG06XjrpbxeDWqUcQlc03hZu5IoeHv" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=11HJG06XjrpbxeDWqUcQlc03hZu5IoeHv" alt="Whoops!" width="1000" />
 </figure>
-Sound Maximizer (Sonic Maximizer 482i)  
+
+* Sound Maximizer (Sonic Maximizer 482i)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=10jwx40TVacMyx248e359Tr_AKnqv44n7" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=10jwx40TVacMyx248e359Tr_AKnqv44n7" alt="Whoops!" width="1000" />
 </figure>
-Dimensional Chorus (Roland Dimension-D)  
+
+* Dimensional Chorus (Roland Dimension-D)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1lkomk-tR946Bc1oM8rGNzg1zWHbUfHun" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1lkomk-tR946Bc1oM8rGNzg1zWHbUfHun" alt="Whoops!" width="1000" />
 </figure>
-Modulation Delay (Delay/Chorus/Reverb)  
+
+* Modulation Delay (Delay/Chorus/Reverb)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1D0htyfhOpMO6Yj-4evCooZTBJoba5pE7" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1D0htyfhOpMO6Yj-4evCooZTBJoba5pE7" alt="Whoops!" width="1000" />
 </figure>
-Lexicon 480L (Lexicon 480L – Rich Plate, Room, Rich Chamber)  
+
+* Lexicon 480L (Lexicon 480L – Rich Plate, Room, Rich Chamber)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1QbBSyHWJr8E1cxr5cWtKpIK6bXOUqBQx" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1QbBSyHWJr8E1cxr5cWtKpIK6bXOUqBQx" alt="Whoops!" width="1000" />
 </figure>
-Exciters (Aphex Aural Exciter) & Enhancers (SPL Vitalizer)  
+
+* Exciters (Aphex Aural Exciter) & Enhancers (SPL Vitalizer)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1kngZS_7uFluJ6eaFcmsgPvmnlOBgSO1z" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1kngZS_7uFluJ6eaFcmsgPvmnlOBgSO1z" alt="Whoops!" width="1000" />
 </figure>
-TruEQ Stereo GEQ (Klark Teknik DN360)
 
-This 31-band Graphical EQ (with master fader) can be controlled by the M32’s motorized faders, with channel LCDs showing the corresponding filter frequencies!
+* TruEQ Stereo GEQ (Klark Teknik DN360)
 
-<figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1tRjjOTP2PPlXrUNThDdMUzjcaMn1uY8f" alt="Whoops!" width="auto" />
-</figure>
-Vintage room (Quantec QRS)  
+> This 31-band Graphical EQ (with master fader) can be controlled by the M32’s motorized faders, with channel LCDs showing the corresponding filter frequencies!
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1TR-UphHmiGN9NHygsg41Xwl03Wz1Q1kp" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1tRjjOTP2PPlXrUNThDdMUzjcaMn1uY8f" alt="Whoops!" width="1000" />
 </figure>
-Plate Reverb (Lexicon PCM70)  
+
+* Vintage room (Quantec QRS)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=18F7ZKXFgojHgSkxeM9ae8u13XmbU_gRO" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1TR-UphHmiGN9NHygsg41Xwl03Wz1Q1kp" alt="Whoops!" width="1000" />
 </figure>
-3-Tap Delay (Stereo tap-delay with sub-divisions)  
+
+* Plate Reverb (Lexicon PCM70)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1qCJqqJ_9lr2W2HGKjYVJCnQAYmU8QjaP" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=18F7ZKXFgojHgSkxeM9ae8u13XmbU_gRO" alt="Whoops!" width="1000" />
 </figure>
-Hall Reverb (Lexicon 480L)  
+
+* 3-Tap Delay (Stereo tap-delay with sub-divisions)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1N0oAmPjIwAKxDsoX9Mb0l9Llw7ctazFL" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1qCJqqJ_9lr2W2HGKjYVJCnQAYmU8QjaP" alt="Whoops!" width="1000" />
 </figure>
-Flanger & Delay (Lexicon PCM70)  
+
+* Hall Reverb (Lexicon 480L)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1YMYk72PGf8kQNyXVE5lKumHPkIgminxN" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1N0oAmPjIwAKxDsoX9Mb0l9Llw7ctazFL" alt="Whoops!" width="1000" />
 </figure>
-Wave Designer (SPL Transient Designer)  
+
+* Flanger & Delay (Lexicon PCM70)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1cxrOHmZ6N8naYEYO10mCXKj6YscL-_Aw" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1YMYk72PGf8kQNyXVE5lKumHPkIgminxN" alt="Whoops!" width="1000" />
 </figure>
-Stereo Precision Limiter (Sony Oxford Dynamics)  
+
+* Wave Designer (SPL Transient Designer)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1lv3NhWdGEqZaCiLwxuZk6_7CMsowfW8y" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1cxrOHmZ6N8naYEYO10mCXKj6YscL-_Aw" alt="Whoops!" width="1000" />
 </figure>
-De-Esser (SPL 1239)  
+
+* Stereo Precision Limiter (Sony Oxford Dynamics)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1guue_6A5tIZ8vQa6AXGnaw_9IW1yhCE_" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1lv3NhWdGEqZaCiLwxuZk6_7CMsowfW8y" alt="Whoops!" width="1000" />
 </figure>
-Vintage Reverb (EMT250 Plate Reverb)  
+
+* De-Esser (SPL 1239)  
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1mbPfmLg7x7wf_q79Rxqf14-7OvvEIcv0" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1guue_6A5tIZ8vQa6AXGnaw_9IW1yhCE_" alt="Whoops!" width="1000" />
 </figure>
-Chorus & Chamber (Lexicon PCM70)
+
+* Vintage Reverb (EMT250 Plate Reverb)  
+
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1mbPfmLg7x7wf_q79Rxqf14-7OvvEIcv0" alt="Whoops!" width="1000" />
+</figure>
+
+* Chorus & Chamber (Lexicon PCM70)
 
 As the Midas M32 keep getting more powerful from firmware updates since it’s release in 2014, the above list is no longer complete. Below is a table of all the included effects as of firmware 4.06:
 
@@ -351,7 +376,7 @@ Reverbs
 
 ***
 
-Reverse Reverb
+* Reverse Reverb
 
 ***
 
@@ -447,13 +472,13 @@ Input
 When using the portal for telematic music performance, it will probably be desirable that every musician use headphones for monitoring to avoid feedback issues. This can be done by sending two buses through XLR Out to a headphone amplifier.
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1advqQR9YiSuAabN4pklQPMg2ijC7LXt-" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1advqQR9YiSuAabN4pklQPMg2ijC7LXt-" alt="Whoops!" width="700" />
 </figure>
 
-Choose two unused Mix Buses for routing to the headphone amplifier. For this example, we’ll use Mix Bus 7-8 for Left and Right. Then send all desired channels to either or both Mix Buses.
-By default, Mix Bus 1-14 is routed to XLR Out 1-14 respectively. XLR 15-16 are linked to Main Out L+R. In the Portal, we usually use Mix Bus 1-2 for sending to Zoom, and Mix Bus 8-9 for sending to RME Input 1-8.
-In the Portal, XLR Out 1-8 are physically connected to Stage Box 1 by the screens, and XLR Out 9-16 are physically connected to Stage Box 2 by the RME Interface and LoLa PC.
-If you want to change Post/Pre EQ (for Mix Bus 1-8) or Post/Pre Fader (for Mix Bus 9-16), you can do this in the ‘Sends’ tab of a channel. You’ll probably want your monitoring to be Pre Fader. All Mix Buses 1-8 are Pre Fader, but be sure to check this setting when using Mix Buses 9-16.
+1. Choose two unused Mix Buses for routing to the headphone amplifier. For this example, we’ll use Mix Bus 7-8 for Left and Right. Then send all desired channels to either or both Mix Buses.
+    - By default, Mix Bus 1-14 is routed to XLR Out 1-14 respectively. XLR 15-16 are linked to Main Out L+R. In the Portal, we usually use Mix Bus 1-2 for sending to Zoom, and Mix Bus 8-9 for sending to RME Input 1-8.
+    - In the Portal, XLR Out 1-8 are physically connected to Stage Box 1 by the screens, and XLR Out 9-16 are physically connected to Stage Box 2 by the RME Interface and LoLa PC.
+2. If you want to change Post/Pre EQ (for Mix Bus 1-8) or Post/Pre Fader (for Mix Bus 9-16), you can do this in the ‘Sends’ tab of a channel. You’ll probably want your monitoring to be Pre Fader. All Mix Buses 1-8 are Pre Fader, but be sure to check this setting when using Mix Buses 9-16.
 
 # 4. Connecting and controlling the mixer from outside sources
 
