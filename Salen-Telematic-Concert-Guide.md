@@ -1,5 +1,5 @@
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=16V_VkCCda_5fivCBQUcGg0PtP9cAgQKe" alt="Stage with projector projecting over it!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1hpfn0-9XrpO_5KOY-bxE64JmEo0N6ubC" alt="Stage with projector projecting over it!" width="auto" />
 </figure>
 
 ## 1. **Introduction and background**
@@ -87,7 +87,7 @@ The setup used:
 The streaming-computer accepted two feeds from two USB video cards. This is handled by OBS by using scenes. OBS is already great for streaming video to the internet, and it is a powerful tool for manipulating live video. By creating different scenes with different content, this can be switched live, so the livestream provides varying content. 
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1WRiMNLN6mpV2_0IlT4a5pSYHlmfDyxV" alt="Showing the technical booth." width="auto" />
+   <img src="https://drive.google.com/uc?&id=1cjT8LH5VzICGJzUwK_rAZXptPWGzoc3n" alt="Showing the technical booth." width="auto" />
 </figure>
 
 
