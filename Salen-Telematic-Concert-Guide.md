@@ -23,12 +23,12 @@ Hardware (without stage-equipment)
 
 * LOLA Rack
     * LOLA Camera
-* M32
+* [M32 Mixer](https://github.com/MCT-master/portal-wiki/wiki/Midas-M32-documentation)
 * Streaming Computer
     * 2x HDMI to USB video-cards
 * Visualiser Computer
 * HDMI splitter
-* Low latency monitors
+* Low latency monitor
 * 1x USB3 Cable 
 * 2x Projectors
 * 3x Cat6 Ethernet
@@ -37,12 +37,13 @@ Hardware (without stage-equipment)
 
 Software
 
-* OBS
-* RME Totalmix
-* LOLA - Low Latency AV Streaming System
-* Dante 
-    * Dante Virtual Soundcard
-    * Dante Controller
+* [OBS](https://obsproject.com/)
+* [RME Totalmix](https://www.rme-audio.de/totalmix-fx.html)
+* [LOLA - Low Latency AV Streaming System](https://lola.conts.it/)
+* [Dante](https://www.audinate.com/) 
+    * [Dante Virtual Soundcard](https://www.audinate.com/products/software/dante-virtual-soundcard)
+    * [Dante Controller](https://www.audinate.com/products/software/dante-controller)
+* [VLC](https://www.videolan.org/vlc/)
 
 ## **2.2 Setup**
 
@@ -91,6 +92,7 @@ The streaming-computer accepted two feeds from two USB video cards. This is hand
 
 
 
+## **2.2.3 Routing plan**
 
 <figure style="float: none">
    <img src="https://drive.google.com/uc?&id=1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4" alt="Salen Routing-diagram" width="auto" />
@@ -98,7 +100,7 @@ The streaming-computer accepted two feeds from two USB video cards. This is hand
 
 _Ruting-diagram showing all of the connections done between the different parts of the setup_
 
-## **2.2.3 Routing diagrams**
+
 
 |               |            |                            |         |                     |        |                                |         |                 |                                                         |
 |---------------|------------|----------------------------|---------|---------------------|--------|--------------------------------|---------|-----------------|---------------------------------------------------------|
