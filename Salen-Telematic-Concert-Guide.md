@@ -49,8 +49,11 @@ Software
 The routing is split into audio and video routing, using multiple different types of cable and standards. Below is a guide on how we set up the routing.
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4" alt="Salen Routing-diagram" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1cjT8LH5VzICGJzUwK_rAZXptPWGzoc3n" alt="Showing the technical booth." width="auto" />
 </figure>
+
+_A image of the technical booth taken from the M32 mixer's position. From left to right: Visual Computer connected to the projector, streaming computer, and LOLA computer._
+
 
 ## **2.2.1 Audio**
 
@@ -59,7 +62,7 @@ The LOLA computer receives and sends audio over LOLA to the other LOLA computer.
 The M32 handles three mixes:
 
 1. FOH mix for the audience:
-* A stereo mix of both localisations for the audience in Salen.
+* A stereo mix of both locations for the audience in Salen.
 2. LOLA mix for the performers in the other location:
 * A stereo mix sent to the other location via LOLA.
 3. Livestream mix to the streaming computer:
@@ -86,12 +89,14 @@ The setup used:
 
 The streaming-computer accepted two feeds from two USB video cards. This is handled by OBS by using scenes. OBS is already great for streaming video to the internet, and it is a powerful tool for manipulating live video. By creating different scenes with different content, this can be switched live, so the livestream provides varying content. 
 
+
+
+
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1cjT8LH5VzICGJzUwK_rAZXptPWGzoc3n" alt="Showing the technical booth." width="auto" />
+   <img src="https://drive.google.com/uc?&id=1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4" alt="Salen Routing-diagram" width="auto" />
 </figure>
 
-
-A image of the technical booth taken from the M32 mixer's position. From left to right: Visual Computer connected to the projector, streaming computer, and LOLA computer. 
+_Ruting-diagram showing all of the connections done between the different parts of the setup_
 
 ## **2.2.3 Routing diagrams**
 
