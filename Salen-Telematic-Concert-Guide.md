@@ -1,6 +1,6 @@
-
-![Stage with projector projecting over it. ](https://drive.google.com/file/d/16V_VkCCda_5fivCBQUcGg0PtP9cAgQKe/view?usp=sharing)
-
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=16V_VkCCda_5fivCBQUcGg0PtP9cAgQKe" alt="Stage with projector projecting over it!" width="auto" />
+</figure>
 
 ## 1. **Introduction and background**
 
@@ -48,7 +48,9 @@ Software
 
 The routing is split into audio and video routing, using multiple different types of cable and standards. Below is a guide on how we set up the routing.
 
-![Salen Routing-diagram](https://drive.google.com/file/d/1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4/view?usp=sharing)
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4" alt="Salen Routing-diagram" width="auto" />
+</figure>
 
 ## **2.2.1 Audio**
 
@@ -84,7 +86,11 @@ The setup used:
 
 The streaming-computer accepted two feeds from two USB video cards. This is handled by OBS by using scenes. OBS is already great for streaming video to the internet, and it is a powerful tool for manipulating live video. By creating different scenes with different content, this can be switched live, so the livestream provides varying content. 
 
-![Showing the technical booth. ](https://drive.google.com/file/d/1WRiMNLN6mpV2_0IlT4a5pSYHlmfDyxV-/view?usp=sharing)
+<figure style="float: none">
+   <img src="https://drive.google.com/uc?&id=1WRiMNLN6mpV2_0IlT4a5pSYHlmfDyxV" alt="Showing the technical booth." width="auto" />
+</figure>
+
+
 A image of the technical booth taken from the M32 mixer's position. From left to right: Visual Computer connected to the projector, streaming computer, and LOLA computer. 
 
 ## **2.2.3 Routing diagrams**
