@@ -44,7 +44,7 @@ For those especially interested, we'll briefly walk through the instrument rig u
 
 The musicians engaged in both digital and analogue instruments, treated through various effects.<br />
 
-Arvid had <something domething> on his half.<br /> 
+Arvid had a Korg MS-20 Mini going through an Empress Superdelay pedal, a macbook with a Pure Data patch based on beesounds, an iphone with a Noise generator and Kaospad Pure Data patch running through Mobmuplat, and the awesome Gecho Loopsynth for some ambience. The empress superdelay also has a looper, which enabled him to loop whatever he played on the Korg MS-20 mini.<br /> 
 
 Kristian used a small keyboard to control an analogue semi-modular synthesizer with MIDI and CV, going through a phaser effect. The keyboard could also send MIDI to a digital modular synthesizer/FX pedal, which was routed directly to our final sub-mixer. He had various other small gadgets, both glitchy and granular in nature. Combined, the instrument rig could be percussive, melodic and harmonic. These gadgets went through a small mixer, which had its output routed through a reverb effect. The last stop was our sub-mixer, mixing both Arvids and Kristians instruments, sending 2 channels to the LOLA4 rack.
 
