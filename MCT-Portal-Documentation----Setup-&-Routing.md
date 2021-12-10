@@ -59,7 +59,7 @@ Below is a full routing plan for the Portal.
 
 ## Troubleshooting
 
-- if the PTZ (Pan–Tilt–Zoom) camera is not working:
+- <style color=blue>if</style> the PTZ (Pan–Tilt–Zoom) camera is not working:
    - Turn it on with the remote.
    - Check that the switch button behind the camera is turned ON.
 - elif the iPad does not have an internet connection:
