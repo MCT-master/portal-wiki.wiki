@@ -85,7 +85,7 @@ The setup used:
     * HDMI splitter for stage-projector and stage video-monitor. This one provides videofeed of the performers in the other location.
 * LOLA HDMI out 3:
     * Mirrors _HDMI out 2_ and sends it to the streaming computer, then into OBS to enable steam of remote performers. 
-* LOLA HDMI out 4
+* LOLA HDMI out 4:
     * Sends the camera that transmits video to the other location to the streaming computer, then into OBS to enable stream of local performers. 
 
 The streaming-computer accepted two feeds from two USB video cards. This is handled by OBS by using scenes. OBS is already great for streaming video to the internet, and it is a powerful tool for manipulating live video. By creating different scenes with different content, this can be switched live, so the livestream provides varying content. 
@@ -98,7 +98,7 @@ The streaming-computer accepted two feeds from two USB video cards. This is hand
    <img src="https://drive.google.com/uc?&id=1g8D-HWmoqm-ogy-hpKVK2hLJJpEa1vr4" alt="Salen Routing-diagram" width="auto" />
 </figure>
 
-_Ruting-diagram showing all of the connections done between the different parts of the setup_
+_Routing-diagram showing the connections done between components in the setup_
 
 
 
