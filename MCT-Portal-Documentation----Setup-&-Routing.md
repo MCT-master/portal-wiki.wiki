@@ -58,7 +58,7 @@ Below is a full routing plan for the Portal.
 
 
 ## Troubleshooting
-
+<style>p{color:red;}</style>
 - <style color=blue>if</style> the PTZ (Pan–Tilt–Zoom) camera is not working:
    - Turn it on with the remote.
    - Check that the switch button behind the camera is turned ON.
