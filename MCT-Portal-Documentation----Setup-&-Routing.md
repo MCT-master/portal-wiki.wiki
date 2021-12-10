@@ -56,10 +56,9 @@ Below is a full routing plan for the Portal.
 
 ![Routing Plan](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/7e361915b35671de9d3261d2ab724e21afb089aa/assets/image/2021_10_13_joachipo_routing_plan.jpg)
 
-
 ## Troubleshooting
-<style>p{color:red;}</style>
-- <style color=blue>if</style> the PTZ (Pan–Tilt–Zoom) camera is not working:
+
+- if the PTZ (Pan–Tilt–Zoom) camera is not working:
    - Turn it on with the remote.
    - Check that the switch button behind the camera is turned ON.
 - elif the iPad does not have an internet connection:
