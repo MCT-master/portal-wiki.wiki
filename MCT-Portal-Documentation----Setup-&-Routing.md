@@ -62,27 +62,19 @@ Below is a full routing plan for the Portal.
 - if the PTZ (Pan–Tilt–Zoom) camera is not working:
    - Turn it on with the remote.
    - Check that the switch button behind the camera is turned ON.
-
-elif the iPad does not have an internet connection:
-
-The iPad is connected by ethernet. Check if there is an ethernet cable connected. If not, connect the iPad to the 79-nett Cisco router by ethernet cable yourself.
-Verify that the 79-nett Cisco is connected to the outlet in the wall.
-
-elif Zoom does not work in the iPad:
-
-Check that the MAIN Zoom computer is turned on (the one next to the HDMI matrix).
-
-elif I cannot log in to the Zoom computer:
-
-Click users in the lower left corner of the main TVs, then log back in.
-Activate the remote keyboard and mouse.
-
-elif there is no sound coming from the speakers:
-
-Check that the MIDAS is routed properly. You can quickly recall the default scene by clicking the View button directly on the console, scrolling over to scenes, pick the “MCT-PORTAL-2021” show, and hit load. For more detailed information on the MIDAS, see https://github.com/MCT-master/portal-wiki/wiki/Midas-M32-documentation. 
-Check that your outputs are routed to the Main Stereo. If you are trying to output sound from a Zoom conference, select the from Zoom channels (23-24) and see if the Main Stereo button is highlighted on the Main Bus panel. 
-Check that the main stereo speakers are turned ON.
-Check that the Stagebox is turned ON.
-The XLR cable might be faulty. Try a new XLR cable.
-
-else YOU DID GREAT !
+- elif the iPad does not have an internet connection:
+   - The iPad is connected by ethernet. Check if there is an ethernet cable connected. If not, connect the iPad to the 79-nett Cisco router by ethernet 
+   - cable yourself.
+   - Verify that the 79-nett Cisco is connected to the outlet in the wall.
+- elif Zoom does not work in the iPad:
+   - Check that the MAIN Zoom computer is turned on (the one next to the HDMI matrix).
+- elif I cannot log in to the Zoom computer:
+   - Click users in the lower left corner of the main TVs, then log back in.
+   - Activate the remote keyboard and mouse.
+- elif there is no sound coming from the speakers:
+   - Check that the MIDAS is routed properly. You can quickly recall the default scene by clicking the View button directly on the console, scrolling over to scenes, pick the “MCT-PORTAL-2021” show, and hit load. For more detailed information on the MIDAS, see https://github.com/MCT-master/portal-wiki/wiki/Midas-M32-documentation. 
+   - Check that your outputs are routed to the Main Stereo. If you are trying to output sound from a Zoom conference, select the from Zoom channels (23-24) and see if the Main Stereo button is highlighted on the Main Bus panel. 
+   - Check that the main stereo speakers are turned ON.
+   - Check that the Stagebox is turned ON.
+   - The XLR cable might be faulty. Try a new XLR cable.
+- else YOU DID GREAT !
