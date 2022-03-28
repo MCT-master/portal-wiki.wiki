@@ -48,7 +48,7 @@ The sound from the other location was broadcasted using a stereo pair of Genelec
 
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1ai-8VqxhI8_V469RBWCfSvlt0TqWe4P9" alt="Whoops!" width="90%" />
+   <img src="https://drive.google.com/uc?&id=1ai-8VqxhI8_V469RBWCfSvlt0TqWe4P9" alt="Whoops!" width="auto" />
 </figure>
 
 This is a brief explanation of the audio routing in the Dungeon. We had to make some specific routing choices worth mentioning, since this room has a Mackie 32-8 analogue mixing console not as flexible as the digital Midas M32 in the Portal.
