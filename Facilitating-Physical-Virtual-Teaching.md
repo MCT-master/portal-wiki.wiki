@@ -1,5 +1,3 @@
-# Facilitating Physical-Virtual Teaching
-
 ## Introduction
 This wiki-page is a run-through of a physical-virtual teaching setup without using zoom for audio. 
 
