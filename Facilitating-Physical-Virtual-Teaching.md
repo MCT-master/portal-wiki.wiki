@@ -48,16 +48,16 @@ The sound from the other location was broadcasted using a stereo pair of Genelec
 
 
 <figure style="float: none">
-   <img src="https://drive.google.com/uc?&id=1ai-8VqxhI8_V469RBWCfSvlt0TqWe4P9" alt="Whoops!" width="auto" />
+   <img src="https://drive.google.com/uc?&id=1ai-8VqxhI8_V469RBWCfSvlt0TqWe4P9" alt="Whoops!" width="90%" />
 </figure>
 
 This is a brief explanation of the audio routing in the Dungeon. We had to make some specific routing choices worth mentioning, since this room has a Mackie 32-8 analogue mixing console not as flexible as the digital Midas M32 in the Portal.
 
-The audio routing in the Dungeon was a bit cumbersome, as the analogue mixer we currently use has its limitations (and flaws). Some time was spent in troubleshooting noisy signals by trying out different cables, connectors, channel strips and speakers. In the end we found that the main left output was noisy and affected the audio signal. This is the reason for us using bus send 7-8 as our main output, connected to the left/right speakers, for this session. We would’ve used the regular Main L/R output, if working properly.
+The audio routing in the Dungeon was a bit cumbersome, as the analogue mixer we currently use has its limitations (and flaws). Some time was spent in troubleshooting noisy signals by trying out different cables, connectors, channel strips and speakers. In the end we found that the main left output was noisy and affected the audio signal. This is the reason for us using bus sends 7-8 connected to the left/right speakers as our main output for this session. We would’ve used the regular Main L/R outputs if they worked properly.
 
 The AKG G30 (Goose-Mic) was routed to both bus 3 and 4 to center the lecturer in the middle of the stereo field. In the diagram, the outputs of the mixer show the actual bus output channels suggested for a working setup with our current hardware. All soundcard I/O channels and mixer input channels are otherwise chosen as deemed appropriate for the occasion.
 
-In our setup, the 4 channels sent through the network were divided into two stereo groups: Microphones L/R (channel 1-2) and AUX L/R (channel 3-4).
+In our setup, the 4 channels sent through the network were divided into two stereo groups: Microphones L/R (channels 1-2) and AUX L/R (channels 3-4).
 
 
 ## 2. Video Setup
