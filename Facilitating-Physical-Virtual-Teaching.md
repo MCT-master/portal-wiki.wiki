@@ -1,3 +1,5 @@
+Jakob Høydal, Joachim Poutaraud, Hugh Alexander von Arnim, Sofia González Muñoz, Oliver Getz Rodahl, Arvid Andreas Falch, Kristian Wentzel, Joseph Clemente 
+
 ## Introduction
 This wiki-page is a run-through of a physical-virtual teaching setup without using zoom for audio. 
 
