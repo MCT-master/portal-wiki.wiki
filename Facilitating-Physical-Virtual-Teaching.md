@@ -70,7 +70,7 @@ When doing hybrid teaching, two screens are often better than one:
 This strategy allows the teacher to see their students and not feel like they are talking into a wall while displaying content on one of the screens, and students will feel like part of a classroom environment. When employing a setup with more than 1 screen, take care to reduce physical stress and encourage interaction.
 
 ### 2.1 Video Routing
-For a complete guide to video communications setup in the Portal and Video room, see [insert link to Portal Setup wiki]. This setup is tested with a pair of PTZ cameras.
+For a complete guide to video communications setup in the Portal and Video room, see [MCT Portal Documentation Setup & Routing](https://github.com/MCT-master/portal-wiki/wiki/MCT-Portal-Documentation----Setup-&-Routing). This setup is tested with a pair of PTZ cameras.
 
 ### 2.2 Camera Setup
 To make communications feel conversational and natural, for each location, aim a camera at the students and teacher from the front and place it below. This way, they will be facing each other through the video conferencing tool of your choice. This strategy will also limit any unnatural twisting and turning of the neck when communicating or retrieving information from 
@@ -89,7 +89,7 @@ There are currently two options for using a projector:
 If your LoLa Portable Rack Projector is blinding the camera facing the participants, place the projector below or next to the camera and tilt it to taste.
 
 ### 2.4 Video configurations that does not work:
-* Screens perpendicular to the participants (fig. 1). This causes too much physical stress.
+* Screens perpendicular to the participants (fig. 2). This causes too much physical stress.
 
 
 ## 3. Teleconferencing
