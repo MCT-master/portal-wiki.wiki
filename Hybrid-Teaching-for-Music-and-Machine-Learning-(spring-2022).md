@@ -16,7 +16,7 @@ We did two trials with two different setups based on the concept of extending th
 
  _Figure 1 - Stero-Spatialisation_
 
-**Setup B)** _Multi-spatialisation_ was an attempt to extend space without focus on a central screen/speaker array. This comprised four microphones on each side, projecting to four speakers on both sides. See attachment blah for the initial layout, and attachment blah for microphone-to-speaker projection. 
+**Setup B)** _Multi-spatialisation_ was an attempt to extend space without focus on a central screen/speaker array. This comprised four microphones on each side, projecting to four speakers on both sides. See figure 2 for the initial layout, and section 4 for microphone-to-speaker projection. 
 
 <figure style="float: none">
    <img src="https://drive.google.com/uc?&id=146vezM9xeyRavywBQ7-VOvYZ6horXHTQ" alt="Whoops!" width="1500" />
