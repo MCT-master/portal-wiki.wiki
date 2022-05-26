@@ -30,4 +30,4 @@ In order to post a promotional Instagram story, it’s important to take the fol
 - Use different colors for the text to emphasize certain words and to make sure that the text is visible in contrast with the other visual content. Also choose a font that fits the kind of event you are promoting.
 - Be selective with what you post and how often:
 * *  Posting several stories about the same thing might get boring and cause the viewers to skip after a couple of them, even if the last ones are about different content.
-o	Posting an abundance of stories in a short span of time might make viewers feel overwhelmed and also cause them to skip the stories after the first few ones.
+ *Posting an abundance of stories in a short span of time might make viewers feel overwhelmed and also cause them to skip the stories after the first few ones.
