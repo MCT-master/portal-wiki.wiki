@@ -17,7 +17,7 @@ To recognize hand gestures, we use the Python library [Mediapipe](https://pypi.o
 <p align=center>Code and instructions for setting up the program can be found <a href="https://github.com/joachimpoutaraud/real-time-hand-gesture-recognition-for-audio-processing">here</a></center></p>
 
 ## **Video routing for audience**
-The interactive system created had a graphical interface to display what was going on. This system was located in the portal at Zeb, but the audience was located at Vilhelm Bjerknes hus at the library. 
+The [Motion Controlled Interactive System](https://mct-master.github.io/motion-tracking/2022/05/20/hughav-mo-cap-reconfigurations.html) had a graphical interface to display what was going on. This system was located in the portal at Zeb, but the audience was located at Vilhelm Bjerknes hus at the library. 
 We wanted to display the graphical output of the interactive system at ZEB for the audience at the library. This meant that we had to show both the live camera-feed and a screen-share at the same time. The problem with this is that the [NMP-kits](https://github.com/MCT-master/NMP-Portable-Kits 
 ) which displays the camera-feed cant run any other program than LOLA, meaning we had to display two video signals at one screen at the same time.
 
