@@ -14,4 +14,4 @@ To recognize hand gestures, we use the Python library [Mediapipe](https://pypi.o
 <img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_21_joachipo_webcam.png" alt="Webcam Tool"/><br>
 </p>
 
-Code and instructions for setting up the program can be found [here](https://github.com/joachimpoutaraud/real-time-hand-gesture-recognition-for-audio-processing).
+<center>Code and instructions for setting up the program can be found [here](https://github.com/joachimpoutaraud/real-time-hand-gesture-recognition-for-audio-processing).</center>
