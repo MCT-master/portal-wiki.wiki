@@ -35,7 +35,7 @@ If you ever need to get a hold of the people in charge of the IMV’s or the Sci
 * Linn Katrine Hirsti (Science Library, Facebook & Instagram): [l.k.hirsti@ub.uio.no](mailto:l.k.hirsti@ub.uio.no)
 * Julie Øderud Danielsen (IMV, Facebook): [j.o.danielsen@imv.uio.no](mailto:j.o.danielsen@imv.uio.no)
 
-### *Posting Instagram Stories**
+### **Posting Instagram Stories**
 In order to post a promotional Instagram story, it’s important to take the following factors into account:
 - Whether you post a photo or a video, it has to be clear what the content is depicting. Make sure that the visual content is not blurry and that people can understand what is going on without a lengthy explanation.
 - Add relevant information without crowding the screen with text, so as to avoid covering the other visual content. A good plan is to stick to time, location and name of the event (ideally, the name would be self-explanatory).
