@@ -12,6 +12,7 @@ The audio routing for the LoLa rack used in the Science Library was based on the
 6. Joachim Rig (R)
 7. Speaker Mic
 8. Talkback Mic
+
 11. Network Audio (L)
 12. Network Audio (R)
 
