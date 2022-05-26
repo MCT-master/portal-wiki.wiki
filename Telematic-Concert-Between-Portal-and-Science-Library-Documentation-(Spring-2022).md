@@ -28,7 +28,7 @@ We wanted to display the graphical output of the interactive system at ZEB for t
 Using the screen-share function of Zoom, the interactive music system shared their screen over the internet. This could be mixed together with the HDMI-signal from the NMP-kit going to the projector, using the [Blackmagic ATEM mini’s](https://www.blackmagicdesign.com/products/atemmini) picture-in-picture function. This was the best solution that we were able to do for this concert. This made the camera-feed from ZEB still able to have a low latency for the audience, but the screen-share from the Zoom-feed did not offer low latency and high framerate, resulting in a sporadic feed for the audience. This worked well enough for what we wanted to do, but a better solution should be made which is more stable. 
 
 
-## **Social Media**
+## **Promotion and Social Media**
 
 ### **Contact information for the Social Media representatives**
 If you ever need to get a hold of the people in charge of the IMV’s or the Science Library’s social media accounts, here’s their info:
