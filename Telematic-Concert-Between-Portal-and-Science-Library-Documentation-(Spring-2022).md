@@ -92,10 +92,7 @@ Next, consider the documentation format, where it will be accessible, and why. A
 
 Finally, plan out some prompts for participants that will get them talking. Good questions start with how and why, and will often provide the most insightful responses in turn. If you’re thinking of doing a vlog-style video, consider narrating the video a bit more than we did as well, so your audience knows what’s happening and why.
 
-<figure style="float: none">
-  <iframe src="https://drive.google.com/file/d/1pN88gwBn3dm7KsohlEY_YTiYk8Se3yrK/preview" width="640" height="480" allow="autoplay"></iframe>
-  <figcaption><i>Take a look behind the Scenes!</i></figcaption>
-</figure>
+Video link: https://drive.google.com/file/d/18Sa-wyyH4_hXrqppESTm-6xii_SlCxhE/view?usp=sharing
 
 ## **Promotion and Social Media**
 
