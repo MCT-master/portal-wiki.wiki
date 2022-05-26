@@ -42,7 +42,7 @@ The set up for the second part of the concert mainly focus on generating and pro
 
 **Motion Controlled Interactive System**
 
-[Blogpost](https://mct-master.github.io/motion-tracking/2022/05/20/hughav-mo-cap-reconfigurations.html) 
+The motion controlled interactive system allows the users to configure shapes and sounds through the placement and motion of rigid bodies with the Portal's OptiTrak Motive system. Read more about it [here](https://mct-master.github.io/motion-tracking/2022/05/20/hughav-mo-cap-reconfigurations.html). 
 
 **Gestural Interactions for Multi-parameter Audio Control**
 
