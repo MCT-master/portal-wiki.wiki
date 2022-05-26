@@ -18,12 +18,15 @@ The audio routing for the LoLa rack used in the Science Library was based on the
 ```
 
 **Routing of the audio from the Portal**
+
 Since both Joachim and Kristian needed to individually get the audio from the Portal into their respective setups, the group outputs were used for this. Group output 1-2 where used to send network audio to Kristian, and group output 3-4 where used to send network audio to Joachim. Kristians rig played along with the network audio in the first part, while Joachims rig processed the network audio with the network audio channels muted in the second part. The soundcard in Joachims rig, however, had a knob for crossfading between the “dry” (network audio) and “wet” (processed audio) signals.
 
 **Monitoring**
+
 We used the PFL (pre-fader listen) buttons for monitoring, and connected the monitor wedge to the [Monitor Out] jack. This gave us no control of individual signal levels, but made us quickly able to punch in and out channels from the monitor instead of using the AUX 3-4 knobs. Since the first part of our concert needed network audio sent to the monitor and stereo out, but the second part shouldn't have any original network audio in the monitor or stereo out (just the processed version from Joachims rig), this was a nice alternative for our setting.
 
 **Gain control of network audio**
+
 To have more hands-on control of the incoming network signal, we changed from the suggested channels 15-16 to channels 11-12. We did this because stereo channels from 9-12 have gain knobs, which the channels from 13-16 don’t have. The signal from the network could be a bit too hot, so it was necessary to be able to reduce the gain. (This gain reduction could’ve been done on the soundcard, or even in the Portal end, but it was a good feature to have more hands-on control on the mixer.)
 
 
