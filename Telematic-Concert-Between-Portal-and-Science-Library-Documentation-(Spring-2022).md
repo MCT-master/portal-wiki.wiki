@@ -4,6 +4,7 @@ At the Science Library stage, we had 3 performers with a stereo setup each, a sp
 The audio routing for the LoLa rack used in the Science Library was based on the user guide found at [this](https://github.com/MCT-master/NMP-Portable-Kits/wiki/4.-Hardware-User-Guide#mixer) Wiki-page. We had some special demands for our setup which made us change the routing in some ways, as explained below.
 
 **Input list**
+```
 1. Joseph Drum Pad (L)
 2. Joseph Drum Pad (R)
 3. Kristian Rig (L)
@@ -12,9 +13,9 @@ The audio routing for the LoLa rack used in the Science Library was based on the
 6. Joachim Rig (R)
 7. Speaker Mic
 8. Talkback Mic
-
 11. Network Audio (L)
 12. Network Audio (R)
+```
 
 **Routing of the audio from the Portal**
 Since both Joachim and Kristian needed to individually get the audio from the Portal into their respective setups, the group outputs were used for this. Group output 1-2 where used to send network audio to Kristian, and group output 3-4 where used to send network audio to Joachim. Kristians rig played along with the network audio in the first part, while Joachims rig processed the network audio with the network audio channels muted in the second part. The soundcard in Joachims rig, however, had a knob for crossfading between the “dry” (network audio) and “wet” (processed audio) signals.
