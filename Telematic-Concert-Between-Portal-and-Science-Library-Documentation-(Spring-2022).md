@@ -35,6 +35,21 @@ The setup for our first part was based around the core concept of using gestural
 
 The only change in routing with regard to Kristians original extended keyboard design is that the network audio was sent, through the mixers group output 1-2, to his keyboard input jacks. This made it possible to manipulate both the network and keyboard audio in a straight-forward way.
 
+## Portal Routing
+
+**Audio**
+
+Audio routing was a relatively simple process. There were only three inputs, the guitar for performance 1, the output of the sonification computer for performance 2, and the talkback microphone for communicating with the Science Library. These were routed as inputs to the LOLA rack. The stereo output of the LOLA rack, including the received audio from the Science Library, were routed to the MIDAS mixer in order to enable playback over the room speaker array.
+
+**Video**
+
+Video requirements for performance 1 was simple. The received LOLA video was simply to be displayed on the performer's monitor and on the NEC TVs. However, performance 2 had slightly more complicated requirements. The output of the performance display computer was required to be routed to the NEC TVs for the performers physically present with the mocap system. As a result, the video feed received over LOLA was to be displayed on the Sony TV. In order to meet the different needs of each performance, all video, both local and received, were routed over the HDMI matrix. This allowed a quick change in routing between the performances. For more information on the method through which two video feeds were streamed between locations, see the section **Video routing for audience**.
+
+**Routing Diagram**
+
+<p align="center">
+<img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_26_hughav_portal_concert_routing.jpg" alt="Webcam Tool"/><br>
+</p>
 
 ## **Telematic Interactive Systems**
 
@@ -44,7 +59,7 @@ The set up for the second part of the concert mainly focus on generating and pro
 
 
 <p align="center">
-<img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_26_hughav_mo_cap_performers.png" alt="Mo Cap Performers"/><br>
+<img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_26_hughav_mo_cap_performers.png" alt="Portal Routing"/><br>
 </p>
 
 The motion controlled interactive system allows the users to configure shapes and sounds through the placement and motion of rigid bodies with the Portal's OptiTrak Motive system. Read more about it [here](https://mct-master.github.io/motion-tracking/2022/05/20/hughav-mo-cap-reconfigurations.html). 
