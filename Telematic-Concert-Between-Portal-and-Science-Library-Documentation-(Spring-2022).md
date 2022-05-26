@@ -29,12 +29,6 @@ We used the PFL (pre-fader listen) buttons for monitoring, and connected the mon
 
 To have more hands-on control of the incoming network signal, we changed from the suggested channels 15-16 to channels 11-12. We did this because stereo channels from 9-12 have gain knobs, which the channels from 13-16 don’t have. The signal from the network could be a bit too hot, so it was necessary to be able to reduce the gain. (This gain reduction could’ve been done on the soundcard, or even in the Portal end, but it was a good feature to have more hands-on control on the mixer.)
 
-## Telematic Gestural Interplay
-
-The setup for our first part was based around the core concept of using gestural control to manipulate audio in a telematic performance, as explained in [this](https://mct-master.github.io/portal/2022/05/27/joachipo-telematic-concert.html) blogpost. This setup was based around Kristians extended keyboard instrument using a Myo armband to process and synthesize audio through a modular synthesizer environment, in which the inner patchwork is explained in [this](https://mct-master.github.io/portal/2022/05/20/kriswent-extending-the-keyboard-through-motion-capture-and-modular-synthesis.html) blogpost.
-
-The only change in routing with regard to Kristians original extended keyboard design is that the network audio was sent, through the mixers group output 1-2, to his keyboard input jacks. This made it possible to manipulate both the network and keyboard audio in a straight-forward way.
-
 ## Portal Routing
 
 **Audio**
@@ -50,6 +44,12 @@ Video requirements for performance 1 was simple. The received LOLA video was sim
 <p align="center">
 <img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_26_hughav_portal_concert_routing.jpg" alt="Webcam Tool" width="500"/><br>
 </p>
+
+## Telematic Gestural Interplay
+
+The setup for our first part was based around the core concept of using gestural control to manipulate audio in a telematic performance, as explained in [this](https://mct-master.github.io/portal/2022/05/27/joachipo-telematic-concert.html) blogpost. This setup was based around Kristians extended keyboard instrument using a Myo armband to process and synthesize audio through a modular synthesizer environment, in which the inner patchwork is explained in [this](https://mct-master.github.io/portal/2022/05/20/kriswent-extending-the-keyboard-through-motion-capture-and-modular-synthesis.html) blogpost.
+
+The only change in routing with regard to Kristians original extended keyboard design is that the network audio was sent, through the mixers group output 1-2, to his keyboard input jacks. This made it possible to manipulate both the network and keyboard audio in a straight-forward way.
 
 ## **Telematic Interactive Systems**
 
