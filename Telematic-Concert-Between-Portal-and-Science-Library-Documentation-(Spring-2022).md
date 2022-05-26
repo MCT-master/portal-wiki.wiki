@@ -84,6 +84,15 @@ We wanted to display the graphical output of the interactive system at ZEB for t
 
 Using the screen-share function of Zoom, the interactive music system shared their screen over the internet. This could be mixed together with the HDMI-signal from the NMP-kit going to the projector, using the [Blackmagic ATEM mini’s](https://www.blackmagicdesign.com/products/atemmini) picture-in-picture function. This was the best solution that we were able to do for this concert. This made the camera-feed from ZEB still able to have a low latency for the audience, but the screen-share from the Zoom-feed did not offer low latency and high framerate, resulting in a sporadic feed for the audience. This worked well enough for what we wanted to do, but a better solution should be made which is more stable. 
 
+## Documenting the Concert
+
+To document the process, start by defining reasons for documenting. This can be for entertainment value, educational value, marketing, or any other reason you could think of. In our case, it was mostly to provide an insightful walkthrough of the systems used for the concert, and expose the thought process of those involved to fuel your ideas as to what can be done for your next telematic music concert!
+
+Next, consider the documentation format, where it will be accessible, and why. A downloadable, instructional pdf? An instagram image series? We ended up making a video, as we were not planning to use this behind-the-scenes material for promotional purposes, and breaking down these systems through dialogue would be quicker than designing a collage. Still, expect at least 2-3 hours of editing. We used a basic camcorder, simply because it was what we had available without having to fix up any neglected equipment. If you have people available, get help recording audio separately. Tuning audio levels with a camcorder is difficult, and we had to throw away some good footage due to severely clipping audio. We also recommend adding some background music, maybe even from the concert if you record it. It will make silent shots that much less awkward.
+
+Finally, plan out some prompts for participants that will get them talking. Good questions start with how and why, and will often provide the most insightful responses in turn. If you’re thinking of doing a vlog-style video, consider narrating the video a bit more than we did as well, so your audience knows what’s happening and why.
+
+Video link: https://drive.google.com/file/d/18Sa-wyyH4_hXrqppESTm-6xii_SlCxhE/view?usp=sharing
 
 ## **Promotion and Social Media**
 
