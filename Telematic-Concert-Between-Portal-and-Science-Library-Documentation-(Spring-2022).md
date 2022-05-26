@@ -15,3 +15,19 @@ To recognize hand gestures, we use the Python library [Mediapipe](https://pypi.o
 </p>
 
 <p align=center>Code and instructions for setting up the program can be found <a href="https://github.com/joachimpoutaraud/real-time-hand-gesture-recognition-for-audio-processing">here</a></center></p>
+
+
+
+** Contact information for the Social Media representatives **
+If you ever need to get a hold of the people in charge of the IMV’s or the Science Library’s social media accounts, here’s their info:
+- Linn Katrine Hirsti (Science Library, Facebook & Instagram): [l.k.hirsti@ub.uio.no](mailto:l.k.hirsti@ub.uio.no)
+- Julie Øderud Danielsen (IMV, Facebook): [j.o.danielsen@imv.uio.no](mailto:j.o.danielsen@imv.uio.no)
+
+** Posting Instagram Stories **
+In order to post a promotional Instagram story, it’s important to take the following factors into account:
+- Whether you post a photo or a video, it has to be clear what the content is depicting. Make sure that the visual content is not blurry and that people can understand what is going on without a lengthy explanation.
+- Add relevant information without crowding the screen with text, so as to avoid covering the other visual content. A good plan is to stick to time, location and name of the event (ideally, the name would be self-explanatory).
+- Use different colors for the text to emphasize certain words and to make sure that the text is visible in contrast with the other visual content. Also choose a font that fits the kind of event you are promoting.
+- Be selective with what you post and how often:
+-- Posting several stories about the same thing might get boring and cause the viewers to skip after a couple of them, even if the last ones are about different content.
+o	Posting an abundance of stories in a short span of time might make viewers feel overwhelmed and also cause them to skip the stories after the first few ones.
