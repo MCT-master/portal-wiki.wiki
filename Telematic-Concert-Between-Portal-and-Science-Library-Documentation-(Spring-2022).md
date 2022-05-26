@@ -16,7 +16,19 @@ To recognize hand gestures, we use the Python library [Mediapipe](https://pypi.o
 
 <p align=center>Code and instructions for setting up the program can be found <a href="https://github.com/joachimpoutaraud/real-time-hand-gesture-recognition-for-audio-processing">here</a></center></p>
 
+## **Video routing for audience**
+The interactive system created had a graphical interface to display what was going on. This system was located in the portal at Zeb, but the audience was located at Vilhelm Bjerknes hus at the library. 
+We wanted to display the graphical output of the interactive system at ZEB for the audience at the library. This meant that we had to show both the live camera-feed and a screen-share at the same time. The problem with this is that the [NMP-kits](https://github.com/MCT-master/NMP-Portable-Kits 
+) which displays the camera-feed cant run any other program than LOLA, meaning we had to display two video signals at one screen at the same time.
 
+<p align="center">
+<img style="border:solid 5px #fff; margin: 0px 50% 0px;" src="https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/image/2022_05_26_jakobhoydal_video-routing.png" alt="Video routing"/><br>
+</p>
+
+Using the screen-share function of Zoom, the interactive music system shared their screen over the internet. This could be mixed together with the HDMI-signal from the NMP-kit going to the projector, using the [Blackmagic ATEM mini’s](https://www.blackmagicdesign.com/products/atemmini) picture-in-picture function. This was the best solution that we were able to do for this concert. This made the camera-feed from ZEB still able to have a low latency for the audience, but the screen-share from the Zoom-feed did not offer low latency and high framerate, resulting in a sporadic feed for the audience. This worked well enough for what we wanted to do, but a better solution should be made which is more stable. 
+
+
+## **Social Media**
 
 **Contact information for the Social Media representatives**
 If you ever need to get a hold of the people in charge of the IMV’s or the Science Library’s social media accounts, here’s their info:
