@@ -1,3 +1,5 @@
+For the video version of this quick guide, go to ...
+
 # How to Create Inputs 
 
 # How to Create Outputs 
