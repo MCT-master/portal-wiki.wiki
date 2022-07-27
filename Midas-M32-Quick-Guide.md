@@ -6,4 +6,4 @@ For the video version of this quick guide, go to ...
 
 # How to Send Inputs to Outputs 
 
-# How to Save Presets 
+# How to Save & Load Presets 
