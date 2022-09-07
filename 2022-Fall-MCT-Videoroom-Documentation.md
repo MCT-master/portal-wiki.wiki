@@ -18,8 +18,8 @@ Using this remote, you can also select which input is sent to each output.
 - 3 - LOLA PC -> SAMSUNG TV     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4 - LUMENS -> SAMSUNG TV
 
 ### OUTPUT B - Projector**
-- 1 - Zoom PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 - MAC MINI -> PROJECTOR
-- 3 - LOLA PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4 - LUMENS -> PROJECTOR
+- 1 - Zoom PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  2 - MAC MINI -> PROJECTOR
+- 3 - LOLA PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  4 - LUMENS -> PROJECTOR
 
 ## HDMI MATRIX
 You can see the inputs and outputs in the HDMI Matrix
