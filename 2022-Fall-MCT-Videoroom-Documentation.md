@@ -8,6 +8,7 @@
 - 
 
 We can turn the screen on by turning on it by the remote below:
+
 <img src="https://user-images.githubusercontent.com/35567351/188918895-078c2037-6921-4d33-a375-49336f3bd7e3.jpeg" width="125px" height="210px" />
 
 Using this remote, you can select which input is sent to each output.
