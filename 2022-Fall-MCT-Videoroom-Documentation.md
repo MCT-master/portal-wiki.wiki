@@ -17,10 +17,11 @@
 &nbsp;
 <img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
 
-We can turn the screen on by turning on it by the remote below:
+## HDMI MATRIX
+
+We can turn the matrix on by the remote below:
 
 <img src="https://user-images.githubusercontent.com/35567351/188918895-078c2037-6921-4d33-a375-49336f3bd7e3.jpeg" width="125px" height="210px" />
-
 
 
 Using this remote, you can also select which input is sent to each output.
@@ -34,7 +35,6 @@ Using this remote, you can also select which input is sent to each output.
 - 1 - Zoom PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  2 - MAC MINI -> PROJECTOR
 - 3 - LOLA PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  4 - LUMENS -> PROJECTOR
 
-## HDMI MATRIX
 You can see the inputs and outputs in the HDMI Matrix
 
 <img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="320px" height="240px" />
