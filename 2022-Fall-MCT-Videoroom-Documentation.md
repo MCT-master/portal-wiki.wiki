@@ -10,10 +10,11 @@
 
 ### Turn on the cameras
 - Logitech Carl Zeis HD
-- Lumens <br/>
+- Lumens (Is detected by computer but not zoom software)
 
 <img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
-<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="320px" />
+&nbsp;
+<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
 
 We can turn the screen on by turning on it by the remote below:
 
