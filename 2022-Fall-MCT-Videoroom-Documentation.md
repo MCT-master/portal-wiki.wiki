@@ -6,7 +6,12 @@
 - 2 Dell LCD Monitors
 - 2 Samsung Monitors
 - Projector
+<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
+
+
+
+<br/>
 <br/>
 These four screens are mostly for individual use and not necessary for video room setup. <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
