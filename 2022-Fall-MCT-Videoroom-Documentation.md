@@ -1,14 +1,23 @@
 
 # How to Setup Video
 
-## Turn on the screens:
+### Turn on the screens:
 - Samsung DC55E
 - 2 Dell LCD Monitors
+- Projector
+<img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
+- 
+
+### Turn on the cameras
+- Logitech Carl Zeis HD
+<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" />
 - 
 
 We can turn the screen on by turning on it by the remote below:
 
 <img src="https://user-images.githubusercontent.com/35567351/188918895-078c2037-6921-4d33-a375-49336f3bd7e3.jpeg" width="125px" height="210px" />
+
+
 
 Using this remote, you can also select which input is sent to each output.
 
@@ -25,5 +34,7 @@ Using this remote, you can also select which input is sent to each output.
 You can see the inputs and outputs in the HDMI Matrix
 
 <img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="320px" height="240px" />
+
+
 
 
