@@ -1,14 +1,15 @@
 
 # How to Setup Video
 
-### Turn on the screens:
+### Screens:
 - Samsung DC55E
 - 2 Dell LCD Monitors
+- 2 Samsung Monitors
 - Projector
 <img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
-- 
 
-### Turn on the cameras
+
+### Cameras
 - Logitech Carl Zeis HD
 - Lumens (Is detected by computer but not zoom software)
 
