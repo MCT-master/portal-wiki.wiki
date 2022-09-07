@@ -37,7 +37,7 @@ Using this remote, you can also select which input is sent to each output.
 
 You can see the inputs and outputs in the HDMI Matrix
 
-<img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="320px" height="240px" />
+<img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="480px" height="360px" />
 
 
 
