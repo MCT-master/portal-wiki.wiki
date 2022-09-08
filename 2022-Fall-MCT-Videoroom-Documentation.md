@@ -68,20 +68,20 @@ The following are the main equipment items relevant to audio routing and network
 - Microphones
 
    - 2 x Beyerdynamic MC530 condenser (floor standing L/R room mics)
-   - 1 x XXXX condenser(?) (table top goose mic)
+   - 1 x Table top Goose Mic
    - 1 x Shure SM7B dynamic (mixing console talkback mic)
 - Studio monitors; Genelec 8030 (floor standing L/R speakers)
 
 BLOCK DIAGRAM AND PICTURES OF MAIN EQUIPMENT HERE
 ## Systems Power Up
-As a general rule the mixing console should be left powered on and resat and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the console as described below before proceeding.
+As a general rule the mixing console should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the console as described below before proceeding.
 
-With the console resat and powered up proceed in the following order:
+With the console reset and powered up proceed in the following order:
 
 1. 
 
 ## Sending and Receiving Audio
-The mixing console is the sentral hub for audio routing within, to, and from the Video Room. In its current configuration the following sections are particularly relevant in this regard:
+The mixing console is the central hub for audio routing within, to, and from the Video Room. In its current configuration the following sections are particularly relevant in this regard:
 - Local inputs
 - Remote inputs
 - Sends via output buses
@@ -93,6 +93,12 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ## System Shut Down and Resetting
 
-## Trouble Shooting
-
+## Troubleshooting
+If you're having any trouble with either sending or receiving audio please make sure that:
+-Mixer is powered on
+-Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
+-Everything is plugged into the mixer
+-If you're using a microphone which requires phantom power, make sure it's activated
+-The *trim* pot on the channel is set at an appropriate level
+-
 
