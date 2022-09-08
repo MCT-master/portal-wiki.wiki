@@ -104,7 +104,7 @@ If you're having any trouble with either sending or receiving audio please make 
 
 - Mixer is powered on
 
-![20220905_121901](https://user-images.githubusercontent.com/102367688/189164073-0ac5b7b5-1dc8-4e59-b76a-43c8d221072b.jpg width="640px" height="480px")
+<img src= "https://user-images.githubusercontent.com/102367688/189164073-0ac5b7b5-1dc8-4e59-b76a-43c8d221072b.jpg" width="640px" height="480px" />
 
 - Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
 
