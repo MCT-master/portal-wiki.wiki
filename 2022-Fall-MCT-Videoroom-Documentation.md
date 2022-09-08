@@ -93,14 +93,14 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ## System Shut Down and Resetting
 
-## Troubleshooting:
+### Troubleshooting:
 
 If you're having any trouble with either sending or receiving audio please make sure that:
 
--Mixer is powered on
--Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
--Everything is plugged into the mixer
--If you're using a microphone which requires phantom power, make sure it's activated
--The *trim* pot on the channel is set at an appropriate level
+- Mixer is powered on
+- Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
+- Everything is plugged into the mixer
+- If you're using a microphone which requires phantom power, make sure it's activated
+- The *trim* pot on the channel is set at an appropriate level
 -
 
