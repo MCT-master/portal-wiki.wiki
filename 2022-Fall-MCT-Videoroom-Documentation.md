@@ -58,6 +58,41 @@ You can see the inputs and outputs in the HDMI Matrix
 
 <img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="480px" height="360px" />
 
+# Audio Routing
+This section describes the key elements of audio routing within, to, and from the Video Room in the ZEB building at the Department of Musicology, University of Oslo (UIO). In addition to the main audio infrastructure considered herein, the Video Room also contains various equipment and systems intended more for standalone or specialized use, but these will not be dealt with in any detail here. The scope of this guide is primarily the signal routing required for audio networking between the Video Room and other locations at UIO, particularly the Portal also located in the ZEB building.
 
+## Overview
+The following are the main equipment items relevant to audio routing and network signal transfer:
+- Analog Mixing Console; Mackie 32.8
+- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC and Mac Mini(?) for digital routing and monitoring)
+- Microphones
+
+   - 2 x Beyerdynamic MC530 condenser (floor standing L/R room mics)
+   - 1 x XXXX condenser(?) (table top goose mic)
+   - 1 x Shure SM7B dynamic (mixing console talkback mic)
+- Studio monitors; Genelec 8030 (floor standing L/R speakers)
+
+BLOCK DIAGRAM AND PICTURES OF MAIN EQUIPMENT HERE
+## Systems Power Up
+As a general rule the mixing console should be left powered on and resat and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the console as described below before proceeding.
+
+With the console resat and powered up proceed in the following order:
+
+1. 
+
+## Sending and Receiving Audio
+The mixing console is the sentral hub for audio routing within, to, and from the Video Room. In its current configuration the following sections are particularly relevant in this regard:
+- Local inputs
+- Remote inputs
+- Sends via output buses
+- Sends via auxiliary buses
+- Monitoring section
+
+A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW TO SET UP, TEST AND ROUTE FOR DIFFERENT PURPOSES (LOCALLY, ZOOM, RME/LOLA)
+
+
+## System Shut Down and Resetting
+
+## Trouble Shooting
 
 
