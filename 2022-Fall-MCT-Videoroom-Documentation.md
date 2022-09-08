@@ -90,6 +90,9 @@ The mixing console is the central hub for audio routing within, to, and from the
 
 A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW TO SET UP, TEST AND ROUTE FOR DIFFERENT PURPOSES (LOCALLY, ZOOM, RME/LOLA)
 
+### Sending Audio to Zoom
+
+### Sending Audio to LoLa
 
 ## System Shut Down and Resetting
 
