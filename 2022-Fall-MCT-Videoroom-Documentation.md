@@ -108,7 +108,7 @@ If you're having any trouble with either sending or receiving audio please make 
 
 - Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
 
-<img src= "https://user-images.githubusercontent.com/102367688/189163959-a5a65bb7-d680-440f-a44c-15887d588ede.jpg" width="640px" height="320px" />
+<img src= "https://user-images.githubusercontent.com/102367688/189163959-a5a65bb7-d680-440f-a44c-15887d588ede.jpg" width="240" height="420px" />
 
 - Everything is plugged into the mixer
 - If you're using a microphone which requires phantom power, make sure it's activated
