@@ -104,11 +104,11 @@ If you're having any trouble with either sending or receiving audio please make 
 
 - Mixer is powered on
 
-![20220905_121901](https://user-images.githubusercontent.com/102367688/189164073-0ac5b7b5-1dc8-4e59-b76a-43c8d221072b.jpg)
+![20220905_121901](https://user-images.githubusercontent.com/102367688/189164073-0ac5b7b5-1dc8-4e59-b76a-43c8d221072b.jpg width="640px" height="480px")
 
 - Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
 
-![20220905_123920](https://user-images.githubusercontent.com/102367688/189163959-a5a65bb7-d680-440f-a44c-15887d588ede.jpg)
+![20220905_123920](https://user-images.githubusercontent.com/102367688/189163959-a5a65bb7-d680-440f-a44c-15887d588ede.jpg width="640px" height="480px")
 
 - Everything is plugged into the mixer
 - If you're using a microphone which requires phantom power, make sure it's activated
