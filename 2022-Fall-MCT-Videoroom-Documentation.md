@@ -93,7 +93,7 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ## System Shut Down and Resetting
 
-### Troubleshooting:
+## Troubleshooting:
 
 If you're having any trouble with either sending or receiving audio please make sure that:
 
