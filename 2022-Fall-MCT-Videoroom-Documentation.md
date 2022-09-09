@@ -57,14 +57,17 @@ The remote is split into its two outputs.  Using the buttons on the remote you c
 - 3 - LOLA PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  4 - LUMENS -> PROJECTOR
 
 
-
-
-
 ## Practical Operation
 Depending on which network solution you are using, you will be predominantly operating either the Zoom PC or the LOLA PC. Below is an illustrated step-by-step guide on booting and ensuring proper setup of the video sub-system.
 
 - Turn on the Samsung TV using the remote
 
+<img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
+
+<br/> <br/>
+Turn the projector on using the Power button:
+<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
 
 - Ensure that the appropriate PC is booted and logged in.
 
@@ -78,31 +81,33 @@ Mac mini and LOLA PC which their respective monitors <br/>
 - Check the cameras are powered up and are connected.
 
 <img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
-
-- Ensure all cables are connected to the video matrix.
-
-
-
-
-<br/> <br/>
-Turn the projector on using the Power button:
 <br/>
-<img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
-
-<br/>
-<br/>
-
-
-
-
-
-
-&nbsp;
-<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
+The Logitec Camera is connect to the Zoom PC directly via USB.  It can moved and controlled using this remote:
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
 &nbsp;
-<img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
+
+<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
+<br\>
+Lumens PTZ Camera is a high definition camera.  Its HDMI output is sent to a video capture box which sends its signal both to the HDMI matrix (via HDMI) and to the Zoom PC (via USB).  It can therefore be a camera for a Zoom call or a direct input source for either the Samsung TV or the projector.
+
+- Ensure all cables are connected to the HDMI matrix and that the HDMI matrix is switched on.
+- Using the HDMI matrix remote, change the video routing of the Samsung TV and projector to the appropriate input source.  If, for instance, you wish to have the Zoom call on the Samsung TV, press button "1" in the Output A section of the remote.  If you wish to have the video output from LOLA on the projector, press the "3" button in the Output B section of the remote.
+
+- Finally you should also ensure that the display settings on the computer you are using are appropriate for you.  On the PCs, using the shortcut **Windows + P** will bring up the display settings where you can choose if you wish to have "duplicated" (mirrored) screens or "extended".
+
+<img src="https://user-images.githubusercontent.com/111791706/189328531-f642b1f9-245b-438a-a4f7-af55dba49c07.jpg" />
+
+##Troubleshooting
+Below is a table of troubleshooting options for the Videoroom video sub-system:
+
+| Problem      | Solutions |
+| ----------- | ----------- |
+| No picture on the Samsung TV      | - Ensure the Samsung TV is connected to power and switched on <br>-Ensure the proper routing with the HDMI matrix "Output A" section.  If in doubt, begin by choosing input "1" for the Zoom PC <br> -  Using the "Source" button on the Samsung TV remote, try changing the source between HDMI 1 and 2. It is possible you will need to change the PC display settings. <br> - On the PCs use the shortcut **Windows + P** to change the PCs display settings |
+| No picture on the projector   | - Ensure the projector is switched on <br>- Change the input source using the "Output B" section of the HDMI matrix remote        |
+| Logitec Camera not working   | -Ensure the camera is connected to power<br>- Ensure the camera is connected via USB to the Zoom PC    |
+| Lumens PTZ Camera showing only coloured bars   | Seek assistance from a member of the MCT staff        |
 
 
 
