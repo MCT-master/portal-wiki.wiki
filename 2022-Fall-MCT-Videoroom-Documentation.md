@@ -112,13 +112,24 @@ This section describes the key elements of audio routing within, to, and from th
 ## Overview
 The following are the main equipment items relevant to audio routing and network signal transfer:
 - Analog Mixing Console; Mackie 32.8
-- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC and Mac Mini(?) for digital routing and monitoring)
+- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC and MacMini for digital routing and monitoring)
 - Microphones
 
    - 2 x AKG C414 (floor standing L/R room mics)
    - 1 x Table top Goose Mic
    - 1 x Shure SM7B dynamic (mixing console talkback mic)
 - Studio monitors; Genelec 8030 (floor standing L/R speakers)
+&nbsp;
+<img src="https://user-images.githubusercontent.com/102367688/189332106-3bac3cc3-8e48-46b5-a033-da42a5f25d19.jpg" width="240px" height="340px" />
+<img src="https://user-images.githubusercontent.com/102367688/189332122-d3eff1d4-b893-42d8-8853-f8f809361af9.jpg" width="240px" height="340px" />
+<img src="https://user-images.githubusercontent.com/102367688/189333535-b4474363-07cd-4051-a435-eb4fe57a5980.jpg" width="240px" height="340px" />
+
+<br/>
+<img src="https://user-images.githubusercontent.com/102367688/189332134-532c3f55-44b2-4cad-a4c8-7b8577426b55.jpg" width="240px" height="340px" />
+<img src="https://user-images.githubusercontent.com/102367688/189332141-7ef58564-56b8-4bbe-8d2d-72934a93bcf7.jpg" width="240px" height="340px" />
+<img src="https://user-images.githubusercontent.com/102367688/189333038-e6ce2854-5ea4-4b16-adc7-5b5ef3b70fd5.jpg" width="240px" height="340px" />
+
+
 
 BLOCK DIAGRAM AND PICTURES OF MAIN EQUIPMENT HERE
 ## Systems Power Up
