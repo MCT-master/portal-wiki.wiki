@@ -1,5 +1,5 @@
 
-# How to Setup Video Systems
+# Video Routing in the Videoroom
 
 
 <img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
@@ -7,9 +7,10 @@
 
 ### Screens:
 - Samsung DC55E
+- Projector
 - 2 Dell LCD Monitors
 - 2 Samsung Monitors
-- Projector
+
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
 
