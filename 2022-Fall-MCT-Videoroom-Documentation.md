@@ -28,42 +28,11 @@ Video equipment in the Videoroom consists predominantly of cameras for capturing
 - Video Matrix
 
 
-## Getting Started
-
-
-
-
 ## Video Connections in the Videoroom
 
 <img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
 
-The above diagram illustrates the connections between the all equipment listed in the overview.  
-
-<br/>
-<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
-Zoom PC
-
-
-<br/> <br/>
-For turning the projector on, you can click on the big gray button:
-<br/>
-<img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
-
-<br/>
-<br/>
-These four screens are mostly for individual use and not necessary for video room setup. <br/>
-<img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
-
-
-
-
-<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
-&nbsp;
-<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
-<br/>
-<img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
-&nbsp;
-<img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
+The above diagram illustrates the connections between the all equipment listed in the overview and approximately where they are located in the room.
 
 ## HDMI MATRIX
 
@@ -86,6 +55,48 @@ Using this remote, you can also select which input is sent to each output.
 You can see the inputs and outputs in the HDMI Matrix
 
 <img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="480px" height="360px" />
+
+
+
+## Practical Operation
+Depending on which network solution you are using, you will be predominantly operating either the Zoom PC or the LOLA PC. Below is an illustrated step-by-step guide on booting and ensuring proper setup of the video sub-system.
+
+
+- Ensure that the appropriate PC is booted and logged in.
+
+<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
+Zoom PC
+
+- Check the cameras are powered up and are connected.
+- 
+- Turn on the Samsung TV using the remote
+- Ensure all cables are connected to the video matrix.
+
+
+
+
+<br/> <br/>
+Turn the projector on using the Power button:
+<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
+
+<br/>
+<br/>
+These four screens are mostly for individual use and not necessary for video room setup. <br/>
+<img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
+
+
+
+
+<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
+&nbsp;
+<img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
+<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
+&nbsp;
+<img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
+
 
 # Audio Routing
 This section describes the key elements of audio routing within, to, and from the Video Room in the ZEB building at the Department of Musicology, University of Oslo (UIO). In addition to the main audio infrastructure considered herein, the Video Room also contains various equipment and systems intended more for standalone or specialized use, but these will not be dealt with in any detail here. The scope of this guide is primarily the signal routing required for audio networking between the Video Room and other locations at UIO, particularly the Portal also located in the ZEB building.
