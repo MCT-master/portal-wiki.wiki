@@ -151,6 +151,8 @@ Input channels 1 - 20 are allocated to mic or line level signals connected direc
 - Ch 7/8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
 - Ch 9/10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
 - Ch 11: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Table top goose mic
+<br/>
+<img src="https://user-images.githubusercontent.com/111075449/189352358-f0f503c0-3659-49e9-92e5-778a018d5630.jpg" width="640px" height="480px" />
 
 Input channels 20 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
 - Ch 21/22: From Mac Mini headphone output
