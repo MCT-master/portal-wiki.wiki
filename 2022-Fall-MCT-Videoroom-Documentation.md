@@ -117,7 +117,7 @@ If you're having any trouble with either sending or receiving audio please make 
 
 - The *trim* pot on the channel is set at an appropriate level
 
-<img src= "https://user-images.githubusercontent.com/102367688/189307529-2885b259-d904-4664-a46f-171b0b4cf51f.jpg" width="420" height="240px" />
+<img src= "https://user-images.githubusercontent.com/102367688/189307529-2885b259-d904-4664-a46f-171b0b4cf51f.jpg" width="579px" height="452px" />
 
 - 
 
