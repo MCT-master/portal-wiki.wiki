@@ -156,6 +156,9 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 ### Sending Audio to Zoom
 
 #### Setting up Zoom
+1. Make sure you are connected to the Zoom room
+2. Press the small arrow icon next to the microphone in the lower left corner of the screen to open up a list with available audio inputs
+3. Select Synapsis HD as both audio in and out
 
 #### Setting up the mixer
 
