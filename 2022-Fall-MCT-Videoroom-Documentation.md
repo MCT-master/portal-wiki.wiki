@@ -173,7 +173,10 @@ Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respect
 
 A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW TO SET UP, TEST AND ROUTE FOR DIFFERENT PURPOSES (LOCALLY, ZOOM, RME/LOLA)
 
-### Sending Audio to Zoom
+### Sending and Receiving Audio via Zoom
+The Zoom computer in the Video Room is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
+
+The configuration for sending and receiving audio over Zoom has been limited to one stereo signal (the stereo inputs and outputs on the Zoom computers). Demarcation stickers on the mixer illustrate the signal flow.
 
 #### Setting up Zoom
 1. Make sure you are connected to the Zoom room
@@ -188,7 +191,24 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 3. Turn up the Zoom-fader on the right side of the mixer to send audio into Zoom
 4. To receive audio use the corresponding Zoom-receive fader and send it to the main mix using the L/R Mix button
 
-### Sending Audio to LoLa (RME)
+#### Sending Audio
+Input signals from Channels 1 - 20 are enabled for sending via Zoom by pressing the respective channel assignment button marked '1-2'.
+
+Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
+
+If for some reason visual monitoring in the digital domain is desired this can be done by sending audio to RME (e.g. to RME inputs 1/2 via mixer channel assignment button '3-4') and monitoring in the TotalMix software.
+
+#### Receiving Audio
+Audio sent from the Zoom computer in the Portal is received via mixer input channels 23/24.
+
+In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via Zoom simultaneously to ensure that mixer channels 23/24 assignment buttons '1-2' are NOT pressed.
+
+### Sending and Receiving Audio via LoLa (RME)
+The LoLa computer in the Video Room is connected to the LoLa computer in the Portal via an ultra-low latency network for sending and receiving audio and video between the rooms.
+
+The characteristics of the LoLa network makes it possible to transmit more audio channels than via Zoom, and still maintain an acceptable audio quality and synchronization.
+
+A total of 8 channels have been configured for transmitting audio over LoLa between the Video Room and the Portal. In the Video Room the RME Fireface 800 interface handles the AD/DA conversion between the mixer and the LoLa computer. The RME and LoLa computer are connected via FireWire 400.
 
 #### Setting Up LoLa
 
@@ -205,6 +225,16 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
    - The easiest option is to either send it to RME 1-2 or 3-4
 3. Turn up the fader for the previously specified option to send audio to the interface
 4. To receive audio use the corresponding receive fader and send it to the main mix using the L/R Mix button
+
+#### Sending Audio
+Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6', respectively. The remaining 4 channels can be sent via LoLa over RME inputs 5 - 8 utilizing auxiliary sends 1 -4 on the mixer as described above.
+
+Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
+
+#### Receiving Audio
+Audio sent from the LoLa computer in the Portal is received by mixer input channels 25 - 32 via RME outputs 1-8.
+
+In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via LoLa simultaneously to ensure that mixer channels 25-32 assignment buttons '3-4' or '5-6' are NOT pressed.
 
 ## System Shut Down and Resetting
 
