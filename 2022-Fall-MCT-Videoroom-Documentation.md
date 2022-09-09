@@ -142,6 +142,7 @@ As mentioned earlier the mixer should not be shut down at all, instead you shoul
 4. Turn down all the faders on the mixer
    - You don't need to touch the trim pot at all unless you've been using it, if you have then make sure it's is returned to it's original state
 5. Mute all channels on the mixer
+
 **NB: Do not turn off the mixer or plug anything out**
 
 ## Troubleshooting:
