@@ -1,8 +1,12 @@
+Welcome to the Videoroom, one of two "portal" rooms in the MCT Department.  The room is equipped with various audio-video systems for networked telepresence with a focus on musical collaboration.  In this documentation we will seek to outline the setup and operation of the equipment in the Videorooom.
+
 
 # Video Routing in the Videoroom
 
+When using networked communication solutions, for musical collaboration or otherwise, effective visual telepresence is key.  In musical contexts especially, the feeling of being in the same space is incredibly important to successful ensemble performance.  Below is a list of the available video-related equipment in the Videoroom.  In the sections that follow, we will look at how these systems can be configured and used for different tasks and applications.
 
 ## Overview of Videoroom Video Equipment
+Video equipment in the Videoroom consists predominantly of cameras for capturing the presence of those in the room, screens for monitoring the presence of the remote participants, a video matrix for choosing what the users see on the various screens and computers for running the various networking software.  The specific equipment is listed below.
 
 ### Screens:
 - Samsung DC55E TV
@@ -13,6 +17,7 @@
 ### Cameras
 - Logitech Carl Zeis HD
 - Lumens (Is detected by computer but not zoom software)
+- LOLA Camera [replace]
 
 ### Computers
 - Zoom PC
@@ -21,6 +26,12 @@
 
 ### I/O
 - Video Matrix
+
+## Video Connections in the Videoroom
+
+<img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
+
+The above diagram illustrates the connections between the equipment listed in the overview.
 
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
