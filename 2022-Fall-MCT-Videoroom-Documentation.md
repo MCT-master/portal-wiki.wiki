@@ -135,7 +135,9 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ## System Shut Down and Resetting
 
-As mentioned earlier the mixer should not be shut down at all, instead you should follow these instructions to reset the mixer to a blank slate
+As mentioned earlier the mixer should not be shut down at all, instead you should follow these instructions to reset the mixer to a blank slate:
+1. Turn off all monitors used
+2. Turn off the RME card if you have been using LoLa
 
 ## Troubleshooting:
 
