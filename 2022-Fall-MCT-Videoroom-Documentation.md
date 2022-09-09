@@ -25,7 +25,7 @@ Video equipment in the Videoroom consists predominantly of cameras for capturing
 - LOLA PC
 
 ### I/O
-- Video Matrix
+- HDMI Matrix
 
 
 ## Video Connections in the Videoroom
@@ -36,6 +36,7 @@ The above diagram illustrates the connections between the all equipment listed i
 
 ## HDMI MATRIX
 
+Central to the video routing in the Videoroom is the HDMI matrix.  The HDMI matrix takes as its inputs all of the various video sources from the three available computers and the 
 We can turn the matrix on by the remote below:
 
 <img src="https://user-images.githubusercontent.com/35567351/188918895-078c2037-6921-4d33-a375-49336f3bd7e3.jpeg" width="125px" height="210px" />
@@ -69,7 +70,6 @@ Depending on which network solution you are using, you will be predominantly ope
 Zoom PC
 
 - Check the cameras are powered up and are connected.
-- 
 - Turn on the Samsung TV using the remote
 - Ensure all cables are connected to the video matrix.
 
