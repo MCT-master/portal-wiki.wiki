@@ -2,14 +2,25 @@
 # Video Routing in the Videoroom
 
 
-<img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
+###Overview of Videoroom Video Equipment
 
-
-### Screens:
-- Samsung DC55E
+## Screens:
+- Samsung DC55E TV
 - Projector
 - 2 Dell LCD Monitors
 - 2 Samsung Monitors
+
+## Cameras
+- Logitech Carl Zeis HD
+- Lumens (Is detected by computer but not zoom software)
+
+##Computers
+- Zoom PC
+- Mac Mini
+- LOLA PC
+
+##I/O
+- Video Matrix
 
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
@@ -25,9 +36,7 @@ These four screens are mostly for individual use and not necessary for video roo
 <img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
 
 
-### Cameras
-- Logitech Carl Zeis HD
-- Lumens (Is detected by computer but not zoom software)
+
 
 <img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
 &nbsp;
