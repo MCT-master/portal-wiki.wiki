@@ -16,8 +16,7 @@ Video equipment in the Videoroom consists predominantly of cameras for capturing
 
 ### Cameras
 - Logitech Carl Zeis HD
-- Lumens (Is detected by computer but not zoom software)
-- LOLA Camera [replace]
+- Lumens PTZ (Currently inoperable)
 
 ### Computers
 - Zoom PC
@@ -36,13 +35,17 @@ The above diagram illustrates the connections between the all equipment listed i
 
 ## HDMI MATRIX
 
-Central to the video routing in the Videoroom is the HDMI matrix.  The HDMI matrix takes as its inputs all of the various video sources from the three available computers and the 
-We can turn the matrix on by the remote below:
+Central to the video routing in the Videoroom is the HDMI matrix.  The HDMI matrix takes as its inputs all of the various video sources from the three available computers and the Lumens PTZ camera.  These are labelled numerically 1-4.  The HDMI matrix also has two outputs labelled as Outputs A and B.  Output A is connected to the Samsung TV and Output B is connected to the projector.  Using the matrix, it is possible to independently route any of the input sources to either of the outputs.  
+
+The inputs and outputs are labelled on the HDMI Matrix
+
+<img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="480px" height="360px" />
+
+The most convenient way to change what is seen on each screen is to use the HDMI matrix's remote:
 
 <img src="https://user-images.githubusercontent.com/35567351/188918895-078c2037-6921-4d33-a375-49336f3bd7e3.jpeg" width="125px" height="210px" />
 
-
-Using this remote, you can also select which input is sent to each output.
+The remote is split into its two outputs.  Using the buttons on the remote you can select which input the screen displays.  Below is a breakdown of the routings possible using the remote.
 
 ### OUTPUT A - Samsung TV
 
@@ -53,24 +56,29 @@ Using this remote, you can also select which input is sent to each output.
 - 1 - Zoom PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  2 - MAC MINI -> PROJECTOR
 - 3 - LOLA PC -> PROJECTOR	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  4 - LUMENS -> PROJECTOR
 
-You can see the inputs and outputs in the HDMI Matrix
 
-<img src="https://user-images.githubusercontent.com/35567351/188921524-bc8e3578-d12b-4076-86d0-78a2b1a346f9.jpeg" width="480px" height="360px" />
 
 
 
 ## Practical Operation
 Depending on which network solution you are using, you will be predominantly operating either the Zoom PC or the LOLA PC. Below is an illustrated step-by-step guide on booting and ensuring proper setup of the video sub-system.
 
+- Turn on the Samsung TV using the remote
+
 
 - Ensure that the appropriate PC is booted and logged in.
 
 <br/>
-<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
+<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /><br/> 
 Zoom PC
 
+Mac mini and LOLA PC which their respective monitors <br/>
+<img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
+
 - Check the cameras are powered up and are connected.
-- Turn on the Samsung TV using the remote
+
+<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
+
 - Ensure all cables are connected to the video matrix.
 
 
@@ -83,19 +91,19 @@ Turn the projector on using the Power button:
 
 <br/>
 <br/>
-These four screens are mostly for individual use and not necessary for video room setup. <br/>
-<img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
 
 
 
 
-<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
+
+
 &nbsp;
 <img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
 &nbsp;
 <img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
+
 
 
 # Audio Routing
