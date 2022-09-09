@@ -151,10 +151,11 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 #### Setting up the mixer
 
-1. Specify where you want to send your signal to using the buttons on the left of the mixer
+1. Follow the instructions on how to set up the mixer to prepare it for sending and receiving audio
+2. Specify where you want to send your signal to using the buttons on the left of the mixer
    - The easiest option is to either send it to RME 1-2 or 3-4
-2. Turn up the fader for the previously specified option to send audio to the interface
-3. To receive audio use the corresponding receive fader and send it to the main mix using the L/R Mix button
+3. Turn up the fader for the previously specified option to send audio to the interface
+4. To receive audio use the corresponding receive fader and send it to the main mix using the L/R Mix button
 
 ## System Shut Down and Resetting
 
