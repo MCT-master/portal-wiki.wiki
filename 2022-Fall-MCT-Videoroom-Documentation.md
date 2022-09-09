@@ -139,6 +139,7 @@ If you're having any trouble with either sending or receiving audio please make 
 - The *Mute* button is not activated
 - If you are having trouble sending audio, make sure you are sending the signal to the correct submix
    - The 5 buttons on the left-hand side of the mixer shows you where to send the signal
+   - Try sending audio to the main speakers, if you're hearing nothing then check the points above
 
 
 ## Audio Routing Diagram
