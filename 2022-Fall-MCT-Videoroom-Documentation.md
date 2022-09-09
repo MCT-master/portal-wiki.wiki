@@ -145,6 +145,12 @@ If you're having any trouble with either sending or receiving audio please make 
 
 ![DungeonAudioRouting](https://user-images.githubusercontent.com/102367688/189319004-38766d7b-74bb-4fe4-a15d-74c3c0efc52c.JPG)
 
+## Mixer Chart 
+
+![Mixer Chart V2](https://user-images.githubusercontent.com/102367688/189322107-7619ebdc-1cda-401b-836f-8c83277e760c.jpg)
+
+
+
 
 
 
