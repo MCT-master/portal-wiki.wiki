@@ -154,7 +154,7 @@ Input channels 1 - 20 are allocated to mic or line level signals connected direc
 <br/>
 
 
-Input channels 20 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
+Input channels 21 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
 - Ch 21/22: From Mac Mini headphone output
 - Ch 23/24: From Zoom computer headphone output
 - Ch 25/26: From RME outputs 1/2
