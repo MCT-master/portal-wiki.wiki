@@ -139,6 +139,16 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ### Sending Audio to Zoom
 
+#### Setting up Zoom
+
+#### Setting up the mixer
+
+1. Follow the instructions on how to set up the mixer to prepare it for sending and receiving audio
+2. Specify where you want to send your signal to using the buttons on the left of the mixer
+   - For Zoom, press the Zoom button
+3. Turn up the Zoom-fader on the right side of the mixer to send audio into Zoom
+4. To receive audio use the corresponding Zoom-receive fader and send it to the main mix using the L/R Mix button
+
 ### Sending Audio to LoLa (RME)
 
 #### Setting Up LoLa
