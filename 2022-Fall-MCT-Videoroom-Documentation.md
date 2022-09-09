@@ -2,24 +2,24 @@
 # Video Routing in the Videoroom
 
 
-###Overview of Videoroom Video Equipment
+## Overview of Videoroom Video Equipment
 
-## Screens:
+### Screens:
 - Samsung DC55E TV
 - Projector
 - 2 Dell LCD Monitors
 - 2 Samsung Monitors
 
-## Cameras
+### Cameras
 - Logitech Carl Zeis HD
 - Lumens (Is detected by computer but not zoom software)
 
-##Computers
+### Computers
 - Zoom PC
 - Mac Mini
 - LOLA PC
 
-##I/O
+### I/O
 - Video Matrix
 
 <br/>
