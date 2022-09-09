@@ -85,8 +85,7 @@ With the console reset and powered up proceed in the following order:
 The mixing console is the central hub for audio routing within, to, and from the Video Room. In its current configuration the following sections are particularly relevant in this regard:
 - Local inputs
 - Remote inputs
-- Sends via output buses
-- Sends via auxiliary buses
+- Sends via buses
 - Monitoring section
 
 A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW TO SET UP, TEST AND ROUTE FOR DIFFERENT PURPOSES (LOCALLY, ZOOM, RME/LOLA)
