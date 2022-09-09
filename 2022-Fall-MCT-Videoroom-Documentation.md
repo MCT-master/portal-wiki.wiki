@@ -113,7 +113,7 @@ If you're having any trouble with either sending or receiving audio please make 
 - Everything is plugged into the mixer
    - If you're using a microphone which requires phantom power, make sure it's activated
 
-<img src= "https://user-images.githubusercontent.com/102367688/189306600-fc2a7e12-1c71-4a5b-aabc-87c9659d0eb7.jpg" width="579px" height="452px" />
+<img src= "https://user-images.githubusercontent.com/102367688/189306600-fc2a7e12-1c71-4a5b-aabc-87c9659d0eb7.jpg" width="240" height="420px" />
 
 - The *trim* pot on the channel is set at an appropriate level
 
