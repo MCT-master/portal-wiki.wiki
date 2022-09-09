@@ -146,8 +146,15 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 1. Before opening LoLa, make sure the RME interface is turned on
    - LoLa will give you a warning if the interface is not turned on
 2. After opening LoLa go into the LoLa setup and make sure that **ASIO Fireface** is selected as the ASIO device
-3. Make sure that the sample rate is set to 48000 on both sides. LoLa will not work 
+3. Make sure that the sample rate is set to 48000 on both sides. LoLa will not work otherwise
 4. Lastly select the number of inputs you will be using. The standard amount is 4, but the interface has up to 10 analog inputs
+
+#### Setting up the mixer
+
+1. Specify where you want to send your signal to using the buttons on the left of the mixer
+   - The easiest option is to either send it to RME 1-2 or 3-4
+2. Turn up the fader for the previously specified option to send audio to the interface
+3. To receive audio use the corresponding receive fader and send it to the main mix using the L/R Mix button
 
 ## System Shut Down and Resetting
 
