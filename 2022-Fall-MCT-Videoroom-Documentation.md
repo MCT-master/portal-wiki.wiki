@@ -139,7 +139,7 @@ A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW T
 
 ### Sending Audio to Zoom
 
-### Sending Audio to LoLa
+### Sending Audio to LoLa (RME)
 
 ## System Shut Down and Resetting
 
