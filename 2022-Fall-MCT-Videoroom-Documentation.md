@@ -131,23 +131,15 @@ As mentioned earlier the mixer should not be shut down at all, instead you shoul
 If you're having any trouble with either sending or receiving audio please make sure that:
 
 - Mixer is powered on
-
-<img src= "https://user-images.githubusercontent.com/102367688/189164073-0ac5b7b5-1dc8-4e59-b76a-43c8d221072b.jpg" width="240px" height="320px" />
-
 - Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
-
-<img src= "https://user-images.githubusercontent.com/102367688/189163959-a5a65bb7-d680-440f-a44c-15887d588ede.jpg" width="240" height="420px" />
-
 - Everything is plugged into the mixer
    - If you're using a microphone which requires phantom power, make sure it's activated
-
-<img src= "https://user-images.githubusercontent.com/102367688/189306600-fc2a7e12-1c71-4a5b-aabc-87c9659d0eb7.jpg" width="420px" height="240px" />
-
 - The *trim* pot on the channel is set at an appropriate level
+- The volume fader is set at an appropriate level
+- The *Mute* button is not activated
+- If you are having trouble sending audio, make sure you are sending the signal to the correct submix
+   - The 5 buttons on the left-hand side of the mixer shows you where to send the signal
 
-<img src= "https://user-images.githubusercontent.com/102367688/189307529-2885b259-d904-4664-a46f-171b0b4cf51f.jpg" width="579px" height="452px" />
-
-- 
 
 ## Audio Routing Diagram
 
