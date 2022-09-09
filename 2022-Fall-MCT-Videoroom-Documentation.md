@@ -145,11 +145,30 @@ With the console reset and powered up proceed in the following order:
 1. 
 
 ## Sending and Receiving Audio
-The mixing console is the central hub for audio routing within, to, and from the Video Room. In its current configuration the following sections are particularly relevant in this regard:
-- Local inputs
-- Remote inputs
-- Sends via buses
-- Monitoring section
+The mixing console is the central hub for audio routing within, to, and from the Video Room. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
+
+Input channels 1 - 20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration whereas the remaining are free to use as desired for network performances and other applications:
+- Ch 1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shure SM7B dynamic (mixing console talkback mic)
+- Ch 7/8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
+- Ch 9/10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
+- Ch 11: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Table top goose mic
+
+Input channels 20 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
+- Ch 21/22: From Mac Mini headphone output
+- Ch 23/24: From Zoom computer headphone output
+- Ch 25/26: From RME outputs 1/2
+- Ch 27/28: From RME outputs 3/4
+- Ch 29/30: From RME outputs 5/6
+- Ch 31/32: From RME outputs 7/8
+
+Output buses 1 - 8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
+- Bus 1/2: To Zoom computer audio input
+- Bus 3/4: To RME input 1/2
+- Bus 5/6: To RME input 3/4
+- Bus 7/8: To MAC Mini stereo audio input
+The above connections are all made via the 'SUBMASTER/OUTPUTS' section at the rear panel of the mixer.
+
+Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
 
 A SUBSECTION FOR EACH OF THE ABOVE (+/-) WITH PICTURES AND EXPLANATIONS ON HOW TO SET UP, TEST AND ROUTE FOR DIFFERENT PURPOSES (LOCALLY, ZOOM, RME/LOLA)
 
