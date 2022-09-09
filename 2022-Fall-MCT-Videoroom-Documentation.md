@@ -99,7 +99,7 @@ Lumens PTZ Camera is a high definition camera.  Its HDMI output is sent to a vid
 
 <img src="https://user-images.githubusercontent.com/111791706/189328531-f642b1f9-245b-438a-a4f7-af55dba49c07.jpg" />
 
-##Troubleshooting
+## Troubleshooting
 Below is a table of troubleshooting options for the Videoroom video sub-system:
 
 | Problem      | Solutions |
