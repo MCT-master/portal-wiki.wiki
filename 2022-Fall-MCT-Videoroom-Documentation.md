@@ -27,14 +27,22 @@ Video equipment in the Videoroom consists predominantly of cameras for capturing
 ### I/O
 - Video Matrix
 
+
+## Getting Started
+
+
+
+
 ## Video Connections in the Videoroom
 
 <img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
 
-The above diagram illustrates the connections between the equipment listed in the overview.
+The above diagram illustrates the connections between the all equipment listed in the overview.  
 
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /> 
+Zoom PC
+
 
 <br/> <br/>
 For turning the projector on, you can click on the big gray button:
