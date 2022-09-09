@@ -67,7 +67,7 @@ The following are the main equipment items relevant to audio routing and network
 - AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC and Mac Mini(?) for digital routing and monitoring)
 - Microphones
 
-   - 2 x Beyerdynamic MC530 condenser (floor standing L/R room mics)
+   - 2 x AKG C414 (floor standing L/R room mics)
    - 1 x Table top Goose Mic
    - 1 x Shure SM7B dynamic (mixing console talkback mic)
 - Studio monitors; Genelec 8030 (floor standing L/R speakers)
