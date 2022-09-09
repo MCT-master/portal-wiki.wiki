@@ -117,12 +117,12 @@ This section describes the key elements of audio routing within, to, and from th
 ## Overview
 The following are the main equipment items relevant to audio routing and network signal transfer:
 - Analog Mixing Console; Mackie 32.8
-- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC and MacMini for digital routing and monitoring)
+- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC) for digital routing and monitoring)
 - Microphones
 
-   - 2 x AKG C414 (floor standing L/R room mics)
-   - 1 x Table top Goose Mic
+   - 2 x Beyerdynamic MC530 condenser (floor standing L/R room mics)
    - 1 x Shure SM7B dynamic (mixing console talkback mic)
+   - 1 x Table top goose mic
 - Studio monitors; Genelec 8030 (floor standing L/R speakers)
 &nbsp;
 <img src="https://user-images.githubusercontent.com/102367688/189332106-3bac3cc3-8e48-46b5-a033-da42a5f25d19.jpg" width="240px" height="340px" />
