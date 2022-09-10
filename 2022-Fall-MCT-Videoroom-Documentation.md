@@ -81,11 +81,12 @@ Mac mini and LOLA PC which their respective monitors: <br/>
 
 - Check the cameras are powered up and are connected.
 
-<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> 
-<br/>
-The Logitec Camera is connect to the Zoom PC directly via USB.  It can moved and controlled using this remote:
-<br/>
+<img src="https://user-images.githubusercontent.com/35567351/188924329-5bee3ca9-0432-48b7-a8c8-c1672043ebe0.jpeg" width="240px" height="340px" /> &nbsp;
 <img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
+<br/>
+The Logitech Camera is connect to the Zoom PC directly via USB.  It can moved and controlled using the remote above.
+<br/>
+
 
 <img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
 <br\>
