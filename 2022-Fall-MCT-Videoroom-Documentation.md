@@ -65,7 +65,7 @@ Depending on which network solution you are using, you will be predominantly ope
 <img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
 
 <br/> 
-- Turn the projector on using the Power button:
+ If preferred, turn the projector on using the Power button:
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
 
