@@ -60,12 +60,12 @@ The remote is split into its two outputs.  Using the buttons on the remote you c
 ## Practical Operation
 Depending on which network solution you are using, you will be predominantly operating either the Zoom PC or the LOLA PC. Below is an illustrated step-by-step guide on booting and ensuring proper setup of the video sub-system.
 
-- Turn on the Samsung TV using the remote
+- Turn on the Samsung TV using the remote:
 
 <img src="https://user-images.githubusercontent.com/35567351/188927305-0f8b1da4-b043-4268-a0da-bca27e38bc00.jpeg" width="240px" height="320px" />
 
-<br/> <br/>
-Turn the projector on using the Power button:
+<br/> 
+- Turn the projector on using the Power button:
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
 
@@ -73,7 +73,7 @@ Turn the projector on using the Power button:
 
 Zoom PC:
 <br/>
-<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /><br/> 
+<img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" />
 
 
 Mac mini and LOLA PC which their respective monitors: <br/>
