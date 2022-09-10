@@ -71,11 +71,12 @@ Turn the projector on using the Power button:
 
 - Ensure that the appropriate PC is booted and logged in.
 
+Zoom PC:
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188928295-6f0ff7b7-8c96-4145-aa59-da8cfa59f0bf.jpeg" width="640px" height="480px" /><br/> 
-Zoom PC
 
-Mac mini and LOLA PC which their respective monitors <br/>
+
+Mac mini and LOLA PC which their respective monitors: <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188926347-85930e33-e76a-4b88-90e3-780707d3bec4.jpeg" width="320px" height="240px" />
 
 - Check the cameras are powered up and are connected.
