@@ -86,9 +86,7 @@ Mac mini and LOLA PC which their respective monitors: <br/>
 The Logitec Camera is connect to the Zoom PC directly via USB.  It can moved and controlled using this remote:
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188927156-e10845d2-b289-401e-b2a8-953bc20d25a6.jpeg" width="240px" height="320px" />
-&nbsp;
 
-<br/>
 <img src="https://user-images.githubusercontent.com/35567351/188924612-3105da67-5966-412a-bb1e-162bccfbc865.jpeg" width="240px" height="340px" />
 <br\>
 Lumens PTZ Camera is a high definition camera.  Its HDMI output is sent to a video capture box which sends its signal both to the HDMI matrix (via HDMI) and to the Zoom PC (via USB).  It can therefore be a camera for a Zoom call or a direct input source for either the Samsung TV or the projector.
