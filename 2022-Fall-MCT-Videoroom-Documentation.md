@@ -137,22 +137,20 @@ The following are the main equipment items relevant to audio routing and network
 
 
 ## Systems Power Up
-As a general rule the mixing console should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the console as described below before proceeding.
+As a general rule the mixer should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described below before proceeding.
 
-With the console reset and powered up proceed in the following order:
+With the mixer resat and powered up proceed in the following order:
 
 1. 
 
 ## Sending and Receiving Audio
-The mixing console is the central hub for audio routing within, to, and from the Video Room. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
+The mixer is the central hub for audio routing within, to, and from the Video Room. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
 
 Input channels 1 - 20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration whereas the remaining are free to use as desired for network performances and other applications:
 - Ch 1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shure SM7B dynamic (mixing console talkback mic)
 - Ch 7/8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
 - Ch 9/10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
 - Ch 11: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Table top goose mic
-<br/>
-<img src="https://user-images.githubusercontent.com/111075449/189540649-b0dcf23a-2e67-4fd0-944a-3689150faf42.jpeg" width="698px" height="430px"
 
 Input channels 21 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
 - Ch 21/22: From Mac Mini headphone output
@@ -170,6 +168,9 @@ Output buses 1 - 8 are allocated to sending line level stereo configured signals
 The above connections are all made via the 'SUBMASTER/OUTPUTS' section at the rear panel of the mixer.
 
 Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
+
+<img src="https://user-images.githubusercontent.com/111075449/189542945-c4b87d2e-cd73-427a-a586-674a6a3452b6.jpeg" width="697px" height="429px"
+
 
 ### Sending and Receiving Audio via Zoom
 The Zoom computer in the Video Room is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
