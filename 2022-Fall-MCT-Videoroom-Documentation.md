@@ -111,8 +111,8 @@ Below is a table of troubleshooting options for the Videoroom video sub-system:
 
 
 
-# Audio Routing
-This section describes the key elements of audio routing within, to, and from the Video Room in the ZEB building at the Department of Musicology, University of Oslo (UIO). In addition to the main audio infrastructure considered herein, the Video Room also contains various equipment and systems intended more for standalone or specialized use, but these will not be dealt with in any detail here. The scope of this guide is primarily the signal routing required for audio networking between the Video Room and other locations at UIO, particularly the Portal also located in the ZEB building.
+# Audio Routing in the Videoroom
+This section describes the key elements of audio routing within, to, and from the Videoroom in the ZEB building at the Department of Musicology, University of Oslo (UIO). In addition to the main audio infrastructure considered herein, the Videoroom also contains various equipment and systems intended more for standalone or specialized use, but these will not be dealt with in any detail here. The scope of this guide is primarily the signal routing required for audio networking between the Videoroom and other locations at UIO, particularly the Portal also located in the ZEB building.
 
 ## Overview
 The following are the main equipment items relevant to audio routing and network signal transfer:
@@ -137,14 +137,16 @@ The following are the main equipment items relevant to audio routing and network
 
 
 ## Systems Power Up
-As a general rule the mixer should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described below before proceeding.
+As a general rule the mixer should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
 
-With the mixer resat and powered up proceed in the following order:
+With the mixer resat and powered up proceed in the following order powering up additional equipment:
 
-1. 
+1. Relevant computers (Zoom/Lola/Mac Mini)
+2. RME Fireface 800
+3. Genelec speakers
 
 ## Sending and Receiving Audio
-The mixer is the central hub for audio routing within, to, and from the Video Room. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
+The mixer is the central hub for audio routing within, to, and from the Videoroom. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
 
 Input channels 1 - 20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration whereas the remaining are free to use as desired for network performances and other applications:
 - Ch 1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shure SM7B dynamic (mixing console talkback mic)
@@ -152,7 +154,7 @@ Input channels 1 - 20 are allocated to mic or line level signals connected direc
 - Ch 9/10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
 - Ch 11: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Table top goose mic
 
-Input channels 21 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
+Input channels 21 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
 - Ch 21/22: From Mac Mini headphone output
 - Ch 23/24: From Zoom computer headphone output
 - Ch 25/26: From RME outputs 1/2
@@ -160,7 +162,7 @@ Input channels 21 - 32 are allocated to line level stereo configured signals rec
 - Ch 29/30: From RME outputs 5/6
 - Ch 31/32: From RME outputs 7/8
 
-Output buses 1 - 8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the video room. As per demarcation on the mixer the following connections represent the base configuration:
+Output buses 1 - 8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
 - Bus 1/2: To Zoom computer audio input
 - Bus 3/4: To RME input 1/2
 - Bus 5/6: To RME input 3/4
@@ -171,9 +173,14 @@ Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respect
 
 <img src="https://user-images.githubusercontent.com/111075449/189542945-c4b87d2e-cd73-427a-a586-674a6a3452b6.jpeg" width="697px" height="429px" />
 
+Mixer inputs and outputs configuration:
+- <span style="color:green">Input channels 1 - 20</span>
+- <span style="color:blue">Input channels 21 - 32</span>
+- <span style="color:red">Output buses 1 - 8</span>
+- <span style="color:purple">Auxiliary send channels 1 - 4</span>
 
 ### Sending and Receiving Audio via Zoom
-The Zoom computer in the Video Room is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
+The Zoom computer in the Videoroom is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
 
 The configuration for sending and receiving audio over Zoom has been limited to one stereo signal (the stereo inputs and outputs on the Zoom computers). Demarcation stickers on the mixer illustrate the signal flow.
 
@@ -203,11 +210,11 @@ Audio sent from the Zoom computer in the Portal is received via mixer input chan
 In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via Zoom simultaneously to ensure that mixer channels 23/24 assignment buttons '1-2' are NOT pressed.
 
 ### Sending and Receiving Audio via LoLa (RME)
-The LoLa computer in the Video Room is connected to the LoLa computer in the Portal via an ultra-low latency network for sending and receiving audio and video between the rooms.
+The LoLa computer in the Videoroom is connected to the LoLa computer in the Portal via an ultra-low latency network for sending and receiving audio and video between the rooms.
 
 The characteristics of the LoLa network makes it possible to transmit more audio channels than via Zoom, and still maintain an acceptable audio quality and synchronization.
 
-A total of 8 channels have been configured for transmitting audio over LoLa between the Video Room and the Portal. In the Video Room the RME Fireface 800 interface handles the AD/DA conversion between the mixer and the LoLa computer. The RME and LoLa computer are connected via FireWire 400.
+A total of 8 channels have been configured for transmitting audio over LoLa between the Videoroom and the Portal. In the Videoroom the RME Fireface 800 interface handles the AD/DA conversion between the mixer and the LoLa computer. The RME and LoLa computer are connected via FireWire 400.
 
 #### Setting Up LoLa
 
