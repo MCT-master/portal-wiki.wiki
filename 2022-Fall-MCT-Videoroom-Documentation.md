@@ -171,13 +171,7 @@ The above connections are all made via the 'SUBMASTER/OUTPUTS' section at the re
 
 Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
 
-<img src="https://user-images.githubusercontent.com/111075449/189542945-c4b87d2e-cd73-427a-a586-674a6a3452b6.jpeg" width="697px" height="429px" />
-
-Mixer inputs and outputs configuration:
-- <span style="color:green">Input channels 1 - 20</span>
-- <span style="color:blue">Input channels 21 - 32</span>
-- <span style="color:red">Output buses 1 - 8</span>
-- <span style="color:purple">Auxiliary send channels 1 - 4</span>
+<img src="https://user-images.githubusercontent.com/111075449/189545075-f0a0cb93-03ec-4920-a6cc-9dc610c34407.jpeg "width="697px" height="429px" /> 
 
 ### Sending and Receiving Audio via Zoom
 The Zoom computer in the Videoroom is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
