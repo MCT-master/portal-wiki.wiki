@@ -169,7 +169,7 @@ The above connections are all made via the 'SUBMASTER/OUTPUTS' section at the re
 
 Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
 
-<img src="https://user-images.githubusercontent.com/111075449/189542945-c4b87d2e-cd73-427a-a586-674a6a3452b6.jpeg" width="697px" height="429px"
+<img src="https://user-images.githubusercontent.com/111075449/189542945-c4b87d2e-cd73-427a-a586-674a6a3452b6.jpeg" width="697px" height="429px" />
 
 
 ### Sending and Receiving Audio via Zoom
