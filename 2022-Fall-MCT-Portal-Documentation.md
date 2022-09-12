@@ -69,7 +69,13 @@ To load the preset:
 
 NOTE: This flowchart only contains the physical audio routing of the room. 
 
-# <a name="head01"></a>Video Routing Setup
+
+
+
+
+
+
+# Video Routing Setup
 
 ## Video Equipment in Portal Room
 
@@ -89,7 +95,7 @@ NOTE: This flowchart only contains the physical audio routing of the room.
 - Zoom 2
 - LOLA
 
-## Video Routing Flowchart
+## <a name="head01"></a>Video Routing Flowchart
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189752542-47e2698d-502e-4df8-8d06-eb09e0b8b596.jpeg" width="850" />
 
