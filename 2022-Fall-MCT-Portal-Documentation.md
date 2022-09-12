@@ -33,7 +33,7 @@ To load the preset:
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_6_from_Zoom.jpg" width="400" height="300" />
 
-2. Press the Sel button above one of the From Zoom channels to select that channel, then you should see that the Main Stereo button on the Main Bus section is flashing. If it isn’t, press Main Stereo now. These channels are now sending directly to the main stereo output i.e., the Genelec speakers.
+2. Press the Sel button above one of the From Zoom channels to select that channel, then you should see that the Main Stereo button on the Main Bus section is flashing. If it is not, press Main Stereo now. These channels are now sending directly to the main stereo output i.e., the Genelec speakers.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_7_FromZoom_main_stereo_check.jpg" width="400" height="300" />
 
@@ -51,7 +51,7 @@ To load the preset:
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_9_rme_ssl_power_strip.jpg" width="400" height="300" />
 
-2. On inputs 1-16, channels 9-16 are coming from the RME, which in turn receives audio from the Lola PC. If you’re connected to the Videoroom or another Lola PC through Lola, you should see levels on these channels.
+2. On inputs 1-16, channels 9-16 are coming from the RME, which in turn receives audio from the Lola PC. If you are connected to the Videoroom or another Lola PC through Lola, you should see levels on these channels.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_10_from_RME.jpg" width="400" height="300" />
 
@@ -65,6 +65,6 @@ To load the preset:
 
 # Audio Routing Flowchart
 
-![Unbenanntes Diagramm (2)](https://user-images.githubusercontent.com/91690966/189710865-cb1fd905-965e-4e94-94e4-d66e5206b644.jpg)
+![Flow Chart Audio Routing Portal](https://user-images.githubusercontent.com/91690966/189712335-8ab0130a-650e-4380-b2b0-7060468fce15.jpg)
 
 NOTE: This flowchart only contains the physical audio routing of the room. 
