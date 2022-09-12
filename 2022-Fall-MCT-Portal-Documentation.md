@@ -4,7 +4,7 @@
 
 1. At the back right of the mixer, press the power switch.
 
-<img src="https://www-adm.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_09_12_jackeh_midas_on_finger.gif" width="400" height="444" />
+<img src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_09_12_jackeh_midas_on_finger.gif" width="400" height="444" />
 
 2. On the mixer, turn down the far-right fader. This is the master fader controlling the volume output for the entire mixer. By turning it down you are ensuring that you do not accidentally create a feedback loop or otherwise damage the system when you switch the speakers on.
 
