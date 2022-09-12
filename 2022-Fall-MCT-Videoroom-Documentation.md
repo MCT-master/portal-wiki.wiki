@@ -117,13 +117,15 @@ This section describes the key elements of audio routing within, to, and from th
 ## Overview
 The following are the main equipment items relevant to audio routing and network signal transfer:
 - Analog Mixing Console; Mackie 32.8
-- AD/DA Audio Interface; RME Fireface 800 (with TotalMix software on LoLa PC) for digital routing and monitoring)
+- AD/DA Audio Interface; RME Fireface 800
 - Microphones
 
    - 2 x Beyerdynamic MC530 condenser (floor standing L/R room mics)
    - 1 x Shure SM7B dynamic (mixing console talkback mic)
    - 1 x Table top goose mic
 - Studio monitors; Genelec 8030 (floor standing L/R speakers)
+- Zoom PC
+- Lola PC (with RME TotalMix software for digital routing and monitoring via the RME Fireface 800)
 &nbsp;
 <img src="https://user-images.githubusercontent.com/102367688/189332106-3bac3cc3-8e48-46b5-a033-da42a5f25d19.jpg" width="240px" height="340px" />
 <img src="https://user-images.githubusercontent.com/102367688/189332122-d3eff1d4-b893-42d8-8853-f8f809361af9.jpg" width="240px" height="340px" />
@@ -137,9 +139,9 @@ The following are the main equipment items relevant to audio routing and network
 
 
 ## Systems Power Up
-As a general rule the mixer should be left powered on and reset and everything else powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
+As a general rule the mixer should be found powered on and resat whilst everything else should be found powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
 
-With the mixer resat and powered up proceed in the following order powering up additional equipment:
+With the mixer resat and powered up proceed in the following order when powering up additional equipment:
 
 1. Relevant computers (Zoom/Lola/Mac Mini)
 2. RME Fireface 800
@@ -148,33 +150,34 @@ With the mixer resat and powered up proceed in the following order powering up a
 ## Sending and Receiving Audio
 The mixer is the central hub for audio routing within, to, and from the Videoroom. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
 
-Input channels 1 - 20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration whereas the remaining are free to use as desired for network performances and other applications:
+Input channels 1-20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration, whilst the remaining are free to use as desired for network performances and other applications:
 - Ch 1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shure SM7B dynamic (mixing console talkback mic)
-- Ch 7/8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
-- Ch 9/10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
+- Ch 7-8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
+- Ch 9-10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
 - Ch 11: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Table top goose mic
 
-Input channels 21 - 32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
-- Ch 21/22: From Mac Mini headphone output
-- Ch 23/24: From Zoom computer headphone output
-- Ch 25/26: From RME outputs 1/2
-- Ch 27/28: From RME outputs 3/4
-- Ch 29/30: From RME outputs 5/6
-- Ch 31/32: From RME outputs 7/8
+Input channels 21-32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
+- Ch 21-22: From Mac Mini headphone output
+- Ch 23-24: From Zoom computer headphone output
+- Ch 25-26: From RME outputs 1-2
+- Ch 27-28: From RME outputs 3-4
+- Ch 29-30: From RME outputs 5-6
+- Ch 31-32: From RME outputs 7-8
 
-Output buses 1 - 8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
-- Bus 1/2: To Zoom computer audio input
-- Bus 3/4: To RME input 1/2
-- Bus 5/6: To RME input 3/4
-- Bus 7/8: To MAC Mini stereo audio input
-The above connections are all made via the 'SUBMASTER/OUTPUTS' section at the rear panel of the mixer.
+Output buses 1-8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
+- Bus 1-2: To Zoom computer audio input
+- Bus 3-4: To RME input 1-2
+- Bus 5-6: To RME input 3-4
+- Bus 7-8: To MAC Mini stereo audio input
 
-Additionally, auxiliary send outputs 1 - 4 are sent to RME inputs 5 - 8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
+The above listed bus connections are all made via the 'SUBMASTER/OUTPUTS' section at the rear panel of the mixer.
+
+Additionally, auxiliary send outputs 1-4 are sent to RME inputs 5-8, respectively. These connections are made via the 'AUX SEND' output jacks behind the VU meters.
 
 <img src="https://user-images.githubusercontent.com/111075449/189545269-30c0b2cc-0dfe-4b59-884b-1a053075d5a3.jpeg" width="697px" height="429px" />
 
 ### Sending and Receiving Audio via Zoom
-The Zoom computer in the Videoroom is connected to the Zoom computer in the Portal via a conventional network for sending and receiving audio and video between the rooms.
+The Zoom computer in the Videoroom is connected to the Zoom computer in the Portal via a conventional computer network for sending and receiving audio and video between the rooms.
 
 The configuration for sending and receiving audio over Zoom has been limited to one stereo signal (the stereo inputs and outputs on the Zoom computers). Demarcation stickers on the mixer illustrate the signal flow.
 
@@ -183,30 +186,20 @@ The configuration for sending and receiving audio over Zoom has been limited to 
 2. Press the small arrow icon next to the microphone in the lower left corner of the screen to open up a list with available audio inputs
 3. Select Synapsis HD as both audio in and out
 
-#### Setting up the mixer
-
-1. Follow the instructions on how to set up the mixer to prepare it for sending and receiving audio
-2. Specify where you want to send your signal to using the buttons on the left of the mixer
-   - For Zoom, press the Zoom button
-3. Turn up the Zoom-fader on the right side of the mixer to send audio into Zoom
-4. To receive audio use the corresponding Zoom-receive fader and send it to the main mix using the L/R Mix button
-
 #### Sending Audio
-Input signals from Channels 1 - 20 are enabled for sending via Zoom by pressing the respective channel assignment button marked '1-2'.
+Input signals from Channels 1-20 are enabled for sending via Zoom by pressing the respective channel assignment button marked '1-2' (aligned with the 'ZOOM' label on the left side of the mixer). Turning up Bus 1-2 fader on the right side of the mixer (also labeled 'ZOOM') will send audio to the Zoom computer.
 
 Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
 
-If for some reason visual monitoring in the digital domain is desired this can be done by sending audio to RME (e.g. to RME inputs 1/2 via mixer channel assignment button '3-4') and monitoring in the TotalMix software.
-
 #### Receiving Audio
-Audio sent from the Zoom computer in the Portal is received via mixer input channels 23/24.
+Audio sent from the Zoom computer in the Portal is received via mixer input channels 23-24. To monitor audio received via Zoom press the channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'ZOOM LR). 
 
-In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via Zoom simultaneously to ensure that mixer channels 23/24 assignment buttons '1-2' are NOT pressed.
+In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via Zoom simultaneously to ensure that mixer channels 23-24 assignment buttons '1-2' are NOT pressed.
 
 ### Sending and Receiving Audio via LoLa (RME)
 The LoLa computer in the Videoroom is connected to the LoLa computer in the Portal via an ultra-low latency network for sending and receiving audio and video between the rooms.
 
-The characteristics of the LoLa network makes it possible to transmit more audio channels than via Zoom, and still maintain an acceptable audio quality and synchronization.
+The characteristics of the LoLa network make it possible to transmit more audio channels than via Zoom, and still maintain an acceptable audio quality and synchronization.
 
 A total of 8 channels have been configured for transmitting audio over LoLa between the Videoroom and the Portal. In the Videoroom the RME Fireface 800 interface handles the AD/DA conversion between the mixer and the LoLa computer. The RME and LoLa computer are connected via FireWire 400.
 
@@ -218,21 +211,13 @@ A total of 8 channels have been configured for transmitting audio over LoLa betw
 3. Make sure that the sample rate is set to 48000 on both sides. LoLa will not work otherwise
 4. Lastly select the number of inputs you will be using. The standard amount is 4, but the interface has up to 10 analog inputs
 
-#### Setting up the mixer
-
-1. Follow the instructions on how to set up the mixer to prepare it for sending and receiving audio
-2. Specify where you want to send your signal to using the buttons on the left of the mixer
-   - The easiest option is to either send it to RME 1-2 or 3-4
-3. Turn up the fader for the previously specified option to send audio to the interface
-4. To receive audio use the corresponding receive fader and send it to the main mix using the L/R Mix button
-
 #### Sending Audio
-Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6', respectively. The remaining 4 channels can be sent via LoLa over RME inputs 5 - 8 utilizing auxiliary sends 1 -4 on the mixer as described above.
+Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6' (aligned with the 'RME 1 2' and 'RME 3 4' labels on the left side of the mixer), respectively. The remaining 4 channels can be sent via LoLa over RME inputs 5-8 utilizing auxiliary sends 1-4 on the mixer as described above.
 
 Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
 
 #### Receiving Audio
-Audio sent from the LoLa computer in the Portal is received by mixer input channels 25 - 32 via RME outputs 1-8.
+Audio sent from the LoLa computer in the Portal is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
 
 In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via LoLa simultaneously to ensure that mixer channels 25-32 assignment buttons '3-4' or '5-6' are NOT pressed.
 
@@ -240,7 +225,7 @@ In addition to the general precautions given regarding feedback above, additiona
 
 As mentioned earlier the mixer should not be shut down at all, instead you should follow these instructions to reset the mixer to a blank slate:
 1. Turn off all monitors used
-2. Turn off the RME interface if you have been using LoLa and shut down the LoLA PC
+2. Turn off the RME interface
 3. Turn off computer(s). If you've been using the Mac Mini then make sure to log out and turn the volume down and flip the mute switch on the McOne
 4. Mixer
    - Turn down all faders
@@ -256,7 +241,7 @@ As mentioned earlier the mixer should not be shut down at all, instead you shoul
 If you're having any trouble with either sending or receiving audio please make sure that:
 
 - Mixer is powered on
-- Monitors are on and the volume is not turned down (Front knob on the left side of the monitor)
+- Monitors are on and the volume is not turned down (front knob on the left side of the monitor)
 - Everything is plugged into the mixer
    - If you're using a microphone which requires phantom power, make sure it's activated
 - The *trim* pot on the channel is set at an appropriate level
