@@ -4,7 +4,7 @@
 
 1. At the back right of the mixer, press the power switch.
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_1_midas_power_switch.jpg" width="400" height="444" />
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_1_midas_power_switch.jpg" width="400" height="444" class="center" />
 
 2. On the mixer, turn down the far-right fader. This is the master fader controlling the volume output for the entire mixer. By turning it down you are ensuring that you do not accidentally create a feedback loop or otherwise damage the system when you switch the speakers on.
 
