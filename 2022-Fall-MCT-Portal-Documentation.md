@@ -58,3 +58,9 @@ To load the preset:
 3. Select buses 9-16 and ensure that all the faders are turned up. These buses are the sound going out to the RME, which in turn sends to the Lola PC. Select Bus 11 (the third channel in the bus section), press Fader Flip and then turn up and unmute channels 1-7. These channels are now going out to the RME and in turn to Lola.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_11_to_RME.jpg" width="400" height="300" />
+
+<br/><br/>
+
+***
+
+# Audio Routing Table & Flowchart
