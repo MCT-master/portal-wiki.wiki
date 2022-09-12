@@ -8,7 +8,7 @@
 
 2. On the mixer, turn down the far-right fader. This is the master fader controlling the volume output for the entire mixer. By turning it down you are ensuring that you do not accidentally create a feedback loop or otherwise damage the system when you switch the speakers on.
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_2_master_fader_turn_down.jpg" />
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_2_master_fader_turn_down.jpg" width="400" height="300" />
 
 3. Next, switch on the SD8 Stagebox at the front of the room. It’s on the floor below the four NEC TVs. All the input sources in the room (3 shotgun mics in the ceiling, 2 gooseneck mics on the tables and the stereo 3.5mm jack) are routed through this box and then passed to the Midas through a single network cable.
 
