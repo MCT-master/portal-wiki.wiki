@@ -69,7 +69,7 @@ To load the preset:
 
 NOTE: This flowchart only contains the physical audio routing of the room. 
 
-# Video Routing Setup
+# Video Routing Flowchart
 
 ![WhatsApp Image 2022-09-09 at 12 50 06 AM](https://user-images.githubusercontent.com/111743166/189729798-a3224c10-2b7d-439e-892d-3db607c16828.jpeg)
 
