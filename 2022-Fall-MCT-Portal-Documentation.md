@@ -69,7 +69,7 @@ To load the preset:
 
 NOTE: This flowchart only contains the physical audio routing of the room. 
 
-### <a name="head01"></a>Video Routing Setup
+# <a name="head01"></a>Video Routing Setup
 
 ## Video Equipment in Portal Room
 
