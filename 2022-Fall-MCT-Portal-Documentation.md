@@ -17,7 +17,8 @@
 4. Switch on the two Genelec speakers hanging from the ceiling either side of the NEC TV’s, which are the main stereo output for the room. The power switches are on the back. Green LEDs will light up on the front side of the speakers.
 
 5. The Midas mixer should have automatically loaded the correct preset (MCT-PORTAL-2022) on startup. The preset name will appear on the top line of the Midas screen. If you do not see the right preset name, you will need to load it manually:
-Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
+
+> Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_5_preset_check.jpg" width="400" height="300" />  
 
