@@ -5,7 +5,7 @@ fdsjkalfndjksnafjkdsanfdsa
 fdnsjkalfndjskla
 
 <figure style="float: none">
-   <img src="[/assets/image/]"/assets/image/2018_08_01_stefanof_mct-master-630.jpg" alt="Alternate Text" title="Image Title" width="50%" />
+   <img src="[/assets/image/]"2018_08_01_stefanof_mct-master-630.jpg" alt="Alternate Text" title="Image Title" width="50%" />
    <figcaption>This is the Midas, god luck!</figcaption>
 </figure>
 
