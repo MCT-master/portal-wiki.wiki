@@ -146,17 +146,20 @@ Route the input signals from computers to either of the monitors by pressing the
 1) Routing Lola PC to NEC TV:
 
 INPUTS 4 + OUTPUTS 1
-<img src="https://user-images.githubusercontent.com/55641051/189760856-cfd09292-e0f9-4a20-a202-1350599c24ae.gif" width="500" />
+<br></br>
+<img src="https://user-images.githubusercontent.com/55641051/189760856-cfd09292-e0f9-4a20-a202-1350599c24ae.gif" width="400" />
 
 2) Routing Zoom PC 1st screen to NEC TV, Zoom PC 2nd screen to Sony TV:
 
 INPUTS 1 + OUTPUTS 1 + INPUTS 2 + OUTPUTS 2
-<img src="https://user-images.githubusercontent.com/55641051/189760967-60bc2bb7-0b1e-41e7-8101-6d0defe62c22.gif" width="500" />
+<br></br>
+<img src="https://user-images.githubusercontent.com/55641051/189760967-60bc2bb7-0b1e-41e7-8101-6d0defe62c22.gif" width="400" />
 
 3) Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the projector:
 
 INPUTS 1 + OUTPUTS 1 + OUTPUTS 2 + INPUTS 2 + OUTPUTS 3
-<img src="https://user-images.githubusercontent.com/55641051/189760926-a15d3556-165c-49e0-8efe-0c8b55f0c367.gif" width="500" />
+<br></br>
+<img src="https://user-images.githubusercontent.com/55641051/189760926-a15d3556-165c-49e0-8efe-0c8b55f0c367.gif" width="400" />
 
 ## 4. Using the Cameras
 
