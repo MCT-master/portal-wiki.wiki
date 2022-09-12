@@ -119,9 +119,9 @@ Before setting up a video meeting, monitors and routing devices should be turned
 
 In the portal room, different computers are dedicated to different communication solutions. Below are the three computers that can be used to set up a video meeting. Make sure they are booted and logged in, depending on your communication solution. Please check the DIAGRAM OF THE PORTAL ROOM to see how the monitors are connected to the computers.
 
-• **Zoom PC 1** (You will find its keyboard and mouse on the desk)  
+• **Zoom PC 1** (You will find its keyboard and mouse on the desk)
 
-<img src="https://user-images.githubusercontent.com/111743166/189738268-19041f5f-7a35-4f91-aabf-38c1943920c1.png" width="500" />
+<img src="https://user-images.githubusercontent.com/55641051/189756540-a498e186-3c4c-4bef-8783-7076f9d70397.jpg" width="500" />
 
 • **Zoom PC 2**
 
