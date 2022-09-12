@@ -137,7 +137,7 @@ In the portal room, different computers are dedicated to different communication
 
 <img src="https://user-images.githubusercontent.com/111743166/189738605-6cb30fe2-88e9-4789-88d0-e8a04aa33cda.png" width="500" />
 
-Route the input signals from computers to either of the monitors by pressing the corresponding numbers consecutively. The corresponding LED will illuminate green. You can use the remote or the buttons on the device.
+Route the input signals from computers to either of the monitors by pressing the corresponding numbers consecutively. The corresponding LED will illuminate green. You can also use the remote instead of the buttons.
 
 <img src="https://user-images.githubusercontent.com/111743166/189738824-8bfcc1c8-9c1c-4bfb-a39c-ba36312f5d5e.png" width="500" />
 
