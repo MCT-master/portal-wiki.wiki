@@ -63,7 +63,7 @@ To load the preset:
 
 ***
 
-# Audio Routing Flowchart
+### <a name="head01"></a>Audio Routing Flowchart
 
 ![Flow Chart Audio Routing Portal](https://user-images.githubusercontent.com/91690966/189712335-8ab0130a-650e-4380-b2b0-7060468fce15.jpg)
 
@@ -71,25 +71,25 @@ NOTE: This flowchart only contains the physical audio routing of the room.
 
 # Video Routing Setup
 
-## Portal Video Equipment
+## Video Equipment in Portal Room
 
-### Display:
+### Display
 - NEC 4x TV
 - Sony 
 - Projector
 - 2 monitors
 
-### Cameras:
+### Cameras
 - PTZ
 - Logitech 1, 2 
 - Huddly
 
-### PCs:
+### PCs
 - Zoom 1
 - Zoom 2
 - LOLA
 
-## Signal Chain in the Portal Room
+## Video Routing Flowchart
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189752542-47e2698d-502e-4df8-8d06-eb09e0b8b596.jpeg" width="850" />
 
@@ -166,9 +166,9 @@ Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the
 
 In the portal room, four cameras can be used in video communication. Please check the [DIAGRAM OF THE PORTAL ROOM] to see how the cameras are connected to the system.
 
-As seen on the [DIAGRAM], the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [DIAGRAM].
+As seen on the [DIAGRAM](#head01), the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [DIAGRAM].
 
-**• PTZ Camera**
+** PTZ Camera**
 
 Ensure that the power switch on the backside is on.
 
@@ -178,13 +178,13 @@ Then, turn on using the remote. This camera can move over three axes. Change the
 
 <img src="https://user-images.githubusercontent.com/111743166/189739442-5746b494-0fb3-4ff5-b0c5-a9a3b80645a9.png" width="500" />
 
-**• Logitech ZM 1**
+** Logitech ZM 1**
 
 It automatically wakes up when you join a meeting. Use the remote to zoom in and out, mirror, and change the lens angle.
 
 <img src="https://user-images.githubusercontent.com/111743166/189739892-86776a44-c51a-4354-bdd2-d95468c82608.png" width="500" />
 
-**• Logitech Zoom Camera (Back)**
+** Logitech Zoom Camera (Back)**
 
 It automatically wakes up when you join a meeting. Use the remote to zoom in and out, mirror, and change the lens angle.
 
