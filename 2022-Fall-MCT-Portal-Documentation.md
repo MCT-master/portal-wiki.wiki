@@ -143,21 +143,21 @@ Route the input signals from computers to either of the monitors by pressing the
 
 **Examples:**
 
-- Routing Lola PC to NEC TV:
+Routing Lola PC to NEC TV:
 
-INPUTS 4 + OUTPUTS 1
+> INPUTS 4 + OUTPUTS 1
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189760856-cfd09292-e0f9-4a20-a202-1350599c24ae.gif" width="400" />
 
-- Routing Zoom PC 1st screen to NEC TV, Zoom PC 2nd screen to Sony TV:
+Routing Zoom PC 1st screen to NEC TV, Zoom PC 2nd screen to Sony TV:
 
-INPUTS 1 + OUTPUTS 1 + INPUTS 2 + OUTPUTS 2
+> INPUTS 1 + OUTPUTS 1 + INPUTS 2 + OUTPUTS 2
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189760967-60bc2bb7-0b1e-41e7-8101-6d0defe62c22.gif" width="400" />
 
-- Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the projector:
+Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the projector:
 
-INPUTS 1 + OUTPUTS 1 + OUTPUTS 2 + INPUTS 2 + OUTPUTS 3
+> INPUTS 1 + OUTPUTS 1 + OUTPUTS 2 + INPUTS 2 + OUTPUTS 3
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189760926-a15d3556-165c-49e0-8efe-0c8b55f0c367.gif" width="400" />
 
@@ -170,7 +170,12 @@ As seen on the [DIAGRAM], the Logitech camera-1 and the webcam are connected to 
 
 **• PTZ Camera**
 
-Ensure that the power switch on the backside is on. Then, turn on using the remote. This camera can move over three axes. Change the lens angle using the remote.
+Ensure that the power switch on the backside is on.
+![IMG_0229](https://user-images.githubusercontent.com/55641051/189761826-835ac554-0166-472a-b9d1-4769200f558c.JPG)
+
+<img src="https://user-images.githubusercontent.com/111743166/189739442-5746b494-0fb3-4ff5-b0c5-a9a3b80645a9.png" width="500" />
+
+Then, turn on using the remote. This camera can move over three axes. Change the lens angle using the remote.
 
 <img src="https://user-images.githubusercontent.com/111743166/189739442-5746b494-0fb3-4ff5-b0c5-a9a3b80645a9.png" width="500" />
 
