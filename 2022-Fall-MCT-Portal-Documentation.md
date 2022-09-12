@@ -21,8 +21,8 @@ Press the View button in the Show panel of the Midas. On the screen select Scene
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_5_preset_check.jpg" />
 
-<"
-">
+<br>
+
 ## For Zoom
 
 1. Select inputs 17-32 with the buttons on the far-left of the Midas. Channels 23 & 24, labeled ‘FromZoom’, will be lit up red. Move one of these two faders up to 0dB if they are not already. These two channels are linked, so you can move one fader and the other will follow.
