@@ -9,6 +9,8 @@ fdnsjkalfndjskla
    <figcaption>This is the Midas, god luck!</figcaption>
 </figure>
 
+<img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
+
 jesjafdksajfjkldsa
 fdsafdsa
 gdsa
