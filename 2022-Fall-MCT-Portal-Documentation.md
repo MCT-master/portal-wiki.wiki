@@ -91,7 +91,7 @@ NOTE: This flowchart only contains the physical audio routing of the room.
 
 ## Signal Chain in the Portal Room
 <br></br>
-<img src="https://user-images.githubusercontent.com/55641051/189752542-47e2698d-502e-4df8-8d06-eb09e0b8b596.jpeg" width="500" />
+<img src="https://user-images.githubusercontent.com/55641051/189752542-47e2698d-502e-4df8-8d06-eb09e0b8b596.jpeg" width="750" />
 
 ## How to Use & Practice Video Routing
 
