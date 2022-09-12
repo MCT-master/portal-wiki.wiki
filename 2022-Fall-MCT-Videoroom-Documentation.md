@@ -139,12 +139,12 @@ The following are the main equipment items relevant to audio routing and network
 
 
 ## Systems Power Up
-As a general rule the mixer should be found powered on and resat whilst everything else should be found powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
+As a general rule the mixer should be found powered on and reset whilst everything else should be found powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
 
-With the mixer resat and powered up proceed in the following order when powering up additional equipment:
+With the mixer reset and powered up proceed in the following order when powering up additional equipment:
 
-1. Relevant computers (Zoom/Lola/Mac Mini)
-2. RME Fireface 800
+1. Relevant computers (Zoom/LoLa/Mac Mini)
+2. RME Fireface 800 (If you're using LoLa)
 3. Genelec speakers
 
 ## Sending and Receiving Audio
