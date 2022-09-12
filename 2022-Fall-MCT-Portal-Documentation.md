@@ -9,7 +9,7 @@ fdnsjkalfndjskla
    <figcaption>This is the Midas, god luck!</figcaption>
 </figure>
 
-<img src="https://user-images.githubusercontent.com/111791706/188929751-06e0fb0e-a240-4c8f-b5e7-abbc591c3f5b.png" />
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2018_08_01_stefanof_mct-master-630.jpg" />
 
 jesjafdksajfjkldsa
 fdsafdsa
