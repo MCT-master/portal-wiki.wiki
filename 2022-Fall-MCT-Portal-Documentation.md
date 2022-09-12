@@ -115,7 +115,7 @@ Before setting up a video meeting, monitors and routing devices should be turned
 
 <img src="https://user-images.githubusercontent.com/111743166/189737875-b9beccba-5e36-4b43-b95b-636900624454.png" width="500" />
 
-## 2. Turning on the Computers
+### 2. Turning on the Computers
 
 In the portal room, different computers are dedicated to different communication solutions. Below are the three computers that can be used to set up a video meeting. Make sure they are booted and logged in, depending on your communication solution. Please check the DIAGRAM OF THE PORTAL ROOM to see how the monitors are connected to the computers.
 
@@ -131,7 +131,7 @@ In the portal room, different computers are dedicated to different communication
 
 <img src="https://user-images.githubusercontent.com/111743166/189738450-d9c320be-cb16-49c1-bdc6-765f38bc676b.png" width="500" />
 
-## 3. Routing the Video Using HDMI Matrix
+### 3. Routing the Video Using HDMI Matrix
 
 **Turn on the HDMI Matrix using the remote.**
 
@@ -161,7 +161,7 @@ Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the
 <br></br>
 <img src="https://user-images.githubusercontent.com/55641051/189760926-a15d3556-165c-49e0-8efe-0c8b55f0c367.gif" width="400" />
 
-## 4. Using the Cameras
+### 4. Using the Cameras
 
 
 In the portal room, four cameras can be used in video communication. Please check the [DIAGRAM OF THE PORTAL ROOM] to see how the cameras are connected to the system.
@@ -171,9 +171,8 @@ As seen on the [DIAGRAM], the Logitech camera-1 and the webcam are connected to 
 **• PTZ Camera**
 
 Ensure that the power switch on the backside is on.
-![IMG_0229](https://user-images.githubusercontent.com/55641051/189761826-835ac554-0166-472a-b9d1-4769200f558c.JPG)
 
-<img src="https://user-images.githubusercontent.com/111743166/189739442-5746b494-0fb3-4ff5-b0c5-a9a3b80645a9.png" width="500" />
+<img src="https://user-images.githubusercontent.com/55641051/189761826-835ac554-0166-472a-b9d1-4769200f558c.JPG" width="500" />
 
 Then, turn on using the remote. This camera can move over three axes. Change the lens angle using the remote.
 
