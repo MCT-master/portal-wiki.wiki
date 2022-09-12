@@ -21,7 +21,7 @@ Press the View button in the Show panel of the Midas. On the screen select Scene
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_5_preset_check.jpg" />  
 
-<br/><br/>
+<br/><br/><br/>
 
 ## For Zoom
 
@@ -37,7 +37,7 @@ Press the View button in the Show panel of the Midas. On the screen select Scene
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_8_ToZoom_inputs_up_fader_flip.jpg" />
 
-
+<br/><br/><br/>
 
 ## For Lola
 
