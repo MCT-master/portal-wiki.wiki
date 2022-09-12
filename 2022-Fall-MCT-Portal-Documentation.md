@@ -63,8 +63,8 @@ To load the preset:
 
 ***
 
-# Audio Routing Table & Flowchart
-
-NOTE: This flowchart only contains the PHYSICAL routing of the room. 
+# Audio Routing Flowchart
 
 ![Unbenanntes Diagramm (2)](https://user-images.githubusercontent.com/91690966/189710865-cb1fd905-965e-4e94-94e4-d66e5206b644.jpg)
+
+NOTE: This flowchart only contains the physical audio routing of the room. 
