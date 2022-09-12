@@ -172,7 +172,7 @@ As seen on the [DIAGRAM], the Logitech camera-1 and the webcam are connected to 
 
 Ensure that the power switch on the backside is on.
 
-<img src="https://user-images.githubusercontent.com/55641051/189761826-835ac554-0166-472a-b9d1-4769200f558c.JPG" width="500" />
+<img src="https://user-images.githubusercontent.com/55641051/189761826-835ac554-0166-472a-b9d1-4769200f558c.JPG" width="300" />
 
 Then, turn on using the remote. This camera can move over three axes. Change the lens angle using the remote.
 
