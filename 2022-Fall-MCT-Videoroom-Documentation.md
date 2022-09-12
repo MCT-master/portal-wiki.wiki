@@ -69,7 +69,7 @@ Depending on which network solution you are using, you will be predominantly ope
 <br/>
 <img src="https://user-images.githubusercontent.com/35567351/188924023-a2594ff5-bfa0-42a7-a4bd-eead49d4d4e1.jpeg" width="320px" height="240px" />
 
-- Ensure that the appropriate PC is booted and logged in.
+Ensure that the appropriate PC is booted and logged in.
 
 Zoom PC:
 <br/>
