@@ -63,13 +63,13 @@ To load the preset:
 
 ***
 
-### <a name="head01"></a>Audio Routing Flowchart
+# Audio Routing Flowchart
 
 ![Flow Chart Audio Routing Portal](https://user-images.githubusercontent.com/91690966/189712335-8ab0130a-650e-4380-b2b0-7060468fce15.jpg)
 
 NOTE: This flowchart only contains the physical audio routing of the room. 
 
-# Video Routing Setup
+### <a name="head01"></a>Video Routing Setup
 
 ## Video Equipment in Portal Room
 
@@ -117,7 +117,7 @@ Before setting up a video meeting, monitors and routing devices should be turned
 
 ### 2. Turning on the Computers
 
-In the portal room, different computers are dedicated to different communication solutions. Below are the three computers that can be used to set up a video meeting. Make sure they are booted and logged in, depending on your communication solution. Please check the DIAGRAM OF THE PORTAL ROOM to see how the monitors are connected to the computers.
+In the portal room, different computers are dedicated to different communication solutions. Below are the three computers that can be used to set up a video meeting. Make sure they are booted and logged in, depending on your communication solution. Please check the [video routing flowchart](#head01) to see how the monitors are connected to the computers.
 
 • **Zoom PC 1** (You will find its keyboard and mouse on the desk)
 
@@ -166,7 +166,7 @@ Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the
 
 In the portal room, four cameras can be used in video communication. Please check the [DIAGRAM OF THE PORTAL ROOM] to see how the cameras are connected to the system.
 
-As seen on the [DIAGRAM](#head01), the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [DIAGRAM].
+As seen on the [video routing flowchart](#head01), the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [video routing flowchart](#head01).
 
 ** PTZ Camera**
 
