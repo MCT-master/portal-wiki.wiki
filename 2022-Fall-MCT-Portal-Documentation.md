@@ -1,3 +1,5 @@
+# Audio Routing Setup
+
 1. At the back right of the mixer, press the power switch.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_1_midas_power_switch.jpg" />
@@ -13,11 +15,11 @@
 4. Switch on the two Genelec speakers hanging from the ceiling either side of the NEC TV’s, which are the main stereo output for the room. The power switches are on the back. Green LEDs will light up on the front side of the speakers.
 
 5. The Midas mixer should have automatically loaded the correct preset (MCT-PORTAL-2022) on startup. The preset name will appear on the top line of the Midas screen. If you do not see the right preset name, you will need to load it manually:
-> Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
+Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_5_preset_check.jpg" />
 
-#For Zoom
+## For Zoom
 
 6. Select inputs 17-32 with the buttons on the far-left of the Midas. Channels 23 & 24, labeled ‘FromZoom’, will be lit up red. Move one of these two faders up to 0dB if they are not already. These two channels are linked, so you can move one fader and the other will follow.
 
@@ -31,7 +33,7 @@
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_8_ToZoom_inputs_up_fader_flip.jpg" />
 
-#For Lola
+## For Lola
 
 9. Switch on the SSL and RME by turning on the power strip in the studio rack.
 
@@ -44,7 +46,3 @@
 11. Select buses 9-16 and ensure that all the faders are turned up. These buses are the sound going out to the RME, which in turn sends to the Lola PC. Select Bus 11 (the third channel in the bus section), press Fader Flip and then turn up and unmute channels 1-7. These channels are now going out to the RME and in turn to Lola.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_11_to_RME.jpg" />
-
-jesjafdksajfjkldsa
-fdsafdsa
-gdsa
