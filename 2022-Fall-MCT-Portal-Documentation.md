@@ -23,6 +23,10 @@ Press the View button in the Show panel of the Midas. On the screen select Scene
 
 
 
+
+
+
+
 ## For Zoom
 
 1. Select inputs 17-32 with the buttons on the far-left of the Midas. Channels 23 & 24, labeled ‘FromZoom’, will be lit up red. Move one of these two faders up to 0dB if they are not already. These two channels are linked, so you can move one fader and the other will follow.
