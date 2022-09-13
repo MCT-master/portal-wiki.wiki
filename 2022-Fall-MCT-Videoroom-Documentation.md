@@ -197,7 +197,7 @@ Audio sent from the Zoom computer in the Portal is received via mixer input chan
 In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via Zoom simultaneously to ensure that mixer channels 23-24 assignment buttons '1-2' are NOT pressed.
 
 ### Sending and Receiving Audio via LoLa (RME)
-The LoLa computer in the Videoroom is connected to the LoLa computer in the Portal via an ultra-low latency network for sending and receiving audio and video between the rooms.
+The LoLa computer in the Videoroom is connected to the LoLa computer in the Portal (or other remote LoLa computer) via an ultra-low latency network for sending and receiving audio and video between the rooms.
 
 The characteristics of the LoLa network make it possible to transmit more audio channels than via Zoom, and still maintain an acceptable audio quality and synchronization.
 
@@ -217,7 +217,7 @@ Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inp
 Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
 
 #### Receiving Audio
-Audio sent from the LoLa computer in the Portal is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
+Audio sent from the LoLa computer in the Portal (or other remote LoLa computer) is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
 
 In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via LoLa simultaneously to ensure that mixer channels 25-32 assignment buttons '3-4' or '5-6' are NOT pressed.
 
