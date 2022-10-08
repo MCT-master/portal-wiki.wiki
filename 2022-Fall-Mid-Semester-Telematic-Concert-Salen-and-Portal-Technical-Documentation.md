@@ -45,9 +45,7 @@ Familiarise yourself with the cameras and the sensitivity of the nobs on the con
 It is essential to run a test stream before going live. When ready, create a dummy stream on your chosen platform and get the stream key, then start streaming from the OBS ("Start Streaming" button on the bottom right). Then go to your streaming platform and go live on a dummy stream (make sure you are not live on the scheduled concert stream). Get the link and experience the stream somewhere outside to catch the problems and try to find out the audio-video offset. Shift the audio (or video) by pressing the settings button on the mixer view and setting the offset value in milliseconds.
 
 ## Going Live
-When it is concert time, remember to be ready before the concert. It is safe to go live before the show and stream the audience filling up the concert hall or a blank screen. Stream the content from OBS by pressing the "Start Streaming" button. Then go live on your actual stream on your chosen platform. You can also record the stream locally on OBS by pressing the "Start Recording" button.
-
-It is an excellent practice to open a window on the side to keep one eye on the stream and the live comments. Stop streaming on your platform and OBS Studio when you are done.
+It is safe to go live before the show and stream the audience filling up the concert hall or a blank screen. Stream the content from OBS by pressing the "Start Streaming" button. Then go live on your actual stream on your chosen platform. You can also record the stream locally on OBS by pressing the "Start Recording" button. It is very helpful to open a window on the side to keep one eye on the stream and the live comments. Stop streaming on your platform and OBS Studio when you are done.
 
 ...
 
