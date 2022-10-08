@@ -4,7 +4,7 @@
 
 ...
 
-# Equipments
+# Equipment
 - Streaming Computer in Salen
 - Panasonic AW-RP50 Remote Camera Controller
 - 2 Wall-mounted Panasonic Cameras
@@ -15,7 +15,6 @@
 
 # Live Streaming the Concert
 
-
 The entire concert was live on YouTube. We streamed video from two cameras and the master audio output.
 
 The computer in Salen, next to the mixer, is dedicated to streaming from this hall. The Salen has also equipped with two cameras, a controller, and a video switcher. As we did, you can use this setup to send your stream to the platform you want to be live on (e.g., YouTube). We avoided using the LoLa computer and cameras to prevent any performance decrease.
@@ -25,6 +24,14 @@ The computer in Salen, next to the mixer, is dedicated to streaming from this ha
 Two cameras in Salen are connected to the remote camera controller, which you can find under the monitors. This device lets you control the cameras over three axes and zoom in/out. Both cameras' outputs go to the video switcher, which you can find to the right of the camera controller. Turn it on using the button in front of it. You can switch between the cameras on this deck. It lets you choose which camera to stream and change between them smoothly using the built-in transitions on the touch screen if you want to be fancier. Briefly, the upper row selects the camera to be on the stream (red), lower row selects the camera for you to preview and switch to (yellow). This switcher is connected to the top monitor, where you can see all cameras and your operation. This device outputs to the streaming computer with an HDMI cable.
 
 We sent the master audio output from the mixer to the streaming computer using the 3.5mm jack port behind the computer.
+
+## Streaming Setup Flowchart
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/55641051/194726715-84094994-0866-449f-b4bf-3c496e6140d2.jpg" width="480px" />
+
+<br>
 
 ## Getting Ready
 
