@@ -80,7 +80,7 @@ Two performers were located in the Portal, Jack on the violin and Iosif on the e
 
 <img src="https://user-images.githubusercontent.com/111075449/194776368-028b0396-8753-4455-8f9f-df9c41913405.jpeg" width="320px" height="386px" />
 
-<img src="https://user-images.githubusercontent.com/111075449/194776435-f3427936-55a3-4b31-aab3-c78fc697d830.jpeg" width="320px" height="194px" />
+<img src="https://user-images.githubusercontent.com/111075449/194776435-f3427936-55a3-4b31-aab3-c78fc697d830.jpeg" width="637px" height="386px" />
 
 The headphone amplifier in the portal has four outputs, but only one input so the performers needed to have the same headphone mix. With the sound of the violin bleeding into the headphones it took a bit of tweaking to arrive at a headphone mix that suited both performers, and as signal gains were adjusted and the Salen mix was changing throughout the preparations, the headphone mix had to be revisited a number of times. It is recommended that the audio engineer uses the headphone output from the Midas console actively through this process.
 
