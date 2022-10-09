@@ -53,12 +53,13 @@ Team A & D prepared the performance with the following roles and responsibilitie
 - 12.45/13.00 - Concert ends
 - 13.00 - Equipment break down & load out
 
-The music we have prepared for this performance is four instrumental, improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each are lead or have originated from different members of the group.  The pieces will be played in the following order:
-- “Have You Ever Seen a Supernova?” - Lead by Alex
+The music we have prepared for this performance was four instrumental, improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group.  The pieces will be played in the following order:
+- “Have You Ever Seen a Supernova” - Lead by Alex
 - “Arpeggio” - Lead by Kristian (clean cut afterwards, no time for applause etc, straight into next one)
 - Lord of the Rings leading into Nazgul theme
 - “prog 1 - [Cmaj7, C#m7(add4)], prog 2 -  - Lead by Iosif [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]” - Lead by Christian
-Christian has volunteered to be "konferansier" with the intention of explaining the concept of the concert to the audience.
+
+Christian also had the role as "konferansier" and he explained the concept of the concert to the audience and did the moderation through the concert.
 
 
 ## Challenges and takeaways
