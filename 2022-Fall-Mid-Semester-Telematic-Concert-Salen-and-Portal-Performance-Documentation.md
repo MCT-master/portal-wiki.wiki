@@ -2,7 +2,7 @@ You can find the important information and takeaways from our Hybrid Concert, "A
 
 ## Who are the performer teams
 
-Team A & D prepared the performance with the roles and responsibilities:
+Team A & D prepared the performance with the following roles and responsibilities:
 
 - Christian Thobroe Anda: Acoustic piano
 - Alexander James Wastnidge: Akai MPC + MIDI Keyboard + Effect pedals
