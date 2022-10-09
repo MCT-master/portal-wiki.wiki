@@ -61,6 +61,9 @@ The audio set up in Salen is fairly similar to the Portal. Documentation can be 
 ## Routing and Monitoring in Salen
 Salen was regarded as the front of house for this concert. Here we had Alex playing a synth and MPC sampler, Kristian playing the E-drums and a monosynth and Christian on the electric piano while also being the host speaking with both the physical and virtual audience. We ran all instruments through DI-boxes before sending them to the mixer through the stagebox behind the canvas on stage. We had 5 different mixes going out from the mixer: 4 different monitor mixes, 1 stream mix, 1 LoLa mix and 1 main mix out to the speakers. These were all set up on separate colour-coded busses to easily keep track of them. The LoLa mix was just a stereo mix which we balanced to the liking of the performers in the Portal. From the Portal we also received a stereo mix  although this lead to some problems with the violin being drowned out by the guitar at some points during the concert.
 
+<img src="https://user-images.githubusercontent.com/102367688/194753068-063282db-655f-4cf0-b863-ec37fa2e2cb6.jpg" width="400px" />
+
+
 ## Salen Audio Routing Diagram
 <img src="https://user-images.githubusercontent.com/102367688/194749026-78a474f2-ca65-450a-87a0-a06b5e23b853.png" width="600px" />
 
