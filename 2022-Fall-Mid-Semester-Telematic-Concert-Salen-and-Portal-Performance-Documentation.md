@@ -22,8 +22,7 @@ Team A & D prepared the performance with the following roles and responsibilitie
 - Lola feed from Salen on Sony TV facing performers
 - Ximea camera placed at front, facing towards Portal performers
 <br/>
-<img src="https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg"
-      style="max-height:400px; width:auto;" />
+<img src="https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg"/>
 <br/>
 
 #### Salen stage plot:
@@ -42,8 +41,7 @@ Team A & D prepared the performance with the following roles and responsibilitie
 - 03.10.22 Final rehearsal 
 - 04.10.22 Concert 
 
-<img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"
-      width="480px" height="360px" />
+<img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"/>
 
 ## Concert
 
