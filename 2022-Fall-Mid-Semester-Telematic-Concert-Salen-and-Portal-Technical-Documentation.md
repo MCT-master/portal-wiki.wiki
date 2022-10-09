@@ -72,14 +72,21 @@ Salen was regarded as the front of house for this concert. Here we had Alex play
 # Portal
 Also in the Portal we used one of the LoLa racks, rather than the stationary LoLa computer, for sending and receivning audio and video.
 
-<img src="https://user-images.githubusercontent.com/111075449/194775999-90f7c31d-fd9d-4a97-8d5a-58f77eb360e0.jpeg" width="320" height="372px" />
+<img src="https://user-images.githubusercontent.com/111075449/194775999-90f7c31d-fd9d-4a97-8d5a-58f77eb360e0.jpeg" width="320px" height="372px" />
 
 
 ## Routing and Monitoring in the Portal
-Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through stand mounted microphone (NEED TYPE) and sent into Ableton for effects processing via Jack's Focusrite audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
+Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through stand mounted microphone (NEED TYPE) and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
 
-The headphone amplifier in the portal has four outputs, but only one input so the performers needed to have the same headphone mix. With the sound of the violin bleeding into the headphones it took a bit of tweaking to arrive at a headphone mix that suited both performers, and as signal gains were adjusted and the Salen mix was changing troughout the preparations, the headphone mix had to be revisited a number of times. It is recommended that the audio engineer uses the headphone output from the Midas console actively through this process.
+<img src="https://user-images.githubusercontent.com/111075449/194776368-028b0396-8753-4455-8f9f-df9c41913405.jpeg" width="320px" height="386px" />
+
+<img src="https://user-images.githubusercontent.com/111075449/194776435-f3427936-55a3-4b31-aab3-c78fc697d830.jpeg" width="320px" height="194px" />
+
+The headphone amplifier in the portal has four outputs, but only one input so the performers needed to have the same headphone mix. With the sound of the violin bleeding into the headphones it took a bit of tweaking to arrive at a headphone mix that suited both performers, and as signal gains were adjusted and the Salen mix was changing throughout the preparations, the headphone mix had to be revisited a number of times. It is recommended that the audio engineer uses the headphone output from the Midas console actively through this process.
 
 There were two mixes from the Midas console; one stereo mix via LoLa to Salen and one monitor mix to the headphone amplifier. As no speakers were used for monitoring, the monitor mix bus was also routed to 'Main Mix' so that it could be auditioned via the console headphone output and master fader.
+
+<img src="https://user-images.githubusercontent.com/111075449/194776653-47d205df-300a-447c-8c0f-e2fdfa8b2ed3.jpeg" width="320px" height="267px" />
+
 
 ## Portal Audio Routing Diagram
