@@ -37,15 +37,14 @@ Team A & D prepared the performance with the following roles and responsibilitie
 
 ### Rehearsal plan
 
-<img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"
-      width="480px" height="360px" />
-
 - 22.09.22 First rehearsal 
 - 27.09.22 Second rehearsal 
 - 29.09.22 Third rehearsal 
 - 03.10.22 Final rehearsal 
 - 04.10.22 Concert 
 
+<img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"
+      width="480px" height="360px" />
 
 ## Concert
 
