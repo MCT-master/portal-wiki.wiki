@@ -56,11 +56,11 @@ It is safe to go live before the show and stream the audience filling up the con
 - ...
 
 # Salen
+The audio set up in Salen is fairly similar to the Portal. Documentation can be found [here](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/salen-documentation/concert-system/) One thing to keep in mind is to route the sub to the main out from output 8 on the mixer. The main speakers are connected to output 15-16 just like in the Portal. To get LoLa working in Salen you need one of the LoLa racks which you then connect to both the mixer input and output. We only used to channels each for inputs and outputs. If you want more control over individual audio levels consider making a bus for each LoLa output so that the place you're sending to has control over each separate element you're sending.
 
+## Routing and Monitoring in Salen
+Salen was regarded as the front of house for this concert. Here we had Alex playing a synth and MPC sampler, Kristian playing the E-drums and a monosynth and Christian on the electric piano while also being the host speaking with both the physical and virtual audience. We ran all instruments through DI-boxes before sending them to the mixer through the stagebox behind the canvas on stage. We had 5 different mixes going out from the mixer: 4 different monitor mixes, 1 stream mix, 1 LoLa mix and 1 main mix out to the speakers. These were all set up on separate colour-coded busses to easily keep track of them. The LoLa mix was just a stereo mix which we balanced to the liking of the performers in the Portal. From the Portal we also received a stereo mix  although this lead to some problems with the violin being drowned out by the guitar at some points during the concert.
 
-## Audio in Salen
-Salen was regarded as the front of house for this concert. Here we had Alex playing a synth and MPC sampler, Kristian playing the E-drums and a monosynth and Christian on the electric piano while also being the host speaking with both the physical and virtual audience. We ran all instruments through DI-boxes before sending them to the mixer through the stagebox behind the canvas on stage. 
-
-## Audio Routing Diagram
+## Salen Audio Routing Diagram
 <img src="https://user-images.githubusercontent.com/102367688/194749026-78a474f2-ca65-450a-87a0-a06b5e23b853.png" width="600px" />
 
