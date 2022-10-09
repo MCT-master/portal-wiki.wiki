@@ -1,4 +1,4 @@
-You can find the important information and takeaways from our Hybrid Concert, "A Telematic Experience" in this document. We hosted the concert on 4th of October in Salen and Portal.
+You can find the important information and takeaways from our Hybrid Concert, "A Telematic Experience" in this document. The concert was hosted on 4th of October in Salen and Portal.
 
 ## Who are the performer teams
 
