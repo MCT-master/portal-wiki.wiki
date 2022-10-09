@@ -12,8 +12,6 @@ Team A & D prepared the performance with the roles and responsibilities:
 - Aysima Baba: Documentation
 
 
-
-
 ## Preparation
 
 Portal stage setup:
