@@ -14,18 +14,20 @@ Team A & D prepared the performance with the following roles and responsibilitie
 
 ## Preparation
 
-Portal stage plot:
+### Portal stage plot:
 - Violin and electric guitar on stage
 - Lola feed from Salen on Sony TV facing performers
 - Ximea camera placed at front, facing towards Portal performers
+<br/>
 <img src="https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg"
       style="max-height:400px; width:auto;" />
 <br/>
 
-Salen stage plot:
+#### Salen stage plot:
 - Piano and e-drums on stage
 - Portal performers projected behind
 - Ximea camera - facing towards performers.
+<br/>
 <img src="https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg"
       style="max-height:400px; width:auto;" />
 
