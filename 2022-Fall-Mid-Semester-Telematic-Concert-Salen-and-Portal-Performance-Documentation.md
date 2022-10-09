@@ -38,7 +38,7 @@ Team A & D prepared the performance with the following roles and responsibilitie
 ### Rehearsal plan
 
 <img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"
-      style="max-height:400px; width:auto;" />
+      width="480px" height="360px" />
 
 - 22.09.22 First rehearsal 
 - 27.09.22 Second rehearsal 
