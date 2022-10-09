@@ -55,3 +55,11 @@ It is safe to go live before the show and stream the audience filling up the con
 - Run a test stream, check colour settings and loudness, and find the audio-video sync offset beforehand.
 - ...
 
+# Salen
+
+
+## Audio in Salen
+Salen was regarded as the front of house for this concert. Here we had Alex playing a synth and MPC sampler, Kristian playing the E-drums and a monosynth and Christian on the electric piano while also being the host speaking with both the physical and virtual audience. We ran all instruments through DI-boxes before sending them to the mixer through the stagebox behind the canvas on stage. 
+
+## Audio Routing Diagram
+<img src="https://user-images.githubusercontent.com/102367688/194748597-88ff51ec-a948-45e2-b59b-e8f2a5627a30.png" width="600px" />
