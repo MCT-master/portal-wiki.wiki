@@ -1,5 +1,8 @@
 You can find the important information and takeaways from our Hybrid Concert, "A Telematic Experience" in this document. The concert was hosted on 4th of October in Salen and Portal.
 
+It is still possible to watch the concert in youtube: https://youtu.be/IGkU3uVhr88
+
+
 ## Who are the performer teams
 
 Team A & D prepared the performance with the following roles and responsibilities:
