@@ -12,10 +12,16 @@ Team A & D prepared the performance with the roles and responsibilities:
 - Aysima Baba: Remote support
 
 
+
+
 ## Preparation
 
+![Portal](https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg)
+![Salen](https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg)
 
 ## Challenges and takeaways
+
+
 
 
 ## Reflections
