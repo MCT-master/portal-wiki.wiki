@@ -31,8 +31,7 @@ Team A & D prepared the performance with the following roles and responsibilitie
 - Portal performers projected behind
 - Ximea camera - facing towards performers.
 <br/>
-<img src="https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg"
-      style="max-height:400px; width:auto;" />
+<img src="https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg"/>
 
 
 ### Rehearsal plan
