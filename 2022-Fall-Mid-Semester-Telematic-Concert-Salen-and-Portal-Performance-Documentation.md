@@ -9,7 +9,7 @@ Team A & D prepared the performance with the roles and responsibilities:
 - Kristian Eicke: Arturia Microbrute synth & E-Drums
 - Iosif Aragiannis: Electric guitar + Effects
 - Jack Edward Hardwick: Violin + Effects
-- Aysima Baba: Remote support
+- Aysima Baba: Documentation
 
 
 
