@@ -66,8 +66,11 @@ Christian also had the role as "konferansier" and he explained the concept of th
 
 ## Challenges and takeaways
 
+### Youtube live concert
 
+- The latency in youtube was higher than the lola, therefore from the audience point of view the sound was coming couple of seconds after the video. It means youtube audience saw violin starting to play and heard the sound of violin after some seconds.
 
+- The sound was lost after the concert started in youtube, the reason being .. ??? we need to complete here or remove this
 
 ## Reflections
 
