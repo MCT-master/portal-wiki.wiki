@@ -14,13 +14,50 @@ Team A & D prepared the performance with the roles and responsibilities:
 
 ## Preparation
 
-Portal stage setup:
+Portal stage plot:
+- Violin and electric guitar on stage
+- Lola feed from Salen on Sony TV facing performers
+- Ximea camera placed at front, facing towards Portal performers
 <img src="https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg"
       style="max-height:400px; width:auto;" />
 <br/>
-Salen stage setup:
+
+Salen stage plot:
+- Piano and e-drums on stage
+- Portal performers projected behind
+- Ximea camera - facing towards performers.
 <img src="https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg"
       style="max-height:400px; width:auto;" />
+
+
+### Rehearsal plan
+
+![photo_5865997463532452520_y (1)](https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg)
+
+- 22.09.22 First rehearsal 
+- 27.09.22 Second rehearsal 
+- 29.09.22 Third rehearsal 
+- 03.10.22 Final rehearsal 
+- 04.10.22 Concert 
+
+
+## Concert
+
+### Schedule
+- 10.00 - Meet at Salen & Portal
+- 10.30 - Sound/network check
+- 12.00 - Doors open
+- 12.15 - Performance
+- 12.45/13.00 - Concert ends
+- 13.00 - Equipment break down & load out
+
+The music we have prepared for this performance is four instrumental, improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each are lead or have originated from different members of the group.  The pieces will be played in the following order:
+- “Have You Ever Seen a Supernova?” - Lead by Alex
+- “Arpeggio” - Lead by Kristian (clean cut afterwards, no time for applause etc, straight into next one)
+- Lord of the Rings leading into Nazgul theme
+- “prog 1 - [Cmaj7, C#m7(add4)], prog 2 -  - Lead by Iosif [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]” - Lead by Christian
+Christian has volunteered to be "konferansier" with the intention of explaining the concept of the concert to the audience.
+
 
 ## Challenges and takeaways
 
