@@ -46,7 +46,7 @@ There were two mixes from the Midas console; one stereo mix via LoLa to Salen an
 
 ## Portal Audio Routing Diagram
 
-<img src="https://user-images.githubusercontent.com/111075449/194885840-5b43a001-9fc3-40c8-b482-dae03192c9c5.jpg"
+<img src="https://user-images.githubusercontent.com/111075449/194885840-5b43a001-9fc3-40c8-b482-dae03192c9c5.jpg" />
 
 
 # Live Streaming the Concert
