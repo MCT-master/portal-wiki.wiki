@@ -26,13 +26,13 @@ We performed the concert with the following instruments: Piano, Violin, Electric
 ### Rehearsal plan
 
 * 22.09.22 First rehearsal 
-- We gathered together and discussed what we like to play, who will be the konferansier etc. We also did the first rehearsal that day.
+<br/> We gathered together and discussed what we like to play, who will be the konferansier etc. We also did the first rehearsal that day.
 * 27.09.22 Second rehearsal 
-- For the second rehearsal, we focused on playing together and learning how to communicate together in a hybrid environment.
+<br/> For the second rehearsal, we focused on playing together and learning how to communicate together in a hybrid environment.
 * 29.09.22 Third rehearsal 
-- For the third rehearsal, we used the two rooms we would host the concert and involved technical setup in our concert. We checked audio and video settings and got prepared by playing in these two rooms.
+<br/> For the third rehearsal, we used the two rooms we would host the concert and involved technical setup in our concert. We checked audio and video settings and got prepared by playing in these two rooms.
 * 03.10.22 Final rehearsal 
-- Final rehearsal was a preview of the concert. We set up everything as it should be in the concert and did a dry run. 
+<br/> Final rehearsal was a preview of the concert. We set up everything as it should be in the concert and did a dry run. 
 * 04.10.22 Concert 
 
 
