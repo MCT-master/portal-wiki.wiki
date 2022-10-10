@@ -60,7 +60,7 @@ The audio set up in Salen is fairly similar to the Portal. Documentation can be 
 
 <img src="https://www.hf.uio.no/imv/english/about/rooms-and-equipment/salen-documentation/photos/concert-system-connection-diagram.jpg" width="500px" />
 
-## Routing and Monitoring in Salen
+## Audio Routing and Monitoring in Salen
 Salen was regarded as the front of house for this concert. Here we had Alex playing a synth and MPC sampler, Kristian playing the E-drums and a monosynth and Christian on the electric piano while also being the host speaking with both the physical and virtual audience. We ran all instruments through DI-boxes before sending them to the mixer through the stagebox behind the canvas on stage. We had 5 different mixes going out from the mixer: 4 different monitor mixes, 1 stream mix, 1 LoLa mix and 1 main mix out to the speakers. These were all set up on separate colour-coded busses to easily keep track of them. The LoLa mix was just a stereo mix which we balanced to the liking of the performers in the Portal. From the Portal we also received a stereo mix  although this lead to some problems with the violin being drowned out by the guitar at some points during the concert.
 
 <img src="https://user-images.githubusercontent.com/102367688/194753068-063282db-655f-4cf0-b863-ec37fa2e2cb6.jpg" width="400px" />
@@ -75,7 +75,7 @@ Also in the Portal we used one of the LoLa racks, rather than the stationary LoL
 <img src="https://user-images.githubusercontent.com/111075449/194775999-90f7c31d-fd9d-4a97-8d5a-58f77eb360e0.jpeg" width="320px" height="372px" />
 
 
-## Routing and Monitoring in the Portal
+## Audio Routing and Monitoring in the Portal
 Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through stand mounted microphone (NEED TYPE) and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
 
 <img src="https://user-images.githubusercontent.com/111075449/194776368-028b0396-8753-4455-8f9f-df9c41913405.jpeg" width="320px" height="386px" />
