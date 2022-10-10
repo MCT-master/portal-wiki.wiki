@@ -5,6 +5,8 @@ It is still possible to watch the concert in youtube: https://youtu.be/IGkU3uVhr
 
 ## Setup of the concert
 
+We performed the concert with the following instruments: Piano, Violin, Electric guitar, Akai MPC + MIDI Keyboard + Effect pedals, Arturia Microbrute synth, E-Drums.
+
 ### Portal stage plot:
 - Violin and electric guitar on stage
 - Lola feed from Salen on Sony TV facing performers
@@ -23,11 +25,11 @@ It is still possible to watch the concert in youtube: https://youtu.be/IGkU3uVhr
 
 ### Rehearsal plan
 
-- 22.09.22 First rehearsal 
-- 27.09.22 Second rehearsal 
-- 29.09.22 Third rehearsal 
-- 03.10.22 Final rehearsal 
-- 04.10.22 Concert 
+* 22.09.22 First rehearsal 
+* 27.09.22 Second rehearsal 
+* 29.09.22 Third rehearsal 
+* 03.10.22 Final rehearsal 
+* 04.10.22 Concert 
 
 <img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"/>
 
