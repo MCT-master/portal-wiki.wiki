@@ -58,14 +58,6 @@ Two cameras in Salen are connected to the remote camera controller, which you ca
 
 We sent the master audio output from the mixer to the streaming computer using the 3.5mm jack port behind the computer.
 
-## Streaming Setup Flowchart
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/55641051/194726715-84094994-0866-449f-b4bf-3c496e6140d2.jpg" width="480px" />
-
-<br>
-
 ## Getting Ready
 
 To stream the concert on YouTube (or any platform), you must have some things ready beforehand. This includes credentials for the account, live streaming permission (if you don't have one), proper streaming software, an audio connection and a camera setup. Also, some preparation work and tests are needed.
@@ -79,6 +71,14 @@ It is essential to run a test stream before going live. When ready, create a dum
 
 ## Going Live
 It is safe to go live before the show and stream the audience filling up the concert hall or a blank screen. Stream the content from OBS by pressing the "Start Streaming" button. Then go live on your actual stream on your chosen platform. You can also record the stream locally on OBS by pressing the "Start Recording" button. It is very helpful to open a window on the side to keep one eye on the stream and the live comments. Stop streaming on your platform and OBS Studio when you are done.
+
+## Streaming Setup Diagram
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/55641051/194726715-84094994-0866-449f-b4bf-3c496e6140d2.jpg" width="480px" />
+
+<br>
 
 # Important Points to Remember
 - Log in to the YouTube (or any platform) account and schedule the concert timely to get a sharable link.
