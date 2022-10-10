@@ -31,7 +31,7 @@ Also in the Portal we used one of the LoLa racks, rather than the stationary LoL
 
 
 ## Audio Routing and Monitoring in the Portal
-Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through stand mounted microphone (NEED TYPE) and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
+Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through a stand mounted microphone and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
 
 <img src="https://user-images.githubusercontent.com/111075449/194776368-028b0396-8753-4455-8f9f-df9c41913405.jpeg" width="320px" height="386px" />
 
