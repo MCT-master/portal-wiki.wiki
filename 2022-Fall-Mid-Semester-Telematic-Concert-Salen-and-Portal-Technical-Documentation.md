@@ -10,8 +10,6 @@ This wiki page describes how we performed a network concert between the Salen an
 - Sony MCX_500 Streaming Switcher
 - ...
 
-...
-
 # Salen
 The audio set up in Salen is fairly similar to the Portal. Documentation can be found [here](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/salen-documentation/concert-system/) One thing to keep in mind is to route the sub to the main out from output 8 on the mixer. The main speakers are connected to output 15-16 just like in the Portal. To get LoLa working in Salen you need one of the LoLa racks which you then connect to both the mixer input and output. We only used to channels each for inputs and outputs. If you want more control over individual audio levels consider making a bus for each LoLa output so that the place you're sending to has control over each separate element you're sending.
 
