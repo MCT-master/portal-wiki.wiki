@@ -59,10 +59,20 @@ The music we have prepared for this performance was four instrumental, improvisa
 Christian also had the role as "konferansier" and he explained the concept of the concert to the audience and did the moderation through the concert.
 ![konferansier](https://user-images.githubusercontent.com/35567351/194752605-1b65d6c3-aeda-451e-a1d1-b913101fa4e5.jpg)
 
-## Challenges and takeaways
+## Challenges & takeaways
 
-- Latency was quite reasonable, it always felt like playing in the same room
-- It was difficult to communicate during dress rehearsal. If one of us had something to say we needed to give that microphone priority and pause the rehearsal but this wasn't as easy.
-- Learning how to communicate was very important and we did have good communication thanks to the rehearsals and time we spent practicing.
-- We needed to do a lot of practice and the biggest take away we think is that, practice makes it perfect:)
+### YouTube live concert
 
+- The latency in YouTube was higher than the Lola, therefore from the audience point of view the sound was clearly coming several seconds after the video. It meant that the YouTube audience saw the violin starting to play and then heard the sound of the violin several seconds later.
+
+- The sound was lost after the concert started on YouTube and we still don't know the root cause; however it could be something we did and muted ourselves by mistake. We can restore the sound, because Olve recorded a multitrack of the whole concert .
+
+### Reflections
+
+- Latency was imperceptible during both the final rehearsal and during the concert, and it always felt like playing in the same room.
+- It was difficult to communicate verbally during the final rehearsal. If one of us had something to say we needed to give that microphone priority and pause the rehearsal, which overall slowed us down and made the rehearsal less efficient. A dedicated talkback microphone in the Portal may have helped with this.
+- Learning how to communicate through Lola was very important.  However, we did have good communication thanks to the rehearsals and time we spent practicing. We had also decided who was going to cue which pieces and sections while we were rehearsing in the same room, making the transition to Lola easier.
+- We did a lot of practice together in the same room the week before the concert, and this meant that the pieces worked well from the first run-through over the network. The biggest take away we think is that practice makes it perfect.
+- Ultimately we did not execute all the marketing ideas we presented in our presentation due to time constraints. It may have helped with attracting a larger in-person audience if we had shared the event more widely with printed posters and sharing through email lists.
+- We were very pleased with the music we were able to create together in only three rehearsals. The pieces were varied and made good use of all the instruments we had available.
+- We were lucky with the instrumentation and our music preferences, because everything  fitted together very adeptly from the first rehearsal.
