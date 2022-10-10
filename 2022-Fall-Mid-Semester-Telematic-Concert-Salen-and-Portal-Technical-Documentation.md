@@ -37,11 +37,13 @@ Two performers were located in the Portal, Jack on the violin and Iosif on the e
 
 <img src="https://user-images.githubusercontent.com/111075449/194776435-f3427936-55a3-4b31-aab3-c78fc697d830.jpeg" width="320px" height="194px" />
 
+
 The headphone amplifier in the portal has four outputs, but only one input so the performers needed to have the same headphone mix. With the sound of the violin bleeding into the headphones it took a bit of tweaking to arrive at a headphone mix that suited both performers, and as signal gains were adjusted and the Salen mix was changing throughout the preparations, the headphone mix had to be revisited a number of times. It is recommended that the audio engineer uses the headphone output from the Midas console actively through this process.
 
 There were two mixes from the Midas console; one stereo mix via LoLa to Salen and one monitor mix to the headphone amplifier. As no speakers were used for monitoring, the monitor mix bus was also routed to 'Main Mix' so that it could be auditioned via the console headphone output and master fader.
 
 <img src="https://user-images.githubusercontent.com/111075449/194776653-47d205df-300a-447c-8c0f-e2fdfa8b2ed3.jpeg" width="320px" height="267px" />
+
 
 We also made a multitrack recording taking the six inputs (i.e. four from the Portal and two from Salen via LoLa) into Logic Pro X via the Midas USB connection. This was straightforward and can be recommended for future events for documentation and/or audio post production for the video recording. There is currently no USB connection on the Midas mixer in Salen, but the cards in the respective slots can be swapped between the two mixers if one wishes to do multitrack recording in Salen at a future time - and thus have the opportunity to add room mics as well.
 
