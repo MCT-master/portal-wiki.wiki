@@ -1,4 +1,4 @@
-...
+This wiki page describes how we performed a telematic concert between the Salen and *Portal in Fall 2022 and guides you to a *smooth* telematic show.
 
 <img src="https://user-images.githubusercontent.com/55641051/194724743-8da337f7-d24b-415c-9de5-0eb7e7545401.jpg" width="600px"/>
 
