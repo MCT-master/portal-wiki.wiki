@@ -26,10 +26,15 @@ We performed the concert with the following instruments: Piano, Violin, Electric
 ### Rehearsal plan
 
 * 22.09.22 First rehearsal 
+We gathered together and discussed what we like to play, who will be the konferansier etc. We also did the first rehearsal that day.
 * 27.09.22 Second rehearsal 
+For the second rehearsal, we focused on playing together and learning how to communicate together in a hybrid environment.
 * 29.09.22 Third rehearsal 
+For the third rehearsal, we used the two rooms we would host the concert and involved technical setup in our concert. We checked audio and video settings and got prepared by playing in these two rooms.
 * 03.10.22 Final rehearsal 
+Final rehearsal was a preview of the concert. We set up everything as it should be in the concert and did a dry run. 
 * 04.10.22 Concert 
+
 
 <img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"/>
 
@@ -58,11 +63,12 @@ Christian also had the role as "konferansier" and he explained the concept of th
 
 ### Youtube live concert
 
-- The latency in youtube was higher than the lola, therefore from the audience point of view the sound was coming couple of seconds after the video. It means youtube audience saw violin starting to play and heard the sound of violin after some seconds.
+
 
 - The sound was lost after the concert started in youtube and we still dont know the root cause.
 
 ### Reflections
+
 
 - Latency was quite reasonable, it always felt like playing in the same room
 - Learning how to communicate was very important and we did have a good communication thanks to the rehearsals and time we spent practicing.
