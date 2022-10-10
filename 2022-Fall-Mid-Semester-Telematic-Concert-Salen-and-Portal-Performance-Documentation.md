@@ -61,18 +61,8 @@ Christian also had the role as "konferansier" and he explained the concept of th
 
 ## Challenges and takeaways
 
-### Youtube live concert
-
-
-
-- The sound was lost after the concert started in youtube and we still dont know the root cause.
-
-### Reflections
-
-
 - Latency was quite reasonable, it always felt like playing in the same room
-- Learning how to communicate was very important and we did have a good communication thanks to the rehearsals and time we spent practicing.
+- It was difficult to communicate during the rehearsals. If one of us had something to say we needed to give that microphone priority and pause the rehearsal but this wasn't as easy.
+- Learning how to communicate was very important and we did have good communication thanks to the rehearsals and time we spent practicing.
 - We needed to do a lot of practice and the biggest take away we think is that, practice makes it perfect:)
-
-
 
