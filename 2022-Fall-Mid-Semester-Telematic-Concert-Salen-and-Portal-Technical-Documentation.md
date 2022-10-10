@@ -47,14 +47,6 @@ It is essential to run a test stream before going live. When ready, create a dum
 ## Going Live
 It is safe to go live before the show and stream the audience filling up the concert hall or a blank screen. Stream the content from OBS by pressing the "Start Streaming" button. Then go live on your actual stream on your chosen platform. You can also record the stream locally on OBS by pressing the "Start Recording" button. It is very helpful to open a window on the side to keep one eye on the stream and the live comments. Stop streaming on your platform and OBS Studio when you are done.
 
-...
-
-# Important Points to Remember
-- Log in to the YouTube (or any platform) account and schedule the concert timely to get a sharable link.
-- Have a plan for the camera angles, and avoid switching between the cameras very often.
-- Run a test stream, check colour settings and loudness, and find the audio-video sync offset beforehand.
-- ...
-
 # Salen
 The audio set up in Salen is fairly similar to the Portal. Documentation can be found [here](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/salen-documentation/concert-system/) One thing to keep in mind is to route the sub to the main out from output 8 on the mixer. The main speakers are connected to output 15-16 just like in the Portal. To get LoLa working in Salen you need one of the LoLa racks which you then connect to both the mixer input and output. We only used to channels each for inputs and outputs. If you want more control over individual audio levels consider making a bus for each LoLa output so that the place you're sending to has control over each separate element you're sending.
 
@@ -90,3 +82,9 @@ There were two mixes from the Midas console; one stereo mix via LoLa to Salen an
 
 
 ## Portal Audio Routing Diagram
+
+# Important Points to Remember
+- Log in to the YouTube (or any platform) account and schedule the concert timely to get a sharable link.
+- Have a plan for the camera angles, and avoid switching between the cameras very often.
+- Run a test stream, check colour settings and loudness, and find the audio-video sync offset beforehand.
+- ...
