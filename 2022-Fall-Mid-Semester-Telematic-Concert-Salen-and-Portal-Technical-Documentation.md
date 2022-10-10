@@ -17,6 +17,11 @@ Salen was regarded as the front of house for this concert. Here we had Alex play
 ## Salen Audio Routing Diagram
 <img src="https://user-images.githubusercontent.com/102367688/194749026-78a474f2-ca65-450a-87a0-a06b5e23b853.png" width="600px" />
 
+## Salen Lola 
+
+Instead of using the Lola kit's Yamaha mixer, the audio was routed from and to Midas mixer for the sake of simplicity. The Audio from Portal was routed as an Stereo input from Lola's audio interface to Midas, and the audio from salen was routed to Lola's  Audio interface under the Yamaha mixer as an output from Midas.
+The video should be captured through the cameras available within the racks from salen to portal. After the remote IP's being set in Lola machines, 60 frame per second would be possible implement. Finally, the video stream from the portal can be projected through the video projector available in the Lola kit, or through an alternative screen.
+
 # Portal
 Also in the Portal we used one of the LoLa racks, rather than the stationary LoLa computer, for sending and receivning audio and video.
 
