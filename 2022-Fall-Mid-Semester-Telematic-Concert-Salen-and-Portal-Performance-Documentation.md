@@ -70,10 +70,13 @@ Christian also had the role as "konferansier" and he explained the concept of th
 
 - The latency in youtube was higher than the lola, therefore from the audience point of view the sound was coming couple of seconds after the video. It means youtube audience saw violin starting to play and heard the sound of violin after some seconds.
 
-- The sound was lost after the concert started in youtube, the reason being .. ??? we need to complete here or remove this
+- The sound was lost after the concert started in youtube and we still dont know the root cause.
 
 ## Reflections
 
+- Latency was quite reasonable, it always felt like playing in the same room
+- Learning how to communicate was very important and we did have a good communication thanks to the rehearsals and time we spent practicing.
+- We needed to do a lot of practice and the biggest take away we think is that, practice makes it perfect:)
 
 
 
