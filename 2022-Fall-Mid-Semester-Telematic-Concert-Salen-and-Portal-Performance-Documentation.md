@@ -16,7 +16,7 @@ We performed the concert with the following instruments: Piano, Violin, Electric
 <br/>
 
 #### Salen stage plot:
-- Piano and e-drums on stage
+- Piano, Akai MPC, MIDI Keyboard, Effect pedals and e-drums on stage
 - Portal performers projected behind
 - Ximea camera - facing towards performers.
 <br/>
