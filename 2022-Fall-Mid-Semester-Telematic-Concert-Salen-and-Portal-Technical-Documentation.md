@@ -43,6 +43,7 @@ There were two mixes from the Midas console; one stereo mix via LoLa to Salen an
 
 <img src="https://user-images.githubusercontent.com/111075449/194776653-47d205df-300a-447c-8c0f-e2fdfa8b2ed3.jpeg" width="320px" height="267px" />
 
+We also made a multitrack recording taking the six inputs (i.e. four from the Portal and two from Salen via LoLa) into Logic Pro X via the Midas USB connection. This was straightforward and can be recommended for future events for documentation and/or audio post production for the video recording. There is currently no USB connection on the Midas mixer in Salen, but the cards in the respective slots can be swapped between the two mixers if one wishes to do multitrack recording in Salen at a future time - and thus have the opportunity to add room mics as well.
 
 ## Portal Audio Routing Diagram
 
