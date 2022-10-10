@@ -72,7 +72,7 @@ Christian also had the role as "konferansier" and he explained the concept of th
 
 - The sound was lost after the concert started in youtube and we still dont know the root cause.
 
-## Reflections
+### Reflections
 
 - Latency was quite reasonable, it always felt like playing in the same room
 - Learning how to communicate was very important and we did have a good communication thanks to the rehearsals and time we spent practicing.
