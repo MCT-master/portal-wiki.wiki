@@ -85,3 +85,4 @@ It is safe to go live before the show and stream the audience filling up the con
 - Have a plan for the camera angles, and avoid switching between the cameras very often.
 - Run a test stream, check colour settings and loudness, and find the audio-video sync offset beforehand.
 - In the TotalMix software, keep an eye on the level of the audio transmitted between venues over LoLa - if it gets too hot and approaches clipping the output on the Midas will need to be lowered.
+- Clear communication, pre-planning and the trial day are extremely beneficial in the overall coordination. 
