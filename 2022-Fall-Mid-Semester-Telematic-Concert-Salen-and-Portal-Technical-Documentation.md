@@ -46,7 +46,7 @@ There were two mixes from the Midas console; one stereo mix via LoLa to Salen an
 
 ## Portal Audio Routing Diagram
 
-<img src="https://user-images.githubusercontent.com/111075449/194904434-65c95814-b2db-4ad1-a4ae-62db48950bfe.jpg) />
+<img src="https://user-images.githubusercontent.com/111075449/194904434-65c95814-b2db-4ad1-a4ae-62db48950bfe.jpg" />
 
 
 
