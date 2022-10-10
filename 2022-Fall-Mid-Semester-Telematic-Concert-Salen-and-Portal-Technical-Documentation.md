@@ -88,4 +88,5 @@ It is safe to go live before the show and stream the audience filling up the con
 - Log in to the YouTube (or any platform) account and schedule the concert timely to get a sharable link.
 - Have a plan for the camera angles, and avoid switching between the cameras very often.
 - Run a test stream, check colour settings and loudness, and find the audio-video sync offset beforehand.
+- In the TotalMix software, keep an eye on the level of the audio transmitted between venues over LoLa - if it gets too hot and approaches clipping the output on the Midas will need to be lowered.
 - ...
