@@ -60,6 +60,10 @@ For capturing performers in Portal we used Ximea MQ013CG camera that was connect
 
 To setup Lola, We needed to first choose local and remote IPs, in our case LOLA3 and LOLA4 respectively. It can be accessed in IPs-and-Info notepad. Next, you need to choose audio and video settings. For video parameters, it's usually 48000khz for sampling rate and 60 for frame rate. Compression quality is better to choose under 100 to ensure proper connection.   If there is some problem, you should disconnect and connect again Lola.
 
+## Portal Video Routing Diagram
+
+<img src="https://user-images.githubusercontent.com/55641051/195020005-d57c948d-88c4-4d12-83c9-853904ac0484.jpeg" />
+
 # Live Streaming the Concert
 
 The entire concert was live on YouTube. We streamed video from two cameras and the master audio output.
