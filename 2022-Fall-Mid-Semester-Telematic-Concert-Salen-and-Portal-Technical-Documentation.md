@@ -52,7 +52,13 @@ We also made a multitrack recording taking the six inputs (i.e. four from the Po
 
 <img src="https://user-images.githubusercontent.com/111075449/194904434-65c95814-b2db-4ad1-a4ae-62db48950bfe.jpg" />
 
+## LoLa in Portal
 
+Video connection to Salen was done via LOLA3 portable pc. The display was routed to a monitor where upstairs performers were able to see downstairs musicians.
+
+For capturing performers in Portal we used Ximea MQ013CG camera that was connected to USB3 input of LOLA3. 
+
+To setup Lola, We needed to first choose local and remote IPs, in our case LOLA3 and LOLA4 respectively. It can be accessed in IPs-and-Info notepad. Next, you need to choose audio and video settings. For video parameters, it's usually 48000khz for sampling rate and 60 for frame rate. Compression quality is better to choose under 100 to ensure proper connection.   If there is some problem, you should disconnect and connect again Lola.
 
 # Live Streaming the Concert
 
