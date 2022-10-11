@@ -62,7 +62,7 @@ To setup Lola, We needed to first choose local and remote IPs, in our case LOLA3
 
 ## Portal Video Routing Diagram
 
-<img src="https://user-images.githubusercontent.com/55641051/195020005-d57c948d-88c4-4d12-83c9-853904ac0484.jpeg" />
+<img src="https://user-images.githubusercontent.com/55641051/195020005-d57c948d-88c4-4d12-83c9-853904ac0484.jpeg" width="600px"/>
 
 # Live Streaming the Concert
 
