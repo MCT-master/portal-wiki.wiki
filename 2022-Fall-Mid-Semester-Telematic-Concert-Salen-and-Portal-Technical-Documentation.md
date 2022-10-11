@@ -22,14 +22,17 @@ Salen was regarded as the front of house for this concert. Here we had Alex play
 Instead of using the Lola kit's Yamaha mixer, the audio was routed from and to Midas mixer for the sake of simplicity. The Audio from Portal was routed as an Stereo input from Lola's audio interface to Midas, and the audio from salen was routed to Lola's  Audio interface under the Yamaha mixer as an output from Midas.
 The video should be captured through the cameras available within the racks from salen to portal. After the remote IP's being set in Lola machines, 60 frame per second would be possible implement. Finally, the video stream from the portal can be projected through the video projector available in the Lola kit, or through an alternative screen.
 
+<img src="Portal Audio Routing](https://user-images.githubusercontent.com/111075449/195008307-5154265d-3aad-4037-886c-712a11f3fd2d.jpg" width="640px" height="354px" />
+
+
 # Portal
-Also in the Portal we used one of the LoLa racks, rather than the stationary LoLa computer, for sending and receivning audio and video.
+Also in the Portal we used one of the LoLa racks, rather than the stationary LoLa computer, for sending and receiving audio and video.
 
 <img src="https://user-images.githubusercontent.com/111075449/194775999-90f7c31d-fd9d-4a97-8d5a-58f77eb360e0.jpeg" width="320px" height="372px" />
 
 
 ## Audio Routing and Monitoring in the Portal
-Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through a stand mounted microphone and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stagebox. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
+Two performers were located in the Portal, Jack on the violin and Iosif on the electric guitar. The violin was captured through a stand mounted microphone and sent into Ableton for effects processing via Jack's audio interface and laptop. The processed violin signal was then sent as a stereo line signal to the mixer via two input channels in the stage box. Similarly for the electric guitar Iosif was playing directly into his laptop for effects processing via his audio interface, and then onwards to the mixer as stereo line signal via two input channels on the stage box. No separate guitar amplifier was used, and monitoring was by headphones.
 
 <img src="https://user-images.githubusercontent.com/111075449/194776368-028b0396-8753-4455-8f9f-df9c41913405.jpeg" width="320px" height="386px" />
 
@@ -43,7 +46,7 @@ There were two mixes from the Midas console; one stereo mix via LoLa to Salen an
 <img src="https://user-images.githubusercontent.com/111075449/194776653-47d205df-300a-447c-8c0f-e2fdfa8b2ed3.jpeg" width="320px" height="267px" />
 
 
-We also made a multitrack recording taking the six inputs (i.e. four from the Portal and two from Salen via LoLa) into Logic Pro X via the Midas USB connection. This was straightforward and can be recommended for future events for documentation and/or audio post production for the video recording. There is currently no USB connection on the Midas mixer in Salen, but the cards in the respective slots can be swapped between the two mixers if one wishes to do multitrack recording in Salen at a future time - and thus have the opportunity to add room mics as well.
+We also made a multitrack recording taking the six inputs (i.e. four from the Portal and two from Salen via LoLa) into Logic Pro X via the Midas USB connection. This was straightforward and can be recommended for future events for documentation and/or audio post production for the video recording. There is currently no USB connection on the Midas mixer in Salen, but the modules in the respective slots can be swapped between the two mixers if one wishes to do multitrack recording in Salen at a future time - and thus have the opportunity to add room mics as well.
 
 ## Portal Audio Routing Diagram
 
