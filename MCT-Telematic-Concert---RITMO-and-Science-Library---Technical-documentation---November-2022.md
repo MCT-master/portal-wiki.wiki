@@ -1,6 +1,8 @@
-Technical Wiki for MCT Telematic Concert 2022, November
-
 ![concert](https://user-images.githubusercontent.com/35567351/203848015-16a5dbf3-cc85-4b58-bd83-f0be47c16935.jpg)
+
+This wiki page details the technical setup for our NMP concert between the Science Library and RITMO at UIO on Tuesday 22 November 2022.
+
+The NMP portable kits were used in both locations. The full documentation for these kits can be found [here](https://github.com/MCT-master/NMP-Portable-Kits).
 
 ## Science Library
 
@@ -19,20 +21,26 @@ Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien
 #### Masoud (vocals & laptop/Max patch)
 * A stereo mini jack out to dual mono line input cable was used to connect Masoud's laptop to the mixer on channels 2 & 3.
 * The SM58 vocal microphone was connected via XLR to channel 4.
-* Channels 2-4 were sent to Group 1-2 and out to the LOLA PC on AES 1-2.
+* Channels 2-4 were sent to Group 1-2 and out to the LOLA PC via inputs 1-2 on the ADAT converter.
 #### Fabien (bass guitar & no-input mixing board)
-* 
+* The bass guitar was plugged directly into Fabien's Focusrite Scarlett 2i2 audio interface via jack cable.
+* The no-input mixing board was routed mono into the audio interface.
+* The mono output from the audio interface was routed into channel 1 on the mixer.
+* Channel 1 was sent to Group 3-4 and out to the LOLA PC via inputs 3-4 on the ADAT converter.
 #### Monitoring
 * We used one set of monitoring headphones for each performer from the headphone amplifier in the LOLA kit.
 * We also connected a pair of Genelec monitors to the XLR stereo outs on the mixer.
 * Kristian also had his own monitoring headphones from the phones output of the mixer.
 
-### Video Setup
+### LOLA Video Setup
 * Two displays were connected to the HDMI ports on LOLA PC's GPU:
     * Monitor included with the LOLA kit was used as the main control monitor
     * TV screen from RITMO MoCap lab used as the display for the perfomers. They could see both their own and the Science Library's LOLA feeds on the screen.
 
+## Livestreaming the Concert
+
 ## Tips & Troubleshooting
 * In order to connect between the Science Library and RITMO, we found that the Science Library LOLA PC must be set to Automatic IP Assignment in the computer's ethernet settings. This is in contrast to the specific manually assigned IP address used when connecting at other locations and on other LOLA machines, for example connecting between the Portal and the Videoroom.
 * By default the portable LOLA kits are routed to send and receive only 2 channels over the network. These channels are routed through Aux 1-2 on the mixer. To send 4 channels over the network, one can instead cable the Groups on the mixer to the first 4 channels on the ADAT converter. We used this approach in sending the RITMO audio to the Science Library team. It allowed the Science Library to mix the RITMO performers separately, allowing for more flexibility in terms of the FOH mix.
-* The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
+* The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables in the signal chain being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
+* Due to the Science Library being in use by other students for all of our setup time, the performers were never able to have a full-volume rehearsal on location before the concert. As a result, the levels during the concert were higher during the concert than in the rehearsals, particularly in the audio recieved in RITMO from the Science Library. This resulted in some audible distortion in the monitor mix in RITMO. This did not effect the sound front-of-house, but was nonetheless an unforeseen difficulty during the concert.
