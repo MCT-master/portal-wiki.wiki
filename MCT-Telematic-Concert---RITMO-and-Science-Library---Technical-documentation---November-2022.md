@@ -11,4 +11,4 @@ The RITMO team consisted of Kristian and Jack on the technical side and Masoud a
 Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien was playing the bass guitar and the no-input mixing board with effect pedals.
 
 ### Stage Plot
-![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109602-5f093dc2-aa51-46dc-8e1b-12a8bf0d026e.jpg)
+![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
