@@ -4,9 +4,9 @@ This wiki page details the technical setup for our NMP concert between the Scien
 
 The NMP portable kits were used in both locations. The full documentation for these kits can be found [here](https://github.com/MCT-master/NMP-Portable-Kits).
 
-## Science Library
+# Science Library
 
-## RITMO
+# RITMO
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
 
@@ -43,4 +43,4 @@ Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien
 * In order to connect between the Science Library and RITMO, we found that the Science Library LOLA PC must be set to Automatic IP Assignment in the computer's ethernet settings. This is in contrast to the specific manually assigned IP address used when connecting at other locations and on other LOLA machines, for example connecting between the Portal and the Videoroom.
 * By default the portable LOLA kits are routed to send and receive only 2 channels over the network. These channels are routed through Aux 1-2 on the mixer. To send 4 channels over the network, one can instead cable the Groups on the mixer to the first 4 channels on the ADAT converter. We used this approach in sending the RITMO audio to the Science Library team. It allowed the Science Library to mix the RITMO performers separately, allowing for more flexibility in terms of the FOH mix.
 * The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables in the signal chain being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
-* Due to the Science Library being in use by other students for all of our setup time, the performers were never able to have a full-volume rehearsal on location before the concert. As a result, the levels during the concert were higher during the concert than in the rehearsals, particularly in the audio recieved in RITMO from the Science Library. This resulted in some audible distortion in the monitor mix in RITMO. This did not effect the sound front-of-house, but was nonetheless an unforeseen difficulty during the concert.
+* Due to the Science Library being in use by other students for all of our setup time, the performers were never able to have a full-volume rehearsal on location before the concert. As a result, the levels received at RITMO from the Science Library were higher during the concert than in the rehearsals, This resulted in some audible distortion in the monitor mix in RITMO. This did not effect the sound front-of-house, but was nonetheless an unforeseen difficulty during the concert. We fixed this issue by simply turning down the received audio in TotalMix on the LOLA PC.
