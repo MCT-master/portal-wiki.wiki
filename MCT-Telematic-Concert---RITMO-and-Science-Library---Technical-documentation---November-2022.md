@@ -6,6 +6,8 @@ Technical Wiki for MCT Telematic Concert 2022, November
 
 ## RITMO
 
+![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
+
 The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabien as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
 
 Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien was playing the bass guitar and the no-input mixing board with effect pedals.
@@ -14,11 +16,11 @@ Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien
 ![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
 
 ### Audio Routing & Setup
-#### Masoud
+#### Masoud (vocals & laptop/Max patch)
 * A stereo mini jack out to dual mono line input cable was used to connect Masoud's laptop to the mixer on channels 2 & 3.
 * The SM58 vocal microphone was connected via XLR to channel 4.
 * Channels 2-4 were sent to Group 1-2 and out to the LOLA PC on AES 1-2.
-#### Fabien
+#### Fabien (bass guitar & no-input mixing board)
 * 
 #### Monitoring
 * We used one set of monitoring headphones for each performer from the headphone amplifier in the LOLA kit.
@@ -29,3 +31,8 @@ Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien
 * Two displays were connected to the HDMI ports on LOLA PC's GPU:
     * Monitor included with the LOLA kit was used as the main control monitor
     * TV screen from RITMO MoCap lab used as the display for the perfomers. They could see both their own and the Science Library's LOLA feeds on the screen.
+
+## Tips & Troubleshooting
+* In order to connect between the Science Library and RITMO, we found that the Science Library LOLA PC must be set to Automatic IP Assignment in the computer's ethernet settings. This is in contrast to the specific manually assigned IP address used when connecting at other locations and on other LOLA machines, for example connecting between the Portal and the Videoroom.
+* By default the portable LOLA kits are routed to send and receive only 2 channels over the network. These channels are routed through Aux 1-2 on the mixer. To send 4 channels over the network, one can instead cable the Groups on the mixer to the first 4 channels on the ADAT converter. We used this approach in sending the RITMO audio to the Science Library team. It allowed the Science Library to mix the RITMO performers separately, allowing for more flexibility in terms of the FOH mix.
+* The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
