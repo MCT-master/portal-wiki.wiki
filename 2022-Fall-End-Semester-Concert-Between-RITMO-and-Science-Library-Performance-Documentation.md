@@ -29,8 +29,14 @@ Our team originally started out with 6 people but as time went on 2 people left 
 * 22nd of November - Concert
 <br/> We showed up early to try practicing using LoLa which really helped us preparing for the concert
 # Concert
+We had prepared two parts for the concert. The first part greets the audience with two jazz songs. After a brief introduction speech, we continued with a semi-improvisational piece using a tape that we pre-composed, no-input mixing, and different instruments.
+
+<img src="https://user-images.githubusercontent.com/55641051/204144193-a6fe087a-4101-459d-8b67-4ab415475d16.png"/>
+
+The performance was as planned, and we could perform what we had prepared. (???)
 
 ## Experiences and Takeaways
+* It may be a different experience in terms of interactivity when playing through the network. Having at least one rehearsal in such a setup is always good.
 
 ## Reflections
 * Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation.
