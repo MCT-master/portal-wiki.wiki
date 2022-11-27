@@ -60,6 +60,10 @@ The initial plan for the livestream of the concert along with the rest of the ev
 
 However, we were granted the permission to use the science library's streaming room instead, which provided access to the multiple mounted cameras in the room managed by a multifunctional easy-to-use controller allowing us to maneuver and zoom in and out with them, and an Elgato Stream Deck XL. All of these additional tools/equipment that we ended up having in our disposal made the stream far more interesting and enjoyable for the viewers offering a variety of angles/shots that we were able to easily toggle between and tweak constantly throught the event.
 
+<img src="https://user-images.githubusercontent.com/112497041/204156870-0838eb51-9a2c-4d02-a0f0-554227a98319.jpg" max-height="1632px" width="1224"/>
+
+
+
 ## Recap & Reflections
 After two successful concerts with which we are very happy we can say that practice makes perfect. Knowing your gear, especially the NMP kits, and different setup possibilities beforehand is extremely vital to the workflow and problem solving capability. 
 
