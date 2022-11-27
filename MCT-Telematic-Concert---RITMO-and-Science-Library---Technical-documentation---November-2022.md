@@ -57,6 +57,7 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
 
 ## Livestreaming the Concert
 The initial plan for the livestream of the concert along with the rest of the event was to have one Canon XF105 camera for video and a stereo mix coming from the lola kit in the science library for audio, routed to Iosif's computer, running OBS and streaming to RITMO's YouTube channel with a pre-show slide & background music. 
+
 However, we were granted the permission to use the science library's streaming room instead, which provided access to the multiple mounted cameras in the room managed by a multifunctional easy-to-use controller allowing us to maneuver and zoom in and out with them, and an Elgato Stream Deck XL. All of these additional tools/equipment that we ended up having in our disposal made the stream far more interesting and enjoyable for the viewers offering a variety of angles/shots that we were able to easily toggle between and tweak constantly throught the event.
 
 ## Recap & Reflections
