@@ -41,10 +41,16 @@ We had prepared two parts for the concert. The first part greets the audience wi
 ## Musical Setup
 We ran some of our instruments through Ableton. 
 
+#### Electronics
+
 #### Ney
 We used a shotgun microphone for Emin's Ney. It was running through a couple of effects on Ableton: x for #, y for #.
 
-#### ...
+#### No-Input Mixing
+
+#### Bass
+
+#### Vocal
 
 ## Experiences and Takeaways
 * It may be a different experience in terms of interactivity when playing through the network. Having at least one rehearsal in such a setup is always good.
