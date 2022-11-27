@@ -10,13 +10,20 @@ Science Library team consisted of Alex, Aysima and Joseph on the technical side 
 
 Emin was playing electro-drums and ney while Nino was singing and playing guitar and piano. 
 
+### LOLA Video Setup
+* One Monitor was used as the main control monitor for the computer we run Lola
+* One display was connected to the HDMI ports on LOLA PC and placed in front of the performers so that they can see the other musicians
+* Projector was connected to the HDMI port on LOLA PC and video of the performers in RITMO was streamed in the main stage for the audience.
+
+### Audio Routing & Setup
+
 # RITMO
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
 
 The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabian as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
 
-Masoud was singing and performing a Max/MSP patch through a laptop, while Fabian was playing the bass guitar and the no-input mixing board with effect pedals.
+Masoud was singing and performing a Max/MSP patch through a laptop, while Fabian was playing the bass guitar and the no-input mixing board with effect pedals.@
 
 ### Stage Plot
 ![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
