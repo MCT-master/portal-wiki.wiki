@@ -53,6 +53,8 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
     * Monitor included with the LOLA kit was used as the main control monitor
     * TV screen from RITMO MoCap lab used as the display for the perfomers. They could see both their own and the Science Library's LOLA feeds on the screen.
 
+![image](https://user-images.githubusercontent.com/83730307/204154653-53716e00-aa7e-43b6-9bc4-de1a9c503d6e.png)
+
 ## Livestreaming the Concert
 
 ## Recap & Reflections
@@ -63,5 +65,5 @@ After two successful concert with which we are very happy we can say that practi
 * By default the portable LOLA kits are routed to send and receive only 2 channels over the network. These channels are routed through Aux 1-2 on the mixer. To send 4 channels over the network, one can instead cable the Groups on the mixer to the first 4 channels on the ADAT converter. We used this approach in sending the RITMO audio to the Science Library team. It allowed the Science Library to mix the RITMO performers separately, allowing for more flexibility in terms of the FOH mix.
 * The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables in the signal chain being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
 * Due to the Science Library being in use by other students for all of our setup time, the performers were never able to have a full-volume rehearsal on location before the concert. As a result, the levels received at RITMO from the Science Library were higher during the concert than in the rehearsals, This resulted in some audible distortion in the monitor mix in RITMO. This did not effect the sound front-of-house, but was nonetheless an unforeseen difficulty during the concert. We fixed this issue by simply turning down the received audio in TotalMix on the LOLA PC.
-* Do not rely solely on your streaming service for recording the concert. Record the mix separately. We do not have a complete audio recording since youtube unexpectedly cut audio content. This could have been avoided in hindsight.
+* Do not rely solely on your streaming service for recording the concert. Record the mix separately. We do not have a complete audio recording since YouTube unexpectedly cut certain channels. This could have been avoided in hindsight.
 
