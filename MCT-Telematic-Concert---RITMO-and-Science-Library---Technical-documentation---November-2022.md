@@ -10,7 +10,7 @@ The NMP portable kits were used in both locations. The full documentation for th
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
 
-The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabien as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
+The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabian as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
 
 Masoud was singing and performing a Max/MSP patch through a laptop, while Fabian was playing the bass guitar and the no-input mixing board with effect pedals.
 
