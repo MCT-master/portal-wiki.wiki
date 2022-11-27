@@ -12,25 +12,28 @@ The NMP portable kits were used in both locations. The full documentation for th
 
 The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabien as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
 
-Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien was playing the bass guitar and the no-input mixing board with effect pedals.
+Masoud was singing and performing a Max/MSP patch through a laptop, while Fabian was playing the bass guitar and the no-input mixing board with effect pedals.
 
 ### Stage Plot
 ![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
+
+Unfortunately, we have no picture of the mixing board setup, but you can read on that in detail further down.
 
 ### Audio Routing & Setup
 #### Masoud (vocals & laptop/Max patch)
 * A stereo mini jack out to dual mono line input cable was used to connect Masoud's laptop to the mixer on channels 2 & 3.
 * The SM58 vocal microphone was connected via XLR to channel 4.
 * Channels 2-4 were sent to Group 1-2 and out to the LOLA PC via inputs 1-2 on the ADAT converter.
-#### Fabien (bass guitar & no-input mixing board)
+#### Fabian (bass guitar & no-input mixing board)
 * The bass guitar was plugged directly into Fabien's Focusrite Scarlett 2i2 audio interface via jack cable.
 * The no-input mixing board was routed mono into the audio interface.
 * The mono output from the audio interface was routed into channel 1 on the mixer.
 * Channel 1 was sent to Group 3-4 and out to the LOLA PC via inputs 3-4 on the ADAT converter.
-#### Monitoring
+#### Monitoring and Talkback
 * We used one set of monitoring headphones for each performer from the headphone amplifier in the LOLA kit.
 * We also connected a pair of Genelec monitors to the XLR stereo outs on the mixer.
 * Kristian also had his own monitoring headphones from the phones output of the mixer.
+* We used an SM58 as a Talkback Mic which was send to the Master Stereo for communication between sites. Despite that, we also relied on the trusty method of phoning each other. 
 
 ### LOLA Video Setup
 * Two displays were connected to the HDMI ports on LOLA PC's GPU:
@@ -44,3 +47,4 @@ Masoud was singing and performing a Max/MSP patch through a laptop, while Fabien
 * By default the portable LOLA kits are routed to send and receive only 2 channels over the network. These channels are routed through Aux 1-2 on the mixer. To send 4 channels over the network, one can instead cable the Groups on the mixer to the first 4 channels on the ADAT converter. We used this approach in sending the RITMO audio to the Science Library team. It allowed the Science Library to mix the RITMO performers separately, allowing for more flexibility in terms of the FOH mix.
 * The RITMO team experienced issues with headphone mixes from the headphone amp only sounding in one ear, despite all the necessary cables in the signal chain being stereo. We fixed this by toggling the mono/stereo switches on the headphone amp to Mono. However, this is not an ideal fix and we will continue to look for a full solution to this issue.
 * Due to the Science Library being in use by other students for all of our setup time, the performers were never able to have a full-volume rehearsal on location before the concert. As a result, the levels received at RITMO from the Science Library were higher during the concert than in the rehearsals, This resulted in some audible distortion in the monitor mix in RITMO. This did not effect the sound front-of-house, but was nonetheless an unforeseen difficulty during the concert. We fixed this issue by simply turning down the received audio in TotalMix on the LOLA PC.
+* Do not rely solely on your streaming service for recording the concert. Record the mix separately. We do not have a complete audio recording since youtube unexpectedly cut audio content. This could have been avoided in hindsight.
