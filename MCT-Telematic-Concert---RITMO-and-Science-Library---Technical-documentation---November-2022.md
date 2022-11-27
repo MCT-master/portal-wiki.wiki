@@ -6,6 +6,10 @@ The NMP portable kits were used in both locations. The full documentation for th
 
 # Science Library
 
+Science Library team consisted of Alex, Aysima and Joseph on the technical side and Emin and Nino as the performers. Alex was responsible for audio while Aysima was responsible for the video setup and Lola setup. Joseph was responsible for the youtube streaming during the concert as we were streamed live in youtube.
+
+Emin was playing electro-drums and ney while Nino was singing and playing guitar and piano. 
+
 # RITMO
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
