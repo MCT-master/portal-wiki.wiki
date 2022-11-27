@@ -37,7 +37,7 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
 * A stereo mini jack out to dual mono line input cable was used to connect Masoud's laptop to the mixer on channels 2 & 3.
 * The SM58 vocal microphone was connected via XLR to channel 4.
 * Channels 2-4 were sent to Group 1-2 and out to the LOLA PC via inputs 1-2 on the ADAT converter.
-#### Fabian (bass guitar & no-input mixing board)
+#### Fabien (bass guitar & no-input mixing board)
 * The bass guitar was plugged directly into Fabien's Focusrite Scarlett 2i2 audio interface via jack cable.
 * The no-input mixing board was routed mono into the audio interface.
 * The mono output from the audio interface was routed into channel 1 on the mixer.
@@ -55,7 +55,7 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
 
 ## Livestreaming the Concert
 
-## Recap and Reflections
+## Recap & Reflections
 After two successful concert with which we are very happy we can say that practice makes perfect. Knowing your gear, especially the NMP kits, and different setup possibilities beforehand is extremely vital to the workflow and problem solving capability. 
 
 ## Tips & Troubleshooting
