@@ -56,9 +56,10 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
 ![image](https://user-images.githubusercontent.com/83730307/204154653-53716e00-aa7e-43b6-9bc4-de1a9c503d6e.png)
 
 ## Livestreaming the Concert
+The initial plan for the livestream of the concert along with the rest of the event was to have one Canon XF105 camera for video and a stereo mix coming from the lola kit in the science library for audio, routed to Iosif's computer, running OBS and streaming to RITMO's YouTube channel with a pre-show slide & background music. However, we were granted the permission to use the science library's streaming room instead, which provided access to the multiple mounted cameras in the room managed by a multifunctional easy-to-use controller allowing us to maneuver and zoom in and out with them, and an Elgato Stream Deck XL. All of these additional tools/equipment that we ended up having in our disposal made the stream far more interesting for the viewers offering a variety of angles/shots that we were able to easily toggle between and tweak constantly throught the event.
 
 ## Recap & Reflections
-After two successful concert with which we are very happy we can say that practice makes perfect. Knowing your gear, especially the NMP kits, and different setup possibilities beforehand is extremely vital to the workflow and problem solving capability. 
+After two successful concerts with which we are very happy we can say that practice makes perfect. Knowing your gear, especially the NMP kits, and different setup possibilities beforehand is extremely vital to the workflow and problem solving capability. 
 
 ## Tips & Troubleshooting
 * In order to connect between the Science Library and RITMO, we found that the Science Library LOLA PC must be set to Automatic IP Assignment in the computer's ethernet settings. This is in contrast to the specific manually assigned IP address used when connecting at other locations and on other LOLA machines, for example connecting between the Portal and the Videoroom.
