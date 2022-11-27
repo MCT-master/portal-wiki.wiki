@@ -42,7 +42,7 @@ Unfortunately, we have no picture of the mixing board setup, but you can read on
 
 ## Livestreaming the Concert
 
-# Recap and Reflections
+## Recap and Reflections
 After two successful concert with which we are very happy we can say that practice makes perfect. Knowing your gear, especially the NMP kits, and different setup possibilities beforehand is extremely vital to the workflow and problem solving capability. 
 
 ## Tips & Troubleshooting
