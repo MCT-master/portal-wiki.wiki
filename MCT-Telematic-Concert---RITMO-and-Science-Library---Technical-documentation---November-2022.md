@@ -10,6 +10,8 @@ Science Library team consisted of Alex, Aysima and Joseph on the technical side 
 
 Emin was playing electro-drums and ney while Nino was singing and playing guitar and piano. 
 
+![IMG_0506](https://user-images.githubusercontent.com/35567351/204150372-79987e35-bd15-438e-9cba-30fcdd3c3f0c.jpeg)
+
 ### LOLA Video Setup
 * One Monitor was used as the main control monitor for the computer we run Lola
 * One display was connected to the HDMI ports on LOLA PC and placed in front of the performers so that they can see the other musicians
