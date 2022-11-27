@@ -58,7 +58,7 @@ interface on the computer.
 
 
 ## Experiences and Takeaways
-* It may be a different experience in terms of interactivity when playing through the network. Having at least one rehearsal in such a setup is always good.
+* When playing through the network, it may be a different experience in terms of interactivity. Having at least one rehearsal in such a setup is always good.
 
 ## Reflections
 * Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation.
