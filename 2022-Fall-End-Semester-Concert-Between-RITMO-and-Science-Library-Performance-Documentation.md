@@ -1,6 +1,9 @@
 # Music
 This telematic concert was part of a workshop on music and AI hosted by the university of Oslo. You can watch a video of the performance [here](https://youtu.be/pIq6TP2ox5c?t=423)
 
+# Composition
+.
+
 ## Our Team
 Our team originally started out with 6 people but as time went on 2 people left the program which meant we had to change our plans somewhat to accommodate this change. The final team consisted of Fabian Stordalen, Emin Memis, Masoud Niknafs and Nino Jakeli. Our group had a quite interesting mixture of instruments.
 
@@ -24,17 +27,21 @@ Our team originally started out with 6 people but as time went on 2 people left 
 <br/> We got started on rehearsing the semi-improvised soundscape 
 * 20th of November - 4th rehearsal
 <br/> Fabian could not attend this rehearsal (write what you guys did)
-* 21st of November -  Final rehearsal and sound check
+* 21st of November - Final rehearsal and sound check
 <br/> We spent most of the day setting up and sound checking in the two venues but we did get some time to practice a little bit
 * 22nd of November - Concert
 <br/> We showed up early to try practicing using LoLa which really helped us preparing for the concert
+
 # Concert
 We had prepared two parts for the concert. The first part greets the audience with two jazz songs. After a brief introduction speech, we continued with a semi-improvisational piece using a tape that we pre-composed, no-input mixing, and different instruments.
 
 <img src="https://user-images.githubusercontent.com/55641051/204144193-a6fe087a-4101-459d-8b67-4ab415475d16.png"/>
 <br/>
 
-The performance was as planned, and we could perform what we had prepared(???). ...
+## Musical Setup
+
+
+The performance was as planned, and we could perform what we had prepared (???). ...
 
 ## Experiences and Takeaways
 * It may be a different experience in terms of interactivity when playing through the network. Having at least one rehearsal in such a setup is always good.
