@@ -1,9 +1,35 @@
 # Music
+This telematic concert was part of a workshop on music and AI hosted by the university of Oslo
+## Our Team
+Our team originally started out with 6 people but as time went on 2 people left the program which meant we had to change our plans somewhat to accommodate this change. The final team consisted of Fabian Stordalen, Emin Memis, Masoud Niknafs and Nino Jakeli. Our group had a quite interesting mixture of instruments.
+
+| Name                | Instrument               |
+|---------------------|:------------------------:|
+|Fabian               | Bass, No-Input Mixer     |
+|Emin                 | Drums, Ney               | 
+|Masoud               | Vocals, Electronics      |
+|Nino                 | Vocals, Guitar, Keyboard |
 
 ## Rehearsals and Plans
-
+* 12th October - 1st meeting
+<br/> We had a short meeting where we laid out our initial plans and discussed what we might want to play 
+* 5th November - 2nd meeting
+<br/> During this meeting we decided what to play and booked our first rehearsal
+* 8th of November - 1st rehearsal
+<br/> Started practicing the cover songs for the concert, we also found another song to play while jamming together
+* 14th of November - 2nd rehearsal
+<br/> Practiced the cover songs again and also tried experiment some with vocal effects we could use 
+* 17th of November -3rd rehearsal
+<br/> We got started on rehearsing the semi-improvised soundscape 
+* 20th of November - 4th rehearsal
+<br/> Fabian could not attend this rehearsal (write what you guys did)
+* 21st of November -  Final rehearsal and sound check
+<br/> We spent most of the day setting up and sound checking in the two venues but we did get some time to practice a little bit
+* 22nd of November - Concert
+<br/> We showed up early to try practicing using LoLa which really helped us preparing for the concert
 # Concert
 
-# Experiences and Takeaways
+## Experiences and Takeaways
 
 ## Reflections
+* Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation.
