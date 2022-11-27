@@ -2,7 +2,9 @@
 This telematic concert was part of a workshop on music and AI hosted by the university of Oslo. You can watch a video of the performance [here](https://youtu.be/pIq6TP2ox5c?t=423)
 
 # Composition
-.
+....
+
+Saba is a microtonal scale (*maqam*) used in both Arabic music and Turkish classical music. Saba is often associated with troubled, distressed, or yearning emotions. (Wikipedia, 2022)
 
 ## Our Team
 Our team originally started out with 6 people but as time went on 2 people left the program which meant we had to change our plans somewhat to accommodate this change. The final team consisted of Fabian Stordalen, Emin Memis, Masoud Niknafs and Nino Jakeli. Our group had a quite interesting mixture of instruments.
