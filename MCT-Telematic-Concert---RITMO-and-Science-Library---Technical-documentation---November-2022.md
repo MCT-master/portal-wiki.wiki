@@ -24,14 +24,14 @@ As this was the "front of house" node for the performance, the audio routing at 
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
 
-The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabian as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
+The RITMO team consisted of Kristian and Jack on the technical side and Masoud and Fabien as the performers. Kristian was responsible for the audio while Jack was responsible for the video and network.
 
-Masoud was singing and performing a Max/MSP patch through a laptop, while Fabian was playing the bass guitar and the no-input mixing board with effect pedals.@
+Masoud sung and performed a Max/MSP patch through a laptop, while Fabian played the bass guitar and the no-input mixing board with effect pedals.
 
 ### Stage Plot
 ![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
 
-Unfortunately, we have no picture of the mixing board setup, but you can read on that in detail further down.
+Unfortunately we have no picture of the mixing board setup, however the next below described the specific audio routing.
 
 ### Audio Routing & Setup
 #### Masoud (vocals & laptop/Max patch)
