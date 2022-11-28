@@ -26,11 +26,11 @@ Our team originally started out with 6 people but as time went on 2 people left 
 <br/> Practiced the cover songs again and also tried experiment some with vocal effects we could use 
 * **17th of November** -3rd rehearsal
 <br/> We got started on rehearsing the semi-improvised soundscape 
-* 20th of November - 4th rehearsal
+* **20th of November** - 4th rehearsal
 <br/> We worked more on the final tape composition, and also decided on the roles and the flow of the piece
-* 21st of November - Final rehearsal and sound check
+* **21st of November** - Final rehearsal and sound check
 <br/> We spent most of the day setting up and sound checking in the two venues but we did get some time to practice a little bit
-* 22nd of November - Concert
+* **22nd of November** - Concert
 <br/> We showed up early to try practicing using LoLa which really helped us preparing for the concert
 
 # Concert
