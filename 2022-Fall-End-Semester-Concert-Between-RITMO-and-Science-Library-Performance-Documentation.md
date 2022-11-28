@@ -1,7 +1,11 @@
 This telematic concert was part of a workshop on music and AI hosted by the university of Oslo. You can watch a video of the performance [here](https://youtu.be/pIq6TP2ox5c?t=423).
 
 # Music
-....
+
+The music was chosen to represent a variety of musical and cultural backgrounds.
+We decided to cover two jazz cover songs in the first part of the concert. Nino has a background in jazz vocals and electric guitar, Fabian has experience playing guitar bass in the same genre, and Emin can perform both on drums and ney. During the first phase of rehearsals, the first two pieces were practiced and fixed. We decided to leave Nino's voice as the leading element and not have Masoud as a back vocalist because Nino follows improvise-like jazz vocal phrasing.
+
+Masoud's electronics embodied generative pulse and drone, a layer of field recording to create a wider stereo image and feeling of space, and a layer of synthetic wind that was live mixed to fit the context of the Improvisation in the second part. Also, while the ney was playing in Saba, the vocals attempted to improvise microtonal Persian phrasings based on a Farsi classical poem that could be fused with the ney's modal gravitations.
 
 Saba is a microtonal scale (*maqam*) used in both Arabic music and Turkish classical music. Saba is often associated with troubled, distressed, or yearning emotions. ([Wikipedia](https://en.wikipedia.org/wiki/Saba_(music)), 2022)
 
