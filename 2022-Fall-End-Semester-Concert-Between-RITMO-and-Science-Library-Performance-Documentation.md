@@ -1,7 +1,6 @@
-# Music
 This telematic concert was part of a workshop on music and AI hosted by the university of Oslo. You can watch a video of the performance [here](https://youtu.be/pIq6TP2ox5c?t=423).
 
-# Composition
+# Music
 ....
 
 Saba is a microtonal scale (*maqam*) used in both Arabic music and Turkish classical music. Saba is often associated with troubled, distressed, or yearning emotions. ([Wikipedia](https://en.wikipedia.org/wiki/Saba_(music)), 2022)
