@@ -1,5 +1,14 @@
 This telematic concert was part of a workshop on music and AI hosted by the university of Oslo. You can watch a video of the performance [here](https://youtu.be/pIq6TP2ox5c?t=423).
 
+
+# Poster
+<figure style="float: none">
+   <img
+      src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_28_11_fabianstposter.jpg"
+      style="max-height:600px; width:auto;" />
+   <figcaption>Science Library</figcaption>
+</figure>
+
 # Music
 
 The music was chosen to represent a variety of musical and cultural backgrounds.
