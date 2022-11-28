@@ -17,7 +17,7 @@ Masoud's electronics embodied generative pulse and drone, a layer of field recor
 
 Saba is a microtonal scale (*maqam*) used in both Arabic music and Turkish classical music. Saba is often associated with troubled, distressed, or yearning emotions. ([Wikipedia](https://en.wikipedia.org/wiki/Saba_(music)), 2022)
 
-## Our Team
+# Our Team
 Our team originally started out with 6 people but as time went on 2 people left the program which meant we had to change our plans somewhat to accommodate this change. The final team consisted of Fabian Stordalen, Emin Memis, Masoud Niknafs and Nino Jakeli. Our group had a quite interesting mixture of instruments.
 
 | Name                | Instrument               |
