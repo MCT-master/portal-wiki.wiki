@@ -16,15 +16,15 @@ Our team originally started out with 6 people but as time went on 2 people left 
 |Nino                 | Vocals, Guitar, Keyboard |
 
 ## Rehearsals and Plans
-* 12th October - 1st meeting
+* **12th October** - 1st meeting
 <br/> We had a short meeting where we laid out our initial plans and discussed what we might want to play 
-* 5th November - 2nd meeting
+* **5th November** - 2nd meeting
 <br/> During this meeting we decided what to play and booked our first rehearsal
-* 8th of November - 1st rehearsal
+* **8th of November** - 1st rehearsal
 <br/> Started practicing the cover songs for the concert, we also found another song to play while jamming together
-* 14th of November - 2nd rehearsal
+* **14th of November** - 2nd rehearsal
 <br/> Practiced the cover songs again and also tried experiment some with vocal effects we could use 
-* 17th of November -3rd rehearsal
+* **17th of November** -3rd rehearsal
 <br/> We got started on rehearsing the semi-improvised soundscape 
 * 20th of November - 4th rehearsal
 <br/> We worked more on the final tape composition, and also decided on the roles and the flow of the piece
