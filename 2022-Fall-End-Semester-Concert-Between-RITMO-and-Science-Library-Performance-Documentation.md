@@ -6,7 +6,6 @@ This telematic concert was part of a workshop on music and AI hosted by the univ
    <img
       src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_28_11_fabianstposter.jpg"
       style="max-height:600px; width:auto;" />
-   <figcaption>Science Library</figcaption>
 </figure>
 
 # Music
