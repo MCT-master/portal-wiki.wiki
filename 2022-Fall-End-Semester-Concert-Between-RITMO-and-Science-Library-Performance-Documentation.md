@@ -63,5 +63,7 @@ Masoud's vocals attempted to improvise microtonal Persian phrasings based on a F
 * We should've asked for talkback microphones for all the performers so we could all communicate with each other more efficiently.
 
 ## Reflections
-* Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation.
+* Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation and musical content.
 * Spending some time rehearsing between the two different locations was a nice way of preparing ourselves.
+* Considering the audience reflections, experimental fusion music was a proper approach for the performers to have their own musical says, as well as developing and hearing each other’s musical content.
+*We developed kind of interaction cues and musical practice to follow each individual’s unique musical expression and how to create musical dialogues.
