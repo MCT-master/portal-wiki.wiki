@@ -47,17 +47,16 @@ We had prepared two parts for the concert. The first part greets the audience wi
 We ran some of our instruments through Ableton. (???)
 
 #### Electronics
-
+Masoud's electronics embodied generative pulse and drone to create sense of plucked and percussive-ambient minimal regularities, a layer of field recording to create a wider stereo image and feeling of open natural space which was field recorded in jungles of Finland and further spectrally modified to fit the content of the improvisation. Also electronics included a layer of synthetic wind. All the elements  that was live mixed to fit the context of the Improvisation in the second part and live distributed in the stereo image.
 
 #### Ney
-We used a shotgun microphone for Emin's Ney. It was running through a couple of effects on Ableton: Convolution Reverb and Compressor. We used an audio 
-interface on the computer.
+We used a shotgun microphone for Emin's Ney. It was running through a couple of effects on Ableton: Convolution Reverb and Compressor. We used an audio interface connected the computer. As the ney exhibits very specific timbral attributes and it is considered an instrument to be played in personal space of the player, it was crucial to give it a dynamic boost to make it properly mixed into the content, and make it present. 
 
 #### No-Input Mixing and Bass
 Fabian used his mixer with his pedalboard running through the FX Send and then output being sent to the sound interface via the phones output on the mixer. The bass was sent directly to the interface without any FX. Inside of Ableton the mixer was heavily limited to avoid any sudden loud noises which might've appeared. The bass was sent through an amp sim and then a limiter. Both signals were then balanced so there would be no sudden volume spikes when switching between instruments.
 
 #### Vocal
-
+Masoud's vocals attempted to improvise microtonal Persian phrasings based on a Farsi classical poem that could be fused with the ney's modal gravitations.Furthermore, also during the course of the second part, Masoud used microtonal vocalisations which were fed to convolution reverb to create sense of distance.
 
 ## Experiences and Takeaways
 * When playing through the network, it may be a different experience in terms of interactivity. Having at least one rehearsal in such a setup is always good.
