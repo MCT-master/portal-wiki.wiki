@@ -31,15 +31,15 @@ Masoud sung and performed a Max/MSP patch through a laptop, while Fabian played 
 ### Stage Plot
 ![RITMO Stageplot](https://user-images.githubusercontent.com/83730307/204109866-9311ae20-8c1f-4d1c-9582-f90f5c0c51e8.jpg)
 
-Unfortunately we have no picture of the mixing board setup, however the next below described the specific audio routing.
+Unfortunately we have no picture of the mixing board setup, however the text below describes the specific audio routing.
 
 ### Audio Routing & Setup
 #### Masoud (vocals & laptop/Max patch)
 * A stereo mini jack out to dual mono line input cable was used to connect Masoud's laptop to the mixer on channels 2 & 3.
 * The SM58 vocal microphone was connected via XLR to channel 4.
 * Channels 2-4 were sent to Group 1-2 and out to the LOLA PC via inputs 1-2 on the ADAT converter.
-#### Fabien (bass guitar & no-input mixing board)
-* The bass guitar was plugged directly into Fabien's Focusrite Scarlett 2i2 audio interface via jack cable.
+#### Fabian (bass guitar & no-input mixing board)
+* The bass guitar was plugged directly into Fabian's Focusrite Scarlett 2i2 audio interface via jack cable.
 * The no-input mixing board was routed mono into the audio interface.
 * The mono output from the audio interface was routed into channel 1 on the mixer.
 * Channel 1 was sent to Group 3-4 and out to the LOLA PC via inputs 3-4 on the ADAT converter.
