@@ -44,7 +44,6 @@ We had prepared two parts for the concert. The first part greets the audience wi
 <br/>
 
 ## Musical Setup
-We ran some of our instruments through Ableton. (???)
 
 #### Electronics
 Masoud's electronics embodied generative pulse and drone to create sense of plucked and percussive-ambient minimal regularities, a layer of field recording to create a wider stereo image and feeling of open natural space which was field recorded in jungles of Finland and further spectrally modified to fit the content of the improvisation. Also electronics included a layer of synthetic wind. All the elements  that was live mixed to fit the context of the Improvisation in the second part and live distributed in the stereo image.
