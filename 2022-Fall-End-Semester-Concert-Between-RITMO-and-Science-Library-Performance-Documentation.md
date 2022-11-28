@@ -50,17 +50,16 @@ We ran some of our instruments through Ableton. (???)
 We used a shotgun microphone for Emin's Ney. It was running through a couple of effects on Ableton: Convolution Reverb and Compressor. We used an audio 
 interface on the computer.
 
-#### No-Input Mixing
-
-
-#### Bass
-
+#### No-Input Mixing and Bass
+Fabian used his mixer with his pedalboard running through the FX Send and then output being sent to the sound interface via the phones output on the mixer. The bass was sent directly to the interface without any FX. Inside of Ableton the mixer was heavily limited to avoid any sudden loud noises which might've appeared. The bass was sent through an amp sim and then a limiter. Both signals were then balanced so there would be no sudden volume spikes when switching between instruments.
 
 #### Vocal
 
 
 ## Experiences and Takeaways
 * When playing through the network, it may be a different experience in terms of interactivity. Having at least one rehearsal in such a setup is always good.
+* We should've asked for talkback microphones for all the performers so we could all communicate with each other more efficiently.
 
 ## Reflections
 * Losing 2 members of the team shortly before the concert was somewhat stressful at meant that we had to change not only our program but also instrumentation.
+* Spending some time rehearsing between the two different locations was a nice way of preparing ourselves.
