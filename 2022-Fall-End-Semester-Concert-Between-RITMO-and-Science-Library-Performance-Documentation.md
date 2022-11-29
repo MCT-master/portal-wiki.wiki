@@ -2,6 +2,7 @@ This telematic concert was part of a workshop on music and AI hosted by the univ
 
 
 # Poster
+
 <figure style="float: none">
    <img
       src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_28_11_fabianstposter.jpg"
@@ -52,11 +53,6 @@ We had prepared two parts for the concert. The first part greets the audience wi
 <br/>
 
 ## Musical Setup
-<figure style="float: none">
-   <img
-      src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_29_11_fabianstritmo.jpg"
-      style="max-height:200px; width:300"/>
-</figure>
 
 #### Electronics
 Masoud's electronics embodied generative pulse and drone to create sense of plucked and percussive-ambient minimal regularities, a layer of field recording to create a wider stereo image and feeling of open natural space which was field recorded in jungles of Finland and further spectrally modified to fit the content of the improvisation. Also electronics included a layer of synthetic wind. All the elements  that was live mixed to fit the context of the Improvisation in the second part and live distributed in the stereo image.
