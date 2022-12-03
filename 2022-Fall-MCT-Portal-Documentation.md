@@ -1,79 +1,111 @@
+This guide provides a detailed documentation of the audiovisual setup in the Portal. It is split into two sections: audio and video.
+
 # Audio Routing Setup
 
-## General Setup
+This section explains the audio routing within the Portal. Reference will also be made to the standard Portal scene on the Midas M32 mixer. This scene should load by default on startup, and provides a routing that works for most standard applications of the Portal, including Zoom and LOLA. Please note that alternative routing is required to use the spatial audio system.
 
-1. At the back right of the mixer, press the power switch.
+A full audio routing diagram can be found below.
 
-<img src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_09_12_jackeh_midas_on_finger.gif" width="400" height="444" />
+## Audio Equipment in the Portal
 
-2. On the mixer, turn down the far-right fader. This is the master fader controlling the volume output for the entire mixer. By turning it down you are ensuring that you do not accidentally create a feedback loop or otherwise damage the system when you switch the speakers on.
+* **Mixers & boxes**
+    * Midas M32 mixer - 32 input channels, 16 output channels.
+    * 2 Behringer SD8 Stageboxes
+        * 1 for microphone/line inputs, connected to room mics and minijack by default.
+        * 1 for spatial array output, requires dedicated audio scene within the Midas mixer.
+* **Computers**
+    * Zoom PC for connecting to Zoom
+    * LOLA PC for using LOLA software for network musical performances
+* **Microphones & Input Cables**
+    * 1 minijack cable
+    * 3 ceiling mounted shotgun microphones
+    * 2 tabletop gooseneck microphones
+* **Speakers & Outputs**
+    * Stereo pair of ceiling mounted Genelec speakers
+    * 8 speakers of spatial audio array
+    * RME audio interface and SSL connected to the LOLA PC
+* **Other**
+    * Logitech video conferencing system (connected to Zoom PC)
 
+## Starting Up Audio in the Portal
+
+### Start-Up Order
+
+Start up the audio components of the Portal in the following order:
+
+1. Turn on the Midas mixer using the power switch located on the back. Turn down the master fader on the far right of the main board. The default Midas scene called 'MCT-PORTAL-2022' should be loaded. If it is not:
+    * Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
+
+<img src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/2022_09_12_jackeh_midas_on_finger.gif" width="270" height="300" />
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_2_master_fader_turn_down.jpg" width="400" height="300" />
 
-3. Next, switch on the SD8 Stagebox at the front of the room. It’s on the floor below the four NEC TVs. All the input sources in the room (3 shotgun mics in the ceiling, 2 gooseneck mics on the tables and the stereo 3.5mm jack) are routed through this box and then passed to the Midas through a single network cable.
+2. Turn on the Stagebox SD8 located at the back of the room using the switch on the right-hand side.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_3_stagebox.jpg" width="400" height="300" />
 
-4. Switch on the two Genelec speakers hanging from the ceiling either side of the NEC TV’s, which are the main stereo output for the room. The power switches are on the back. Green LEDs will light up on the front side of the speakers.
+3. Turn on the main stereo Genelec speakers using the switches located on the back. Green LEDs will show on the fronts when the speakers are on. **It is important this step is done last to avoid any pops and clicks when switching on the Midas. Failing to do so can result in damage to the speakers.**
 
-5. The Midas mixer should have automatically loaded the correct preset (MCT-PORTAL-2022) on startup. The preset name will appear on the top line of the Midas screen. If you do not see the right preset name, you will need to load it manually.
+## Mixer Inputs and Outputs
 
-To load the preset:
-> Press the View button in the Show panel of the Midas. On the screen select Scenes and the scroll to MCT-PORTAL-2022. Press the dial to select the preset, and then press the right arrow to confirm your selection. The default MCT-PORTAL-2022 scene is now loaded.
+### Inputs
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_5_preset_check.jpg" width="400" height="300" />  
+* **Inputs 1-8** are received from the Stagebox SD8 located at the front of the room, and contain the most frequently used cables and microphones in the room.
+    * **Inputs 1-2:** Stereo pair for the minijack cable.
+    * **Inputs 3-5:** Ceiling mounted shotgun microphones
+    * **Inputs 6-7:** Tabletop gooseneck microphones
+    * **Input 8:** Not used
 
-<br/><br/>
+* **Inputs 9-16** are received from the LOLA PC via the RME. These inputs allow us to receive up to 8 channels of low-latency audio through the LOLA network.
 
-***
+* **Inputs 17-24** contain only the audio received from the LOLA PC.
+    * **Inputs 17-22:** Not used
+    * **Inputs 23-24:** Stereo pair from the LOLA PC.
 
-## For Zoom
+* **Inputs 25-32** are not used in the default Midas scene.
 
-1. Select inputs 17-32 with the buttons on the far-left of the Midas. Channels 23 & 24, labeled ‘FromZoom’, will be lit up red. Move one of these two faders up to 0dB if they are not already. These two channels are linked, so you can move one fader and the other will follow.
+### Outputs
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_6_from_Zoom.jpg" width="400" height="300" />
+* **Outputs 1-8** are sent to the LOLA PC via the RME. These inputs allow us to send up to 8 channels of low-latency audio through the LOLA network. In the default Midas scene buses 1-8 are routed to outputs 1-8.
 
-2. Press the Sel button above one of the From Zoom channels to select that channel, then you should see that the Main Stereo button on the Main Bus section is flashing. If it is not, press Main Stereo now. These channels are now sending directly to the main stereo output i.e., the Genelec speakers.
+* **Outputs 9-10** are sent out to the Zoom PC. In the default Midas scene buses 9-10 are routed to outputs 9-10.
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_7_FromZoom_main_stereo_check.jpg" width="400" height="300" />
+* **Outputs 11-14** are not used in the default Midas scene.
 
-3. Check that Buses 1-8 are selected by pressing the Bus 1-8 button. The first two buses will light up red and read ‘ToZoom’. Press Fader Flip and then select one of the two To Zoom buses using the corresponding Sel button. Go back to inputs 1-16 and the faders on inputs 1-7 should move up. This indicates that these inputs are being sent to Zoom. However, if the faders don’t move, you can adjust them up now while in fader flip mode with bus 1 or 2 selected. Buses 1 and 2 are linked, so any adjustments you make to one will be mirrored on the other.
+* **Outputs 15-16** are the main stereo Genelec speakers mounted at the back of the room. You can route input channels to these speakers by selecting the channels using the 'SEL' buttons and then pressing Main Stereo.
 
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_8_ToZoom_inputs_up_fader_flip.jpg" width="400" height="300" />
+## Physical Audio Routing Diagram
 
-<br/><br/>
-
-***
-
-## For Lola
-
-1. Switch on the SSL and RME by turning on the power strip in the studio rack.
-
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_9_rme_ssl_power_strip.jpg" width="400" height="300" />
-
-2. On inputs 1-16, channels 9-16 are coming from the RME, which in turn receives audio from the Lola PC. If you are connected to the Videoroom or another Lola PC through Lola, you should see levels on these channels.
-
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_10_from_RME.jpg" width="400" height="300" />
-
-3. Select buses 9-16 and ensure that all the faders are turned up. These buses are the sound going out to the RME, which in turn sends to the Lola PC. Select Bus 11 (the third channel in the bus section), press Fader Flip and then turn up and unmute channels 1-7. These channels are now going out to the RME and in turn to Lola.
-
-<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_11_to_RME.jpg" width="400" height="300" />
-
-<br/><br/>
-
-***
-
-# Audio Routing Flowchart
+Below is the physical audio routing within the Portal. Please note this is does not include the routing within the Midas mixer i.e., which physical inputs go to which input channels and buses go to which physical outputs etc. This routing is part of the Midas scene, and therefore for most common use cases such as Zoom and LOLA, you do not need to change these settings.
 
 ![Flow Chart Audio Routing Portal](https://user-images.githubusercontent.com/91690966/189712335-8ab0130a-650e-4380-b2b0-7060468fce15.jpg)
 
-NOTE: This flowchart only contains the physical audio routing of the room. 
+## Setting Up Zoom and LOLA
 
+### Zoom Audio Routing
 
+The Zoom PC is connected into the Portal's audio system. On the Midas there are two dedicated channels each for both sending to and receiving from Zoom.
 
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_6_from_Zoom.jpg" width="400" height="300" />
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_8_ToZoom_inputs_up_fader_flip.jpg" width="400" height="300" />
 
+* **Input channels 23-24 are received from Zoom.** On the default Midas scene these will be lit red and labeled 'FromZoom'. Send these channels to the main speakers by selecting either channel using the 'SEL' button and pressing Main Stereo in the Main Bus section. Inputs 23-24 are linked by default, therefore any action you perform on one will be mirrored on the other.
 
+* **Buses 1-2 are sent to Zoom.** On the default Midas scene these will be lit red and labeled 'ToZoom'. Press the Fader Flip button and select one of these channels. You can adjust the sliders in the inputs to send channels to Zoom. In most scenarios you will want to send Channels 1-7 (the room microphones and minijack) to Zoom. Buses 1-2 are linked by default, therefore any action you perform on one will be mirrored on the other.
 
+### LOLA Audio Routing
+
+The LOLA PC is connected into the Portal's audio system. There are 8 dedicated send channels and 8 dedicated receive channels for the LOLA PC.
+
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_10_from_RME.jpg" width="400" height="300" />
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_11_to_RME.jpg" width="400" height="300" />
+
+* Inputs 9-16 are received from the LOLA PC. On the default Midas scene these will be lit turquoise and labeled 'FromRME'. You can route these inputs as you would any other received channels. Unlike Zoom, each input is independent, therefore you must set the levels/routing of each separately.
+
+* Outputs 1-8 (via buses 1-8) are sent to the LOLA PC. On the default Midas scene these will be lit turquoise and labelled 'ToRME'. You can route any received audio to these outputs. Unlike Zoom, each output is independent, therefore you must set the levels/routing of each separately.
+
+**Note:** in order to use the LOLA PC with the Midas, you must also turn on the RME audio interface and the SSL, both of which are located in the rack to the right of the Midas. To switch them on, press the switch on the extension cord located in the bottom of the rack.
+
+<img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_9_rme_ssl_power_strip.jpg" width="400" height="300" />
 
 # Video Routing Setup
 
