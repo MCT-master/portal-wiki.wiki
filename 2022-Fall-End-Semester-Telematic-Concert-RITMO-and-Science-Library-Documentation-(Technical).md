@@ -20,6 +20,8 @@ Emin was playing electro-drums and ney while Nino was singing and playing guitar
 ### Audio Routing & Setup
 As this was the "front of house" node for the performance, the audio routing at the Science Library was necessarily extensive.  Audio sources included stereo lines from the e-drums, electric piano and effected Ney flute, mono signals for lead vocal and the DI guitar, as well as two separate stereo feeds from LOLA carrying each of the remote performers.  The latter meant that the FOH technician had level control over each of the remote sources separately.  The main feed from the FOH mixing desk was patched into the Science Library's PA system which also fed the livestream.  Masoud's signal from LOLA was also sent to a pair of monitors on stage to create an "extended stereo" playback for the acousmatic "tape" improvisation.  Two monitor mixes were also made from the FOH desk.  One a standard fold back mix sent to a wedge monitor on-stage and one sending a mix of the local sound sources back through LOLA a stereo signal for the remote performers to monitor.
 
+![SciLab Plot](https://user-images.githubusercontent.com/111791706/205689135-be6efcf8-2048-41d6-96fb-6a258ec26578.jpg)
+
 # RITMO
 
 ![RITMO_instruments](https://user-images.githubusercontent.com/83730307/204110792-30e930b3-f8e9-40bf-9dd1-f620d8afce5a.jpg)
