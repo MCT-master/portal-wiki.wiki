@@ -25,7 +25,7 @@ A full audio routing diagram can be found below.
     * 8 speakers of spatial audio array
     * RME audio interface and SSL connected to the LOLA PC
 * **Other**
-    * Logitech Group video conferencing system (connected to Zoom PC)
+    * Logitech Group video conferencing system (connected to Zoom PC) for backup (see 
 
 ## Starting Up Audio in the Portal
 
@@ -116,8 +116,9 @@ The LOLA PC is connected to the Portal's audio system. There are 8 dedicated sen
     * Ensure the main stereo Genelec speakers are switched on.
     * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
 
-* **The MIDAS malfunctions in another way.
+* **The MIDAS malfunctions in another way.**
     * The default MIDAS preset (scene) for Zoom is called  “MCT-PORTAL-2022”. Reload this scene by clicking the View button on the right of the console, scroll over to scenes, select the scene and hit load. You can check the wiki page for the MIDAS32 for more detailed information [here](https://github.com/MCT-master/portal-wiki/wiki/2021-Fall-Midas-M32-documentation).
+    * You can use the Logitech system for backup if the MIDAS fails to deliver completely. It is a remote system that has a speaker and two microphones directly connected to the Zoom PC. You can find it right under the NEC TV's. In the Zoom Room settings, change the speaker and microphone device to 'Logi Group Speakerphone' and enter the room passcode in order to use it. Do not forget to change it back after you used it to make life easier for troubleshooting the next time. 
 
 
 
