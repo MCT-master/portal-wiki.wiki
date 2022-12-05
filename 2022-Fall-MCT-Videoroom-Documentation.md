@@ -166,7 +166,7 @@ Additionally, auxiliary send outputs 1-4 are sent to RME inputs 5-8, respectivel
 ### Sending and Receiving Audio via Zoom
 The Zoom computer in the Videoroom is connected to the Zoom computer in the Portal via a conventional computer network for sending and receiving audio and video between the rooms.
 
-The configuration for sending and receiving audio over Zoom has been limited to one stereo signal (the stereo inputs and outputs on the Zoom computers). Demarcation stickers on the mixer illustrate the signal flow.
+The configuration for sending and receiving audio over Zoom has been limited to one stereo signal. Demarcation stickers on the mixer illustrate the signal flow.
 
 #### Setting up Zoom
 1. Make sure you are connected to the Zoom room
@@ -202,7 +202,7 @@ A total of 8 channels have been configured for transmitting audio over LoLa betw
 Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6'. The remaining 4 channels can be sent via LoLa over RME inputs 5-8 utilizing auxiliary sends 1-4 on the mixer as described above.
 
 #### Receiving Audio
-Audio sent from the LoLa computer in the Portal (or other remote LoLa computer) is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
+Audio sent from the LoLa computer in the Portal is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
 
 In addition to the general precautions given regarding feedback above, additional care must be taken when sending and receiving audio via LoLa simultaneously to ensure that mixer channels 25-32 assignment buttons '3-4' or '5-6' are NOT pressed.
 
