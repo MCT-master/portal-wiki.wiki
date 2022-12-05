@@ -237,14 +237,11 @@ If you're having any trouble with either sending or receiving audio please make 
 
 ## Audio Routing Diagram
 
-![DungeonAudioRouting](https://user-images.githubusercontent.com/102367688/189319004-38766d7b-74bb-4fe4-a15d-74c3c0efc52c.JPG)
+![DungeonAudioRouting](https://user-images.githubusercontent.com/102367688/205644216-2802b367-57ba-42f1-9a09-900bf262abb4.jpg)
 
 ## Mixer Chart 
 
-![Mixer Chart V2](https://user-images.githubusercontent.com/102367688/189322107-7619ebdc-1cda-401b-836f-8c83277e760c.jpg)
-
-
-
+![Mixer Chart V2](https://user-images.githubusercontent.com/102367688/205644502-355844c6-90d0-4f2c-9f85-097b78f82372.png)
 
 
 
