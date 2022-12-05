@@ -49,13 +49,13 @@ Start up the audio components of the Portal in the following order:
 
 ### Inputs
 
-* **Inputs 1-8** are received from the Stagebox SD8 located at the front of the room, and contain the most frequently used cables and microphones in the room.
+* **Inputs 1-8** receive from the Stagebox SD8 located at the front of the room, and contain the most frequently used cables and microphones in the room.
     * **Inputs 1-2:** Stereo pair for the minijack cable.
     * **Inputs 3-5:** Ceiling mounted shotgun microphones. These microphones require phantom power.
     * **Inputs 6-7:** Tabletop gooseneck microphones. These microphones require phantom power.
     * **Input 8:** Not used
 
-* **Inputs 9-16** are received from the LOLA PC via the RME. These inputs allow us to receive up to 8 channels of low-latency audio through the LOLA network.
+* **Inputs 9-16** receive from the LOLA PC via the RME. These inputs allow us to receive up to 8 channels of low-latency audio through the LOLA network.
 
 * **Inputs 17-24** contain only the audio received from the LOLA PC.
     * **Inputs 17-22:** Not used
@@ -88,13 +88,13 @@ The Zoom PC is connected into the Portal's audio system. On the Midas there are 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_6_from_Zoom.jpg" width="400" height="300" />
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_8_ToZoom_inputs_up_fader_flip.jpg" width="400" height="300" />
 
-* **Input channels 23-24 are received from Zoom.** On the default Midas scene these will be lit red and labeled 'FromZoom'. Send these channels to the main speakers by selecting either channel using the 'SEL' button and pressing Main Stereo in the Main Bus section. Inputs 23-24 are linked by default, therefore any action you perform on one will be mirrored on the other.
+* **Input channels 23-24 receive from Zoom.** On the default Midas scene these will be lit red and labeled 'FromZoom'. Send these channels to the main speakers by selecting either channel using the 'SEL' button and pressing Main Stereo in the Main Bus section. Inputs 23-24 are linked by default, therefore any action you perform on one will be mirrored on the other.
 
 * **Buses 1-2 are sent to Zoom.** On the default Midas scene these will be lit red and labeled 'ToZoom'. Press the Fader Flip button and select one of these channels. You can adjust the sliders in the inputs to send channels to Zoom. In most scenarios you will want to send Channels 1-7 (the room microphones and minijack) to Zoom. Buses 1-2 are linked by default, therefore any action you perform on one will be mirrored on the other.
 
 ### LOLA Audio Routing
 
-The LOLA PC is connected into the Portal's audio system. There are 8 dedicated send channels and 8 dedicated receive channels for the LOLA PC.
+The LOLA PC is connected to the Portal's audio system. There are 8 dedicated send channels and 8 dedicated receive channels for the LOLA PC.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_10_from_RME.jpg" width="400" height="300" />
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_11_to_RME.jpg" width="400" height="300" />
