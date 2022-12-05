@@ -58,7 +58,9 @@ The performers and their instruments were as follows:
 
 ## DAW Audio routing
 
-We used 2 laptops to process sound before it was send out to the mixing desk. 
+We used 2 laptops to process sound before it was send out to the mixing desk.
+
+* Jack's violin mic was connected to his laptop via a Focusrite Scarlett 2i2 audio interface. The audio was routed into an audio track in Ableton Live, and processed using Arturia Chorus JUN-6 chorus plugin and Valhalla Supermassive reverb/delay plugin.
 
 ## Setlist
 
