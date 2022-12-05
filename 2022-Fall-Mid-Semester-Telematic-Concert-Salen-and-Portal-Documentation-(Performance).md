@@ -56,13 +56,18 @@ The performers and their instruments were as follows:
 
 ![concert](https://user-images.githubusercontent.com/35567351/194752616-f94ee4fe-9179-4c56-a011-efd9d250962f.jpg)
 
+## DAW Audio routing
+
+We used 2 laptops to process sound before it was send out to the mixing desk. 
+
 ## Setlist
 
-The music we have prepared for this performance was four instrumental, semi-improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group. The pieces will be played in the following order:
-- _Have You Ever Seen a Supernova_ - led by Alex, based on a compositional idea from Alex
-- _Arpeggio_ - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one), based on a compositional idea from Kristian
-- _Lord of the Rings_ main theme leading into _Nazgul Theme_ - led by Christian and Jack, composed by Howard Shore
-- _prog 1 - [Cmaj7, C#m7(add4)]_, led by Iosif, _prog 2 - [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]_ - led by Christian, based on a compositional idea from Iosif
+The music we have prepared for this performance was four instrumental, semi-improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group. Piece 1, 2 and 4 are original compositions, whereas piece 3 is an interplay between two themes from Howard Shore's score for Lord of the Rings. The pieces will be played in the following order:
+
+- **_Have You Ever Seen a Supernova_** - led by Alex, based on a compositional idea from Alex
+- **_Arpeggio_** - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one), based on a compositional idea from Kristian
+- **_Lord of the Rings_ main theme into _Nazgul Theme_** - led by Christian and Jack, composed by Howard Shore
+- **_prog 1 - [Cmaj7, C#m7(add4)]_**, led by Iosif, **_prog 2 - [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]_** - led by Christian, based on a compositional idea from Iosif
 
 Christian also had the role as "konferansier" and explained the concept of the concert to the audience.
 ![konferansier](https://user-images.githubusercontent.com/35567351/194752605-1b65d6c3-aeda-451e-a1d1-b913101fa4e5.jpg)
