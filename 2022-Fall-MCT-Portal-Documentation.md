@@ -51,8 +51,8 @@ Start up the audio components of the Portal in the following order:
 
 * **Inputs 1-8** are received from the Stagebox SD8 located at the front of the room, and contain the most frequently used cables and microphones in the room.
     * **Inputs 1-2:** Stereo pair for the minijack cable.
-    * **Inputs 3-5:** Ceiling mounted shotgun microphones
-    * **Inputs 6-7:** Tabletop gooseneck microphones
+    * **Inputs 3-5:** Ceiling mounted shotgun microphones. These microphones require phantom power.
+    * **Inputs 6-7:** Tabletop gooseneck microphones. These microphones require phantom power.
     * **Input 8:** Not used
 
 * **Inputs 9-16** are received from the LOLA PC via the RME. These inputs allow us to receive up to 8 channels of low-latency audio through the LOLA network.
@@ -106,6 +106,15 @@ The LOLA PC is connected into the Portal's audio system. There are 8 dedicated s
 **Note:** in order to use the LOLA PC with the Midas, you must also turn on the RME audio interface and the SSL, both of which are located in the rack to the right of the Midas. To switch them on, press the switch on the extension cord located in the bottom of the rack.
 
 <img src="https://github.com/MCT-master/mct-master.github.io/blob/8709dd441a3642d406ac932a4d2175844d5f98e7/assets/image/2022_09_12_jackeh_9_rme_ssl_power_strip.jpg" width="400" height="300" />
+
+## Troubleshooting
+
+* I do not see any levels on the Midas from the microphones
+    * Ensure the Stagebox at the back of the room is switched on. This is required for the micrphones to be received at the Midas.
+    * Make sure +48V phantom power is on the shotgun and tabletop microphones. You can check this by selecting each mic with its corresponding 'SEL' button and pressing the +48V button in the left-most section of the top panel.
+* I see levels in the mixer but I don't hear anything in the room.
+    * Ensure the main stereo Genelec speakers are switched on.
+    * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
 
 # Video Routing Setup
 
