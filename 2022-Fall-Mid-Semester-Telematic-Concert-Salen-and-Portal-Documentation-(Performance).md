@@ -2,16 +2,18 @@ You can find the important information about how we performed our first network 
 
 You can watch the full concert on the MCT YouTube channel at this link: https://youtu.be/IGkU3uVhr88
 
-## Concert Setup
+# Concert Setup
 
 The performers and instruments were as follows:
-* Christian - Nord Stage electric piano with sustain pedal
+* Christian - Nord Stage electric piano with sustain pedal*
 * Jack - Acoustic violin run through Arturia Chrous JUN-6 and Valhalla Supermassive plugins in Ableton Live
 * Iosif - Electric guitar run through effects and amplifier simulation in Cubase
 * Alex - Akai MPC + MIDI keyboard + effects pedals
 * Kristian - Arturia Microbrute synth & E-Drums.
 
-### Portal stage plot:
+*We originally planned to use the Yamaha grand piano in Salen. However, we found that this was tuned slightly away from A=440Hz, therefore we used the Nord Stage electric piano instead.
+
+## Portal stage plot:
 - Violin and electric guitar on stage
 - Lola feed from Salen on Sony TV facing performers
 - Ximea camera behind and over the TV, facing towards Portal performers
@@ -19,7 +21,7 @@ The performers and instruments were as follows:
 <img src="https://user-images.githubusercontent.com/35567351/194747641-cf2bec42-3008-4d32-b2e9-1383eac26bdd.jpg"/>
 <br/>
 
-#### Salen stage plot:
+## Salen stage plot:
 - Piano, Akai MPC, MIDI Keyboard, Effect pedals and e-drums on stage
 - Portal performers projected behind using large projection screen included in NMP kit
 - Ximea camera facing towards performers (this feed was not visible to the performers)
@@ -27,7 +29,7 @@ The performers and instruments were as follows:
 <img src="https://user-images.githubusercontent.com/35567351/194747651-74b1a647-e5c2-4c5d-9a63-3d87537202e7.jpg"/>
 
 
-### Rehearsal Plan
+## Rehearsal Plan
 
 * 22.09.22 - First rehearsal 
     * We gathered together and discussed what we like to play, who will be the konferansier etc. We also held the first rehearsal, sharing musical ideas to begin building up our setlist.
@@ -42,9 +44,9 @@ The performers and instruments were as follows:
 
 <img src="https://user-images.githubusercontent.com/35567351/194751731-6c84806d-0b00-4ba2-ad83-d1a0fd678a27.jpg"/>
 
-## Concert
+# Concert
 
-### Schedule
+## Schedule
 - 10.00 - Meet at Salen & Portal
 - 10.30 - Sound/network check
 - 12.00 - Doors open
@@ -54,24 +56,26 @@ The performers and instruments were as follows:
 
 ![concert](https://user-images.githubusercontent.com/35567351/194752616-f94ee4fe-9179-4c56-a011-efd9d250962f.jpg)
 
+## Setlist
+
 The music we have prepared for this performance was four instrumental, improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group.  The pieces will be played in the following order:
-- “Have You Ever Seen a Supernova” - led by Alex
-- “Arpeggio” - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one)
-- Lord of the Rings main theme leading into Nazgul theme - led by Christian and Jack
-- “prog 1 - [Cmaj7, C#m7(add4)], prog 2 -  - Lead by Iosif [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]” - led by Christian
+- _Have You Ever Seen a Supernova_ - led by Alex
+- _Arpeggio_ - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one)
+- _Lord of the Rings_ main theme leading into _Nazgul Theme_ - led by Christian and Jack
+- _prog 1 - [Cmaj7, C#m7(add4)]_, led by Iosif, _prog 2 - [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]_ - led by Christian
 
 Christian also had the role as "konferansier" and explained the concept of the concert to the audience.
 ![konferansier](https://user-images.githubusercontent.com/35567351/194752605-1b65d6c3-aeda-451e-a1d1-b913101fa4e5.jpg)
 
-## Challenges & Takeaways
+# Challenges & Takeaways
 
-### Streaming to YouTube
+## Streaming to YouTube
 
 - The latency in YouTube was higher than the Lola, therefore from the audience point of view the sound was clearly coming several seconds after the video. It meant that the YouTube audience saw the violin starting to play and then heard the sound of the violin several seconds later.
 
 - The sound was lost after the concert started on YouTube and we still don't know the root cause; however it could be something we did and muted ourselves by mistake. However, we are able to restore the sound as Olve recorded a multitrack of the whole concert.
 
-### Reflections
+## Reflections
 
 - Latency was imperceptible during both the final rehearsal and during the concert, and it always felt like playing in the same room.
 - It was difficult to communicate verbally during the final rehearsal. If one of us had something to say we needed to give that microphone priority and pause the rehearsal, which overall slowed us down and made the rehearsal less efficient. A dedicated talkback microphone in the Portal may have helped with this.
