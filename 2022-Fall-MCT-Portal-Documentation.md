@@ -121,7 +121,7 @@ The LOLA PC is connected to the Portal's audio system. There are 8 dedicated sen
     * Ensure the main stereo Genelec speakers are switched on.
     * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
 
-* ** I hear feedback on the main speakers or on my laptop speakers.**
+* **I hear feedback on the main speakers or on my laptop speakers.**
     * Make sure you mute your laptop speakers and microphone in the Zoom room to avoid feedback loops.
 
 * **The MIDAS malfunctions in another way.**
