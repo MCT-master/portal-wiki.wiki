@@ -79,7 +79,7 @@ Start up the audio components of the Portal in the following order:
 
 ## Physical Audio Routing Diagram
 
-Below is the physical audio routing within the Portal. Please note this is does not include the routing within the Midas mixer i.e., which physical inputs go to which input channels and buses go to which physical outputs etc. This routing is part of the Midas scene, and therefore for most common use cases such as Zoom and LOLA, you do not need to change these settings.
+Below is the physical audio routing within the Portal. Please note this is does not include the routing within the Midas mixer i.e., which physical inputs go to which input channels and buses go to which physical outputs etc. This routing is part of the Midas scene, and therefore for most common use cases such as Zoom and LOLA, you do not need to change these settings. The Logitech systm is also not included (connected to the Zoom PC via mini jack).
 
 ![Flow Chart Audio Routing Portal](https://user-images.githubusercontent.com/91690966/189712335-8ab0130a-650e-4380-b2b0-7060468fce15.jpg)
 
@@ -116,9 +116,13 @@ The LOLA PC is connected to the Portal's audio system. There are 8 dedicated sen
 * **I do not see any levels on the Midas from the microphones**
     * Ensure the Stagebox at the back of the room is switched on. This is required for the micrphones to be received at the Midas.
     * Make sure +48V phantom power is on the shotgun and tabletop microphones. You can check this by selecting each mic with its corresponding 'SEL' button and pressing the +48V button in the top left section of the top panel, labelled CONFIG/PREAMP.
+
 * **I see levels in the mixer but I don't hear anything in the room.**
     * Ensure the main stereo Genelec speakers are switched on.
     * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
+
+* ** I hear feedback on the main speakers or on my laptop speakers.**
+    * Make sure you mute your laptop speakers and microphone in the Zoom room to avoid feedback loops.
 
 * **The MIDAS malfunctions in another way.**
     * The default MIDAS preset (scene) for Zoom is called  “MCT-PORTAL-2022”. Reload this scene by clicking the View button on the right of the console, scroll over to scenes, select the scene and hit load. You can check the wiki page for the MIDAS32 for more detailed information [here](https://github.com/MCT-master/portal-wiki/wiki/2021-Fall-Midas-M32-documentation).
