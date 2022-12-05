@@ -116,6 +116,11 @@ The LOLA PC is connected to the Portal's audio system. There are 8 dedicated sen
     * Ensure the main stereo Genelec speakers are switched on.
     * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
 
+* **The MIDAS malfunctions in another way.
+    * The default MIDAS preset (scene) for Zoom is called  “MCT-PORTAL-2022”. Reload this scene by clicking the View button on the right of the console, scroll over to scenes, select the scene and hit load. You can check the wiki page for the MIDAS32 for more detailed information [here] (https://github.com/MCT-master/portal-wiki/wiki/2021-Fall-Midas-M32-documentation).
+
+
+
 # Video Routing Setup
 
 ## Video Equipment in Portal Room
