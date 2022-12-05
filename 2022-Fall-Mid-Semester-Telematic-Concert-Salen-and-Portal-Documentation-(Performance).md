@@ -2,9 +2,9 @@ You can find the important information about how we performed our first network 
 
 You can watch the full concert on the MCT YouTube channel at this link: https://youtu.be/IGkU3uVhr88
 
-# Concert Setup
+# Concert Preparation
 
-The performers and instruments were as follows:
+The performers and their instruments were as follows:
 * Christian - Nord Stage electric piano with sustain pedal*
 * Jack - Acoustic violin run through Arturia Chrous JUN-6 and Valhalla Supermassive plugins in Ableton Live
 * Iosif - Electric guitar run through effects and amplifier simulation in Cubase
@@ -58,11 +58,11 @@ The performers and instruments were as follows:
 
 ## Setlist
 
-The music we have prepared for this performance was four instrumental, improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group.  The pieces will be played in the following order:
-- _Have You Ever Seen a Supernova_ - led by Alex
-- _Arpeggio_ - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one)
-- _Lord of the Rings_ main theme leading into _Nazgul Theme_ - led by Christian and Jack
-- _prog 1 - [Cmaj7, C#m7(add4)]_, led by Iosif, _prog 2 - [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]_ - led by Christian
+The music we have prepared for this performance was four instrumental, semi-improvisational pieces. A theme which emerged from our first rehearsal was a general trend towards “soundtrack” feeling music. Each were lead or have originated from different members of the group. The pieces will be played in the following order:
+- _Have You Ever Seen a Supernova_ - led by Alex, based on a compositional idea from Alex
+- _Arpeggio_ - led by Kristian (clean cut afterwards, no time for applause etc, straight into next one), based on a compositional idea from Kristian
+- _Lord of the Rings_ main theme leading into _Nazgul Theme_ - led by Christian and Jack, composed by Howard Shore
+- _prog 1 - [Cmaj7, C#m7(add4)]_, led by Iosif, _prog 2 - [Emaj7, Cmaj7(b5), C#m7(add4), Ammaj7]_ - led by Christian, based on a compositional idea from Iosif
 
 Christian also had the role as "konferansier" and explained the concept of the concert to the audience.
 ![konferansier](https://user-images.githubusercontent.com/35567351/194752605-1b65d6c3-aeda-451e-a1d1-b913101fa4e5.jpg)
