@@ -2,7 +2,7 @@ This guide provides a detailed documentation of the audiovisual setup in the Por
 
 # Audio Routing Setup
 
-This section explains the audio routing within the Portal. Reference will also be made to the standard Portal scene on the Midas M32 mixer. This scene should load by default on startup, and provides a routing that works for most standard applications of the Portal, including Zoom and LOLA. Please note that alternative routing is required to use the spatial audio system.
+This section explains the audio routing within the Portal. The standard Portal scene 'MCT—Portal-2022' on the Midas M32 mixer is the reference for this wiki. This scene should load by default on startup, and provides a routing that works for most standard applications of the Portal, including Zoom and LOLA. Please note that alternative routing is required to use the spatial audio system.
 
 A full audio routing diagram can be found below.
 
