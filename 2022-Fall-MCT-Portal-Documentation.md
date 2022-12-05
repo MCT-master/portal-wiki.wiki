@@ -9,10 +9,10 @@ A full audio routing diagram can be found below.
 ## Audio Equipment in the Portal
 
 * **Mixers & boxes**
-    * Midas M32 mixer - 32 input channels, 16 output channels.
+    * Midas M32 mixer - 32 input channels, 16 output channels
     * 2 Behringer SD8 Stageboxes
         * 1 for microphone/line inputs, connected to room mics and minijack by default.
-        * 1 for spatial array output, requires dedicated audio scene within the Midas mixer.
+        * 1 for spatial array output, requires dedicated audio scene within the Midas mixer
 * **Computers**
     * Zoom PC for connecting to Zoom
     * LOLA PC for using LOLA software for network musical performances
@@ -25,7 +25,7 @@ A full audio routing diagram can be found below.
     * 8 speakers of spatial audio array
     * RME audio interface and SSL connected to the LOLA PC
 * **Other**
-    * Logitech video conferencing system (connected to Zoom PC)
+    * Logitech Group video conferencing system (connected to Zoom PC)
 
 ## Starting Up Audio in the Portal
 
@@ -109,10 +109,10 @@ The LOLA PC is connected into the Portal's audio system. There are 8 dedicated s
 
 ## Troubleshooting
 
-* I do not see any levels on the Midas from the microphones
+* **I do not see any levels on the Midas from the microphones**
     * Ensure the Stagebox at the back of the room is switched on. This is required for the micrphones to be received at the Midas.
-    * Make sure +48V phantom power is on the shotgun and tabletop microphones. You can check this by selecting each mic with its corresponding 'SEL' button and pressing the +48V button in the left-most section of the top panel.
-* I see levels in the mixer but I don't hear anything in the room.
+    * Make sure +48V phantom power is on the shotgun and tabletop microphones. You can check this by selecting each mic with its corresponding 'SEL' button and pressing the +48V button in the top left section of the top panel, labelled CONFIG/PREAMP.
+* **I see levels in the mixer but I don't hear anything in the room.**
     * Ensure the main stereo Genelec speakers are switched on.
     * Make sure the required inputs (either from the Stagebox on channels 1-7, the RME on channels 9-16 or channels 23-24 from Zoom) are being sent to the main speakers. Select the relevant channel(s) using the 'SEL' buttons and press main stereo in the top panel.
 
