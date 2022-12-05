@@ -81,6 +81,9 @@ Christian also had the role as "konferansier" and explained the concept of the c
 - The sound was lost after the concert started on YouTube and we still don't know the root cause; however it could be something we did and muted ourselves by mistake. However, we are able to restore the sound as Olve recorded a multitrack of the whole concert.
 
 ## Reflections
+
+- Looking back, the telematic setting for the final concert had little influence on the creative process. The only time we had to think outside of the box in terms of a standard concert situation was when we talked about cueing each other. We decided on giving expressive cues and looking at each other at the right moments to signal a transition, which worked flawlessly in the end due to a stable network. Apart from that, the composition process happened within one room in a classic rehearsal setting. The location of the performers was of a technical nature rather than of a telematic one. 
+
 - We were really lucky that all systems were stable so we did not need to rely on the 'Just-make-it-work' backup plan. In case somebody got sick we would have rearranged the pieces in an appropriate manner since they still work in case some or two instruments are missing. 
 
 - Before the concert, we agreed on elongating the song in case an instrument fails mid-concert. As a matter of fact, Kristian's E-drums shut down right before transitioning into part 2 of piece 1, so we managed.
