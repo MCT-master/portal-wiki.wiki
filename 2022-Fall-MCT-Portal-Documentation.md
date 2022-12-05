@@ -132,6 +132,8 @@ The LOLA PC is connected to the Portal's audio system. There are 8 dedicated sen
 
 # Video Routing Setup
 
+This section demonstrates the video connections, related information and some troubleshooting in Portal.
+
 ## Video Equipment in Portal Room
 
 ### Display
