@@ -13,19 +13,23 @@ A full audio routing diagram can be found below.
     * 2 Behringer SD8 Stageboxes
         * 1 for microphone/line inputs, connected to room mics and minijack by default.
         * 1 for spatial array output, requires dedicated audio scene within the Midas mixer
+
 * **Computers**
     * Zoom PC for connecting to Zoom
     * LOLA PC for using LOLA software for network musical performances
+
 * **Microphones & Input Cables**
     * 1 minijack cable
     * 3 ceiling mounted shotgun microphones
     * 2 tabletop gooseneck microphones
+
 * **Speakers & Outputs**
     * Stereo pair of ceiling mounted Genelec speakers
     * 8 speakers of spatial audio array
     * RME audio interface and SSL connected to the LOLA PC
+
 * **Other**
-    * Logitech Group video conferencing system (connected to Zoom PC) for backup (see 
+    * Logitech Group video conferencing system (connected to Zoom PC) for backup (see Troubleshooting)
 
 ## Starting Up Audio in the Portal
 
