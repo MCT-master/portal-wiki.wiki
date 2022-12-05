@@ -137,20 +137,10 @@ The following are the main equipment items relevant to audio routing and network
 <img src="https://user-images.githubusercontent.com/102367688/189333038-e6ce2854-5ea4-4b16-adc7-5b5ef3b70fd5.jpg" width="240px" height="340px" />
 
 
-
-## Systems Power Up
-As a general rule the mixer should be found powered on and reset whilst everything else should be found powered off, but should this not be the case make sure to turn off the L/R speakers and reset the mixer as described under 'System Shut Down and Resetting' before proceeding.
-
-With the mixer reset and powered up proceed in the following order when powering up additional equipment:
-
-1. Relevant computers (Zoom/LoLa/Mac Mini)
-2. RME Fireface 800 (If you're using LoLa)
-3. Genelec speakers
-
 ## Sending and Receiving Audio
 The mixer is the central hub for audio routing within, to, and from the Videoroom. It has 32 mic/line input channels with phantom power switchable on/off in groups of 8. Available outputs are via 2 stereo mix buses and 6 auxiliary send buses.  
 
-Input channels 1-20 are allocated to mic or line level signals connected directly to the mixer from microphones, instruments, playback devices etc. As per demarcation on the mixer the following connections represent the base configuration, whilst the remaining are free to use as desired for network performances and other applications:
+Input channels 1-20 are allocated to mic or line level signals. As per demarcation on the mixer the following connections represent the base configuration, whilst the remaining are free to use as desired for network performances and other applications:
 - Ch 1: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Shure SM7B dynamic (mixing console talkback mic)
 - Ch 7-8: &nbsp;&nbsp; Mini jack (e.g. mp3 player, line level)
 - Ch 9-10: &nbsp;Beyerdynamic MC530 (L/R room mics, phantom powered)
@@ -159,10 +149,7 @@ Input channels 1-20 are allocated to mic or line level signals connected directl
 Input channels 21-32 are allocated to line level stereo configured signals received from computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
 - Ch 21-22: From Mac Mini headphone output
 - Ch 23-24: From Zoom computer headphone output
-- Ch 25-26: From RME outputs 1-2
-- Ch 27-28: From RME outputs 3-4
-- Ch 29-30: From RME outputs 5-6
-- Ch 31-32: From RME outputs 7-8
+- Ch 25-32: From RME outputs 1-8
 
 Output buses 1-8 are allocated to sending line level stereo configured signals to computers and the RME Fireface 800 interface in the Videoroom. As per demarcation on the mixer the following connections represent the base configuration:
 - Bus 1-2: To Zoom computer audio input
@@ -212,9 +199,7 @@ A total of 8 channels have been configured for transmitting audio over LoLa betw
 4. Lastly select the number of inputs you will be using. The standard amount is 4, but the interface has up to 10 analog inputs
 
 #### Sending Audio
-Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6' (aligned with the 'RME 1 2' and 'RME 3 4' labels on the left side of the mixer), respectively. The remaining 4 channels can be sent via LoLa over RME inputs 5-8 utilizing auxiliary sends 1-4 on the mixer as described above.
-
-Aural monitoring of inputs or outputs can be done by pressing respective channel assignment button 'L/R MIX', but care must be taken not to create feedback via the speakers and microphones in the room.
+Input signals from Channels 1 - 20 are enabled for sending via LoLa over RME inputs 1/2 and 3/4 by pressing the respective channel assignment button marked '3-4' and '5-6'. The remaining 4 channels can be sent via LoLa over RME inputs 5-8 utilizing auxiliary sends 1-4 on the mixer as described above.
 
 #### Receiving Audio
 Audio sent from the LoLa computer in the Portal (or other remote LoLa computer) is received by mixer input channels 25 - 32 via RME outputs 1-8. To monitor audio received via LoLa press the respective channel assignment buttons marked 'L/R Mix' and turn up the channel faders (labeled 'RME 1 2' through 'RME 7 8'). 
@@ -233,8 +218,6 @@ As mentioned earlier the mixer should not be shut down at all, instead you shoul
    - Disengage all channel assignment buttons
    - Mute all input channels
    - You don't need to touch the trim pot at all unless you've been using it, but if you have then make sure it's is returned to it's original state
-
-**NB: Do not turn off the mixer or plug anything out**
 
 ## Troubleshooting:
 
