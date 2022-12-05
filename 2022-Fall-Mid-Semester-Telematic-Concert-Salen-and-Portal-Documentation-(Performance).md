@@ -81,10 +81,18 @@ Christian also had the role as "konferansier" and explained the concept of the c
 - The sound was lost after the concert started on YouTube and we still don't know the root cause; however it could be something we did and muted ourselves by mistake. However, we are able to restore the sound as Olve recorded a multitrack of the whole concert.
 
 ## Reflections
+- We were really lucky that all systems were stable so we did not need to rely on the 'Just-make-it-work' backup plan. In case somebody got sick we would have rearranged the pieces in an appropriate manner since they still work in case some or two instruments are missing. 
+
+- Before the concert, we agreed on elongating the song in case an instrument fails mid-concert. As a matter of fact, Kristian's E-drums shut down right before transitioning into part 2 of piece 1, so we managed.
 
 - Latency was imperceptible during both the final rehearsal and during the concert, and it always felt like playing in the same room.
+
 - It was difficult to communicate verbally during the final rehearsal. If one of us had something to say we needed to give that microphone priority and pause the rehearsal, which overall slowed us down and made the rehearsal less efficient. A dedicated talkback microphone in the Portal may have helped with this.
+
 - Learning how to communicate through Lola was very important.  However, we did have good communication thanks to the rehearsals and time we spent practicing. We had also decided who was going to cue which pieces and sections while we were rehearsing in the same room, making the transition to Lola easier.
-- We took the time to hold plenty of rehearsals together in the same room the week before the concert. This meant that the pieces worked well from the first run-through with LOLA, which minimised the amount of time required for rehearsing over the network.
+
+- We took the time to hold plenty of rehearsals together in the same room the week before the concert. This meant that the pieces worked well from the first run-through with LOLA, which minimized the amount of time required for rehearsing over the network.
+
 - Ultimately we did not execute all the marketing ideas we presented in our presentation due to time constraints. It may have helped with attracting a larger in-person audience if we had shared the event more widely with printed posters and sharing through email lists.
+
 - We were very pleased with the music we were able to create together in only three rehearsals. The pieces were varied and made good use of all the instruments we had available.
