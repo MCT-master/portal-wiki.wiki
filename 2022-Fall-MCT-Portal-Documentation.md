@@ -50,7 +50,7 @@ Start up the audio components of the Portal in the following order:
 ### Inputs
 
 * **Inputs 1-8** receive from the Stagebox SD8 located at the front of the room, and contain the most frequently used cables and microphones in the room.
-    * **Inputs 1-2:** Stereo pair for the minijack cable.
+    * **Inputs 1-2:** Stereo pair for the minijack cable. Connect your headphone out on your laptop during Zoom sessions to play audio. 
     * **Inputs 3-5:** Ceiling mounted shotgun microphones. These microphones require phantom power.
     * **Inputs 6-7:** Tabletop gooseneck microphones. These microphones require phantom power.
     * **Input 8:** Not used
