@@ -252,3 +252,9 @@ It automatically wakes up when you join a meeting. Use the remote to zoom in and
 It automatically wakes up when you join a meeting. Use the remote to zoom in and out, mirror, and change the lens angle.
 
 <img src="https://user-images.githubusercontent.com/111743166/189740008-45da41aa-0ad3-430b-a1f6-7e776fbb5b61.png" width="500" />
+
+**Meeting iPad**
+
+Lastly, you can use the iPad on the desk to start meetings. It has an interface that allows you to control several things of a meeting.
+
+<img src="https://user-images.githubusercontent.com/55641051/205773296-e1d4dea0-b2e2-45a6-b444-21ab122a6574.jpg" width="500" />
