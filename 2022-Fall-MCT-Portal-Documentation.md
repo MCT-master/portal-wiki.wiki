@@ -172,9 +172,8 @@ Before setting up a video meeting, monitors and routing devices should be turned
 
 **Turn on the projector using the main "Ceiling Speakers and Projector" switch, then by remote if necessary.**
 
+<img src="https://user-images.githubusercontent.com/55641051/205776841-58235263-23a5-407f-bd1c-1e36277479a1.jpg" width="500" />
 <img src="https://user-images.githubusercontent.com/111743166/189737704-7ecc20b8-b02b-45e2-a6ff-74fa3354063f.png" width="500" />
-<img src="https://user-images.githubusercontent.com/55641051/205776551-ed790906-d7ca-4055-927d-e0d021fa9820.jpg" width="500" />
-
 
 **Turn on the two monitors behind the mixer using the remotes.**
 
