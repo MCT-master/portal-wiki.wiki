@@ -231,7 +231,7 @@ In the portal room, four cameras can be used in video communication. Please chec
 
 As seen on the [video routing flowchart](#head01), the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [video routing flowchart](#head01).
 
-** PTZ Camera**
+**PTZ Camera**
 
 Ensure that the power switch on the backside is on.
 
@@ -241,13 +241,13 @@ Then, turn on using the remote. This camera can move over three axes. Change the
 
 <img src="https://user-images.githubusercontent.com/111743166/189739442-5746b494-0fb3-4ff5-b0c5-a9a3b80645a9.png" width="500" />
 
-** Logitech ZM 1**
+**Logitech ZM 1**
 
 It automatically wakes up when you join a meeting. Use the remote to zoom in and out, mirror, and change the lens angle.
 
 <img src="https://user-images.githubusercontent.com/111743166/189739892-86776a44-c51a-4354-bdd2-d95468c82608.png" width="500" />
 
-** Logitech Zoom Camera (Back)**
+**Logitech Zoom Camera (Back)**
 
 It automatically wakes up when you join a meeting. Use the remote to zoom in and out, mirror, and change the lens angle.
 
