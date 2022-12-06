@@ -170,9 +170,11 @@ Before setting up a video meeting, monitors and routing devices should be turned
 
 <img src="https://user-images.githubusercontent.com/111743166/189737567-2a00975b-c256-46f5-bc1f-95b07ad5faaf.png" width="500" />
 
-**Turn on the projector by using the remote.**
+**Turn on the projector using the main "Ceiling Speakers and Projector" switch, then by remote if necessary.**
 
 <img src="https://user-images.githubusercontent.com/111743166/189737704-7ecc20b8-b02b-45e2-a6ff-74fa3354063f.png" width="500" />
+<img src="https://user-images.githubusercontent.com/55641051/205776551-ed790906-d7ca-4055-927d-e0d021fa9820.jpg" width="500" />
+
 
 **Turn on the two monitors behind the mixer using the remotes.**
 
@@ -256,8 +258,18 @@ It automatically wakes up when you join a meeting. Use the remote to zoom in and
 
 If you want to add other cameras to the system, they need to either be connected to the computer or go through Logitech's system. Then' you can select your camera on the iPad. Make sure that necessary drivers are installed for that camera.
 
-### 4. Starting A Meeting
+### 5. Starting A Meeting
 
 You can use the iPad on the desk to start meetings. It has an interface that allows you to control several things of a meeting.
 
 <img src="https://user-images.githubusercontent.com/55641051/205773296-e1d4dea0-b2e2-45a6-b444-21ab122a6574.jpg" width="500" />
+
+
+## Troubleshooting
+
+In such a complex environment, it's ok if things doesn't work in your first try. Here are some troubleshooting steps on most probable scenarios.
+
+- __If the screens are not extended (but duplicated):__ Make sure that you did the video routing on the HDMI mixer correctly. Restarting may help at this pooint.
+- __If there is no internet connection on the iPad:__ The iPad is connected to the internet through an ethernet cable. Make sure that this ethernet cableis connected.
+- __If PTZ Camera doesn't start:__ Make sure that it's turned on using the remote, and it's switched using the button behind backside.
+- __If projector doesn't start:__ Make sure that the main "Projector and SPeaker Array" switch is on.
