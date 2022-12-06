@@ -226,7 +226,6 @@ Routing Zoom PC 1st screen to both NEC TV and Sony TV, Zoom PC 2nd screen to the
 
 ### 4. Using the Cameras
 
-
 In the portal room, four cameras can be used in video communication. Please check the [DIAGRAM OF THE PORTAL ROOM] to see how the cameras are connected to the system.
 
 As seen on the [video routing flowchart](#head01), the Logitech camera-1 and the webcam are connected to the Logitech Group. This device turns on automatically when the computer starts. Ensure the cables are connected as shown in the [video routing flowchart](#head01).
@@ -253,8 +252,12 @@ It automatically wakes up when you join a meeting. Use the remote to zoom in and
 
 <img src="https://user-images.githubusercontent.com/111743166/189740008-45da41aa-0ad3-430b-a1f6-7e776fbb5b61.png" width="500" />
 
-**Meeting iPad**
+**Using Other Cameras**
 
-Lastly, you can use the iPad on the desk to start meetings. It has an interface that allows you to control several things of a meeting.
+If you want to add other cameras to the system, they need to either be connected to the computer or go through Logitech's system. Then' you can select your camera on the iPad. Make sure that necessary drivers are installed for that camera.
+
+### 4. Starting A Meeting
+
+You can use the iPad on the desk to start meetings. It has an interface that allows you to control several things of a meeting.
 
 <img src="https://user-images.githubusercontent.com/55641051/205773296-e1d4dea0-b2e2-45a6-b444-21ab122a6574.jpg" width="500" />
