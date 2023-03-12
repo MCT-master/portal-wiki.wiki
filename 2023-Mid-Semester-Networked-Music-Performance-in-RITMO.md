@@ -1,6 +1,31 @@
 # Introduction
 
+This wiki page details our technical setup in the RITMO motion capture lab for our mid-semester telematic performance as part of MCT4025. For this performance we worked with local students from the Edvard Munch videregående skole's jazz ensemble. The concert was split between Salen at IMV and the FourMs motion capture lab at RITMO. The RITMO team was as follows:
+
+- **Alex Wastnidge** - audio engineering
+- **Emin Memis** - setup and livestreaming (split between Salen and RIMTO)
+- **Masoud Niknafs** - setup and audience liaison
+- **Jack Hardwick** - video and network
+
+The ensemble was split between Salen and RITMO, while Salen acted as the front-of-house location. The following musicians were located at RITMO:
+
+- 2 trumpets
+- Electric guitar
+- Bass guitar
+
 # Technical Setup
+
+For this performance we used the portable NMP kits which are designed to work over the LOLA network. You can learn more about the LOLA kits [here](https://github.com/MCT-master/NMP-Portable-Kits/wiki). 
+
+We tracked each instrument separately to their own input channel on the Yamaha mixer included in the kit. The trumpets were recorded using one Shure SM57 dynamic microphone each, while the electric guitar was amplified through a Vox guitar amp, which was in turn recorded using a Sennheiser e609 condenser microphone. The bass guitar was connected to the mixer via a DI box.
+
+The audio was passed back to Salen as 2 stereo channels. Bass and guitar were left and right respectively on the first stereo channel, while the trumpets comprised the second stereo channel.
+
+Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.
+
+The full list of required equipment was as follows:
+
+
 
 # Stage Plot
 
