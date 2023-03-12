@@ -1,13 +1,15 @@
 # Introduction
 
-This wiki page details our technical setup in the RITMO motion capture lab for our mid-semester telematic performance as part of MCT4025. For this performance we worked with local students from the Edvard Munch videregående skole's jazz ensemble. The concert was split between Salen at IMV and the FourMs motion capture lab at RITMO. The RITMO team was as follows:
+This wiki page details our technical setup in the RITMO motion capture lab for our mid-semester telematic performance on Tuesday 7 March 2023 as part of MCT4025. For this performance we worked with local students from the Edvard Munch videregående skole's jazz ensemble. The concert was split between Salen at IMV and the FourMs motion capture lab at RITMO. We set up the equipment, completed a soundcheck, and measured network latency on Monday 6 March. We were able to leave our equipment set up in the RITMO lab overnight, meaning that we only had to restart the system on the day of the concert.
+
+The RITMO team was as follows:
 
 - **Alex Wastnidge** - audio engineering
 - **Emin Memis** - setup and livestreaming (split between Salen and RIMTO)
 - **Masoud Niknafs** - setup and audience liaison
 - **Jack Hardwick** - video and network
 
-The ensemble was split between Salen and RITMO, while Salen acted as the front-of-house location. The following musicians were located at RITMO:
+The ensemble was split between Salen and RITMO. Salen acted as the front-of-house location, while RITMO was the remote location. The following musicians were located at RITMO:
 
 - 2 trumpets
 - Electric guitar
@@ -15,7 +17,9 @@ The ensemble was split between Salen and RITMO, while Salen acted as the front-o
 
 # Technical Setup
 
-For this performance we used the portable NMP kits which are designed to work over the LOLA network. You can learn more about the LOLA kits [here](https://github.com/MCT-master/NMP-Portable-Kits/wiki). 
+## Audio and Monitoring
+
+For this performance we used the portable NMP kits which are designed to work over the LOLA network. You can find out more about the LOLA kits [here](https://github.com/MCT-master/NMP-Portable-Kits/wiki).
 
 We tracked each instrument separately to their own input channel on the Yamaha mixer included in the kit. The trumpets were recorded using one Shure SM57 dynamic microphone each, while the electric guitar was amplified through a Vox guitar amp, which was in turn recorded using a Sennheiser e609 condenser microphone. The bass guitar was connected to the mixer via a DI box.
 
@@ -23,7 +27,19 @@ The audio was passed back to Salen as 2 stereo channels. Bass and guitar were le
 
 Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.
 
-We used the included Ximea camera in the NMP kit and mounted it to a Manfrotto tripod which we aquired from the RITMO motion capture lab. The camera was pointed towards the musicians such that they were all in frame. We connected two external displays to the PC in the NMP kit: the gaming monitor included in the kit, and a mounted Sony 4k TV from the RITMO lab. The gaming monitor was the primary display for the technicians and was used to monitor network performance during soundcheck and the concert. The TV was used a secondary display and was placed behind the Ximea camera and facing towards the performers. We placed both camera feeds (local and from Salen) on the TV, which allowed the performers to see both themselves and the Salen performers.
+## Video
+
+We used the included Ximea camera in the NMP kit and mounted it to a Manfrotto tripod which we aquired from the RITMO motion capture lab. The camera was placed in front of the musicians such that they were all in frame. We took time to ensure a suitable camera placement and stage design, as this camera feed was projected behind the Salen performers and therefore visible to the audience.
+
+We connected two external displays to the PC in the NMP kit: the gaming monitor included in the kit, and a mounted Sony 4k TV from the RITMO lab. The gaming monitor was the primary display for the technicians and was used to monitor network performance during soundcheck and the concert. The TV was used a secondary display and was placed behind the Ximea camera and facing towards the performers. We placed both camera feeds (local and from Salen) on the TV, which allowed the performers to see both themselves and the Salen performers.
+
+## Network Setup
+
+We connected the PC in the NMP kit to the LOLA network using the wall-mounted ethernet port located in the corner of the control room at the RITMO lab. There are 2 ethernet ports on the wall in this room - the one on the right is connected to the LOLA network.
+
+We changed the IP address of the PC manually to that listed in the help .txt file on the computer, and ensured that the PC's firewall was turned off. With these steps completed, we were immediately able to connect to the team in Salen over the LOLA network.
+
+## Full Equipment List
 
 The full list of required equipment was as follows:
 
@@ -41,7 +57,11 @@ The full list of required equipment was as follows:
 | Microphone stand                                                                | 3            | No                      | From IMV                 |
 | Headphones                                                                      | 6            | No                      | 3 from IMV, 3 from RITMO |
 | Manfrotto tripod (for Ximea camera)                                             | 1            | No                      | From RITMO               |
+| Extension leads                                                                 | 3            | Yes (1)                 | 2 extra from RITMO       |
 
 # Stage Plot
 
 # Takeaways & Troubleshooting
+
+- We were lucky to experience few technical issues during this concert. The team in Salen measured the round-trip latency (RTT) of the system on both Monday and Tuesday and recorded results of 15ms and 17ms respectively. This falls well below the required 25-30ms threshold for latency to have a noticable effect on performability.
+- It took most of our 1-hour soundcheck to create a headphone mix that worked well for the performers. This required constant communication with the audio engineer in Salen, and therefore highlights the importance of clear and detailed communication between locations. As all 4 channels of audio that were were sending over the network were accounted by the musicians, we did not set up a microphone to use as a talkback system. However, this would have made communication between locations easier and therefore saved time during soundcheck and setup.
