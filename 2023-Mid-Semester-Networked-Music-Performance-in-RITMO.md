@@ -33,7 +33,7 @@ We used the included Ximea camera in the NMP kit and mounted it to a Manfrotto t
 
 We connected two external displays to the PC in the NMP kit: the gaming monitor included in the kit, and a mounted Sony 4k TV from the RITMO lab. The gaming monitor was the primary display for the technicians and was used to monitor network performance during soundcheck and the concert. The TV was used a secondary display and was placed behind the Ximea camera and facing towards the performers. We placed both camera feeds (local and from Salen) on the TV, which allowed the performers to see both themselves and the Salen performers.
 
-## Network Setup
+## Network
 
 We connected the PC in the NMP kit to the LOLA network using the wall-mounted ethernet port located in the corner of the control room at the RITMO lab. There are 2 ethernet ports on the wall in this room - the one on the right is connected to the LOLA network.
 
