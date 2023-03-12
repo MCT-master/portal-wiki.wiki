@@ -2,7 +2,7 @@
 
 This wiki page details our technical setup in the RITMO motion capture lab for our mid-semester telematic performance on Tuesday 7 March 2023 as part of MCT4025. For this performance we worked with local students from the Edvard Munch videregående skole's jazz ensemble. The concert was split between Salen at IMV and the FourMs motion capture lab at RITMO. We set up the equipment, completed a soundcheck, and measured network latency on Monday 6 March. We were able to leave our equipment set up in the RITMO lab overnight, meaning that we only had to restart the system on the day of the concert.
 
-The RITMO team was as follows:
+The RITMO team consisted of the following:
 
 - **Alex Wastnidge** - audio engineering
 - **Emin Memis** - setup and livestreaming (split between Salen and RIMTO)
