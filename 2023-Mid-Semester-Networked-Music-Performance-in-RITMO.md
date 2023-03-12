@@ -25,7 +25,20 @@ Each musician was provided with headphones for monitoring both their own sound a
 
 The full list of required equipment was as follows:
 
-
+| **Equipment**                                                                   | **Quantity** | **Included in NMP kit** | **Notes**                |
+|---------------------------------------------------------------------------------|--------------|-------------------------|--------------------------|
+| NMP kit in flight case (PC, mixer, RME audio interface, Mackie headphone mixer) | 1            | Yes                     |                          |
+| Ximea camera                                                                    | 1            | Yes                     |                          |
+| External gaming display                                                         | 1            | Yes                     |                          |
+| Case of computer cables (ethernet, HDMI, kettle leads, etc.)                    | 1            | Yes                     |                          |
+| Case of audio cables (XLR, jack cables)                                         | 1            | Yes                     |                          |
+| Mounted Sony 4k TV                                                              | 1            | No                      | From RITMO               |
+| Shure SM57 dynamic microphone                                                   | 2            | No                      | From IMV                 |
+| Vox guitar amplifier                                                            | 1            | No                      | From IMV                 |
+| DI box for bass guitar                                                          | 1            | No                      | From IMV                 |
+| Microphone stand                                                                | 3            | No                      | From IMV                 |
+| Headphones                                                                      | 6            | No                      | 3 from IMV, 3 from RITMO |
+| Manfrotto tripod (for Ximea camera)                                             | 1            | No                      | From RITMO               |
 
 # Stage Plot
 
