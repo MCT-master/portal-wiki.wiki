@@ -61,6 +61,8 @@ The full list of required equipment was as follows:
 
 # Stage Plot
 
+![RITMO_stage_plot](https://user-images.githubusercontent.com/83730307/224559101-f3a9aef9-1ec2-40a9-bc7c-99ee385057c3.png)
+
 # Takeaways & Troubleshooting
 
 - We were lucky to experience few technical issues during this concert. The team in Salen measured the round-trip latency (RTT) of the system on both Monday and Tuesday and recorded results of 15ms and 17ms respectively. This falls well below the required 25-30ms threshold for latency to have a noticable effect on performability.
