@@ -17,6 +17,10 @@ The ensemble was split between Salen and RITMO. Salen acted as the front-of-hous
 - Electric guitar
 - Bass guitar
 
+
+![photo_2023-03-13 21 36 45](https://user-images.githubusercontent.com/113528882/224826643-526ca561-e3a0-4d24-b5aa-8c36d2e76d3f.jpeg)
+
+
 # Technical Setup
 
 For this performance we used the portable NMP kits which are designed to work over the LOLA network. You can find out more about the LOLA kits [here](https://github.com/MCT-master/NMP-Portable-Kits/wiki).
