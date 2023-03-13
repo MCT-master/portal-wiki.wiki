@@ -33,6 +33,7 @@ The video from the performers in RITMO was streamed to one of the monitors and t
 
 The monitor with RITMO performers was places on the stage at a point which drummer and singers can see and communicate with the other performers. The vide from the projector was positioned in the middle of the stage, on a black curtain, so that the audience can have a feeling of seeing all the performers together. 
 
+![2023_03_12_henrikhs_screen](https://user-images.githubusercontent.com/102367688/224836447-27e3f97e-43ae-4930-8fcb-e67c23e51a06.jpg)
 
 ## Latency Measurements
 
