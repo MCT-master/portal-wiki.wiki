@@ -66,6 +66,11 @@ The full list of required equipment was as follows:
 | Manfrotto tripod (for Ximea camera)                                             | 1            | No                      | From RITMO               |
 | Extension leads                                                                 | 3            | Yes (1)                 | 2 extra from RITMO       |
 
+# Stage Design
+During our telematic concert, we designed a simple yet impactful stage setup using four purple LED lights placed vertically. As a team, we wanted to create a dynamic and engaging atmosphere for our audience despite the virtual setting. The placement of the lights created a nice visual effect that complemented the music and added an extra layer of depth to the performance. We worked together to ensure that the lights were properly positioned to enhance the overall experience for the audience in Salen.
+
+
+
 # Stage Plot
 
 ![RITMO_stage_plot](https://user-images.githubusercontent.com/83730307/224559101-f3a9aef9-1ec2-40a9-bc7c-99ee385057c3.png)
