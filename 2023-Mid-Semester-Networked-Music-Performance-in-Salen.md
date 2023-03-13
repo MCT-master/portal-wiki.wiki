@@ -44,7 +44,7 @@ We measured a Round Trip Latency Time of 14ms on rehearsal day and 17ms on conce
 ![Latency](https://user-images.githubusercontent.com/102367688/224832272-9afeabbd-1ce2-4b14-91a3-704f00a4bc8b.png)
 
 ## Streaming On YouTube
-The concert was streamed on YouTube using the Salen's streaming setup, which consists of two ceiling cameras, a control station, and a computer. To ensure high-quality audio, we directly connected the mixer to our streaming setup. We utilized two cameras interchangeably during the live event and carefully synced the audio and video through manual measurements on a testing stream before going live. The recording is available on YouTube at [this link](https://www.youtube.com/watch?v=A-JyaKxe4U4).
+The concert was streamed on YouTube using the Salen's streaming setup, which consists of two ceiling cameras, a control station, and a computer. To ensure high-quality audio, we directly connected the mixer to our streaming setup. We utilized two cameras interchangeably during the live event and carefully synced the audio and video through manual measurements on a testing stream before going live. We delayed the audio 385 milliseconds to sync with he video. We used OBS Studio for controlling the stream on YouTube. The recording is available on YouTube at [this link](https://www.youtube.com/watch?v=A-JyaKxe4U4).
 
 # Stage Plot
  
