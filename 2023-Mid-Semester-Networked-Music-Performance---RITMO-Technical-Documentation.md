@@ -19,9 +19,9 @@ The ensemble was split between Salen and RITMO. Salen acted as the front-of-hous
 
 # Technical Setup
 
-## Audio and Monitoring
-
 For this performance we used the portable NMP kits which are designed to work over the LOLA network. You can find out more about the LOLA kits [here](https://github.com/MCT-master/NMP-Portable-Kits/wiki).
+
+## Audio and Monitoring
 
 We tracked each instrument separately to their own input channel on the Yamaha mixer included in the kit. The trumpets were recorded using one Shure SM57 dynamic microphone each, while the electric guitar was amplified through a Vox guitar amp, which was in turn recorded using a Sennheiser e609 condenser microphone. The bass guitar was connected to the mixer via a DI box.
 
