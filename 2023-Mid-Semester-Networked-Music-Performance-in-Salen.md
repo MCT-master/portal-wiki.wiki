@@ -15,7 +15,9 @@ Once the musicians arrived we figured out we needed another monitor for the voca
 
 For capturing performers in Salen, we used Ximea MQ013CG camera which was connected to LOLA computer. We positioned the camera in the middle of the room so that all performers can be centralised in the frame. We had some problems with the color palette and had to customise color settings through Lola.
 
-For displaying the performers in RITMO, we used one high quality screen for performers.
+For displaying the performers in RITMO, we used two monitors and one projector. The video from the performers in RITMO was streamed to one of the monitors and to the projector while another monitor was used for Lola settings and monitoring the video of Salen stage. 
+
+The monitor with RITMO performers was places on the stage at a point which drummer and singers can see and communicate with the other performers. The vide from the projector was positioned in the middle of the stage, on a black curtain, so that the audience can have a feeling of seeing all the performers together. 
 
 
 
