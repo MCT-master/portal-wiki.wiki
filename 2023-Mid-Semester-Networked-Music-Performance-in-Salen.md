@@ -36,6 +36,13 @@ The monitor with RITMO performers was places on the stage at a point which drumm
 
 ## Latency Measurements
 
+We deployed a simple loopback system we already worked with in class for measuring the system’s latency on both stage days. A click track was sent via USB interface to the Salen NMP kit which sent the signal to RITMO. There it was looped back to Salen and recorded in Ableton. Another loopback was set up in the USB interface to exclude adding latency through the same. 
+
+We measured a Round Trip Latency Time of 14ms on rehearsal day and 17ms on concert day which falls well below the required 25-30ms latency threshold for performability. We worked with a 64 samples buffer size and 48k sampling rate. As a consequence, there was no need to revert back to a latency-accepting approach.
+
+![Latency](https://user-images.githubusercontent.com/102367688/224832272-9afeabbd-1ce2-4b14-91a3-704f00a4bc8b.png)
+
+
 # Stage Plot
  
 ![Salen stage plot](https://user-images.githubusercontent.com/102367688/224652227-228b2ac8-6b6b-4625-96a2-805ed3fc7600.png)
