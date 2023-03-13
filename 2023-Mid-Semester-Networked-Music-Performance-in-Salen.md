@@ -47,7 +47,10 @@ We measured a Round Trip Latency Time of 14ms on rehearsal day and 17ms on conce
  
 ![Salen stage plot](https://user-images.githubusercontent.com/102367688/224652227-228b2ac8-6b6b-4625-96a2-805ed3fc7600.png)
 
-# Takeaways
+# Takeaways and Further Improvements
 * We could've spent more time figuring out a way of sending mono channels to RITMO although our time in salen sadly got cut short because of a meeting.
+* We could think of a larger pool of monitors to use for setting up the stage correctly for a larger ensemble. Since we only had one high-speed monitor at our disposal we had to place it where the drummer was sitting, all the way on stage-left. This does not represent an ideal solution for the other musicians and could be solved by setting up another monitor or utilizing multiple smaller monitors that do not disrupt the stage’s visual integrity.
+* To make a seamless integration between performers on network and performers on stage, it could be interesting to have identical lighting setups at both locations and send the DMX signal over the network so lighting could be identical for network and stage performers.
+
 
 
