@@ -7,6 +7,13 @@ Mid Semester Networked Music Performance with Edvard Munch Vgs Students, which w
 As a main software solution to establish the video and audio connection in two locations, we used Lola, and set the Lola connection between two NPMs in Salen and RITMO. The sampling rate was 48000 HZ while the buffer size was 64.
 
 ## Audio Setup
+
+In Salen we were responsible for these instruments
+* Acoustic Drums
+* Grand Piano
+* 3 Vocals
+
+
 All audio was handled by the Midas M32 mixer present in Salen before sending it over the network to RITMO through a [LoLa Kit](https://github.com/MCT-master/NMP-Portable-Kits/wiki) Audio technicians on both sides were talking with each other constantly to find a way to get a balanced mix on both sides. The solution from the RITMO side was to send every instrument over separately as mono channels. This worked very well and made the job of balancing the outgoing audio in salen much easier.
  
 In salen we had 8 separate microphones where 4 of them were stereo-pairs used for drum overheads and piano. Therefore we decided to balance everything in the mixer before sending everything to a stereo bus and then to LoLa, this took quite a bit of time to set up. 
