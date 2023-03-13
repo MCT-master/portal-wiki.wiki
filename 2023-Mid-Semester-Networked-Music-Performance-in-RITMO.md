@@ -54,7 +54,7 @@ The full list of required equipment was as follows:
 | Case of audio cables (XLR, jack cables)                                         | 1            | Yes                     |                          |
 | Mounted Sony 4k TV                                                              | 1            | No                      | From RITMO               |
 | Shure SM57 dynamic microphone                                                   | 2            | No                      | From IMV                 |
-| Sennheiser e609 condenser microphone                                            | 2            | No                      | From IMV                 |
+| Sennheiser e609 condenser microphone                                            | 1            | No                      | From IMV                 |
 | Vox guitar amplifier                                                            | 1            | No                      | From IMV                 |
 | DI box for bass guitar                                                          | 1            | No                      | From IMV                 |
 | Microphone stand                                                                | 3            | No                      | From IMV                 |
