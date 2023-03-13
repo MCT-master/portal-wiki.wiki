@@ -43,6 +43,8 @@ We measured a Round Trip Latency Time of 14ms on rehearsal day and 17ms on conce
 
 ![Latency](https://user-images.githubusercontent.com/102367688/224832272-9afeabbd-1ce2-4b14-91a3-704f00a4bc8b.png)
 
+## Streaming On YouTube
+The concert was streamed on YouTube using the Salen's streaming setup, which consists of two ceiling cameras, a control station, and a computer. To ensure high-quality audio, we directly connected the mixer to our streaming setup. We utilized two cameras interchangeably during the live event and carefully synced the audio and video through manual measurements on a testing stream before going live. The recording is available on YouTube at [this link](https://www.youtube.com/watch?v=A-JyaKxe4U4).
 
 # Stage Plot
  
@@ -52,6 +54,4 @@ We measured a Round Trip Latency Time of 14ms on rehearsal day and 17ms on conce
 * We could've spent more time figuring out a way of sending mono channels to RITMO although our time in salen sadly got cut short because of a meeting.
 * We could think of a larger pool of monitors to use for setting up the stage correctly for a larger ensemble. Since we only had one high-speed monitor at our disposal we had to place it where the drummer was sitting, all the way on stage-left. This does not represent an ideal solution for the other musicians and could be solved by setting up another monitor or utilizing multiple smaller monitors that do not disrupt the stage’s visual integrity.
 * To make a seamless integration between performers on network and performers on stage, it could be interesting to have identical lighting setups at both locations and send the DMX signal over the network so lighting could be identical for network and stage performers.
-
-
 
