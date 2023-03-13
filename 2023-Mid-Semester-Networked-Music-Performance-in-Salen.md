@@ -12,7 +12,12 @@ All audio was handled by the Midas M32 mixer present in Salen before sending it 
 Once the musicians arrived we figured out we needed another monitor for the vocalists since we weren't sure how many there would be on stage at once. This led to some issues with the mixer and stagebox and no audio could be sent to the second monitor. We fixed this by connecting the first monitor to the second one. This would ensure all singers had adequate, although not ideal, monitoring. The other performers on stage had no issues with the monitoring situation. We wanted to use monitors and not headsets since we thought it would look better for the audience.
 
 ## Video and Streaming Setup
-TEXT
+
+For capturing performers in Salen, we used Ximea MQ013CG camera which was connected to LOLA computer. We positioned the camera in the middle of the room so that all performers can be centralised in the frame. We had some problems with the color palette and had to customise color settings through Lola.
+
+For displaying the performers in RITMO, we used one high quality screen for performers.
+
+
 
 ## Latency Measurements
 
