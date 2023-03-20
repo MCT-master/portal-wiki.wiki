@@ -14,3 +14,4 @@ We expanded the permanent setup in spring, March 2023, with 8 more speakers on s
 Speaker coordinates: 
 
 Visual: 
+![IMG_7671](https://user-images.githubusercontent.com/54307488/226323870-16c0a3cc-6f82-4cf5-ba03-d73bcc7f39e4.JPG)
