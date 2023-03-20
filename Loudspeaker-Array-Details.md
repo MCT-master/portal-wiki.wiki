@@ -1,8 +1,8 @@
-# 2022 
-In fall 2022, we set up 8 permanent Genelecs in the ceiling for two "Spatial Audio and Ambisonics" workshops during MCT4024.
+# 2021 
+In fall 2021, we set up 8 permanent Genelecs in the ceiling for two "Spatial Audio and Ambisonics" workshops during MCT4024.
 
 Details: 
-![2022-setup](https://user-images.githubusercontent.com/54307488/226321044-03bf830b-edbf-42e7-ab9f-5eed98dcff47.jpg)
+![2021-setup](https://user-images.githubusercontent.com/54307488/226321044-03bf830b-edbf-42e7-ab9f-5eed98dcff47.jpg)
 
 Visual:
 ![IMG_4426](https://user-images.githubusercontent.com/54307488/226322540-d49229b0-b105-4606-8af6-a98f6188d319.JPG)
