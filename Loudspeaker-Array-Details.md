@@ -12,8 +12,7 @@ Visual:
 We expanded the permanent setup in spring, March 2023, with 8 more speakers on stands. These additional speakers constituted an additional circle below the existing speaker circle in the ceiling. The 16-speaker array facilitated 3rd HoA ambisonics rendering. 
 
 Details: 
-[mctportal-16speaker-details-march-2023.csv](https://github.com/MCT-master/portal-wiki/files/11017394/mctportal-16speaker-details-march-2023.csv)
-
+- [mctportal-16speaker-details-march-2023.csv](https://github.com/MCT-master/portal-wiki/files/11017394/mctportal-16speaker-details-march-2023.csv)
 
 Visual: 
 ![IMG_7671](https://user-images.githubusercontent.com/54307488/226323870-16c0a3cc-6f82-4cf5-ba03-d73bcc7f39e4.JPG)
