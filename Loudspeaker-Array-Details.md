@@ -9,5 +9,8 @@ Visual:
 
 
 # 2023
-We expanded the permanent setup in spring, March 2023, with 8 more speakers on stands. This created an additional speaker circle below the ceiling speakers. The 16-speaker array facilitated 3rd HoA ambisonics rendering. 
+We expanded the permanent setup in spring, March 2023, with 8 more speakers on stands. These additional speakers constituted an additional circle below the existing speaker circle in the ceiling. The 16-speaker array facilitated 3rd HoA ambisonics rendering. 
 
+Speaker coordinates: 
+
+Visual: 
