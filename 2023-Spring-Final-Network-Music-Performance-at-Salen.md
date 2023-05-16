@@ -26,4 +26,8 @@ Routing for this performance had to allow for several requirements:
 - Monitoring remote signals via foldback
 - Sending the local sub-mix to a portable recorder
 
-To achieve this, we used both the Midas M32 mixer in Salen and the Yamaha mixer in the NMP kit.
+This diagram sets out the audio signal routing for this performance. 
+
+![dispersionplot](https://github.com/MCT-master/portal-wiki/assets/111791706/06dd9a69-cf63-47f1-afb9-12473396b3e4)
+
+The key difficulty here was allowing for a local FOH mix, sending signals over Jacktrip and monitoring all at once without creating a feedback loop.  A sub-mix, with only our local instruments had to be created on a stereo bus and sent to the NMP mixer.  This was then routed to the GROUPS on the NMP mixer.  Groups 1 & 2, containing only the local instrument sub-mix, were then sent to the inputs of the ADA8200 to be sent over Jacktrip.  Groups 3 & 4 were used to record a feed of the local instruments.  The Jacktrip monitor signal,  which is normal to inputs 15 & 16 were sent to the MAIN OUTPUTS of the NMP mixer.  This was then connected to inputs on the Midas.  In practice, we could have bypassed use of the NMP mixer and simply connected directly to the ADA8200 from the Midas.  Indeed, using two mixers made the audio routing much more complex and care had to taken to not create feedback loops within the system. However, it was practical to use many of the normalised connections in the kit, as well as being able to easily tap a second feed of the local signals from the groups for recording.  With this routing in place FOH mixes, monitor mixes and the mix sending to Jacktrip could be controlled on faders and bus sends as per normal audio engineering practice.
