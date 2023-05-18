@@ -10,11 +10,21 @@ For our final concert this semester we collaborated with composer Doug Van Nort 
 
 We performed with variety of instruments and techniques covering a wide spectral range in addition to the balance between tone and noise. Some of the instruments ran through our computers while others directly connected to the mixer, all to be routed to JackTrip.
 
+| Performer        | Instrument          |
+|------------------|---------------------|
+| Fabian           | No-Input Mixing     |
+| Aysima           | Accordion           |
+| Emin             | Ney Flute           |
+| Alex             | Electronics         |
+| Nino             | Vocal with effects  |
+| Kristian         | Experimental Guitar |
+| Kristin Nordeval | Clean Vocals        |
+
 __No-input mixing__ A no-input mixer was used. The signal from the mixer was sent out through the headphones output to a DI-box. On the midas mixer the signal was heavily limited since the no-input mixer is quite uncontrollable and is prone to suddenly jump in volume.
 
 __Accordion__
 
-__Electronics__
+__Electronics__ Alex used a small Eurorack modular synthesiser system running through delay and reverb pedals.
 
 __Vocal with effects running through Ableton__
 
