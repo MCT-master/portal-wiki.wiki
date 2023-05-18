@@ -4,14 +4,20 @@ For our final concert this semester we collaborated with composer Doug Van Nort 
 
 # Performers and Instruments
 
-We performed with variety of instruments and techniques covering a wide spectral range in addition to the balance between tone and noise. Some of the instruments run through our computers while some directly connected to the mixer, to be routed to JackTrip.
+We performed with variety of instruments and techniques covering a wide spectral range in addition to the balance between tone and noise. Some of the instruments ran through our computers while others directly connected to the mixer, all to be routed to JackTrip.
 
-__No-input mixing__
+__No-input mixing__ A no-input mixer was used. The signal from the mixer was sent out through the headphones output to a DI-box. On the midas mixer the signal was heavily limited since the no-input mixer is quite uncontrollable and is prone to suddenly jump in volume.
+
 __Accordion__
+
 __Electronics__
+
 __Vocal with effects running through Ableton__
+
 __Experimental guitar, running through Ableton?__
+
 __Ney, running through Ableton__ - We mic-ed up the Ney with a shutgun microphone and directed to the mixer with a combination of Reverb, Tremolo, Grain delay, and stereo panning effects.
+
 __Clean vocals__ - Kristin Nordeval's clean vocal input was directly routed to the mixer.
 
 
