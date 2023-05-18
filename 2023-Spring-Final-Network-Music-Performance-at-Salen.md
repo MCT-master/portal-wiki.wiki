@@ -32,13 +32,13 @@ We performed with variety of instruments and techniques covering a wide spectral
 | Kristian         | Experimental Guitar |
 | Kristin Nordeval | Vocals              |
 
-__No-input mixing__ A no-input mixer was used. The signal from the mixer was sent out through the headphones output to a DI-box. On the midas mixer the signal was heavily limited since the no-input mixer is quite uncontrollable and is prone to suddenly jump in volume.  To minimise this problem we engaged the compressor on the Midas for this channel, setting a very high ratio for it to essentially be a brick wall limiter.
+__No-input mixing__ - A no-input mixer was used. The signal from the mixer was sent out through the headphones output to a DI-box. On the midas mixer the signal was heavily limited since the no-input mixer is quite uncontrollable and is prone to suddenly jump in volume.  To minimise this problem we engaged the compressor on the Midas for this channel, setting a very high ratio for it to essentially be a brick wall limiter.
 
-__Accordion__ Was miked with a dynamic microphone 
+__Accordion__ - Was miked with a dynamic microphone 
 
-__Electronics__ Alex used a small Eurorack modular synthesiser system running through delay and reverb pedals.
+__Electronics__ - Alex used a small Eurorack modular synthesiser system running through delay and reverb pedals.
 
-__Vocal with effects running through Ableton__
+__Vocal__ -  Nino's vocal were run through an effects chain in Ableton
 
 __Guitar (Extended Techniques)__ - Kristian explored unorthodox techniques for acoustic guitar, laying the instrument flat, using a bottleneck to slide along the strings, tap the body of the instrument etc.  This was run through an effects chain in Ableton Live. Because of the low output and high noise floor of this signal, it was necessary to use an upward expander/gate to ensure the instrument did not generate background noise while not being played.
 
