@@ -18,7 +18,7 @@ We performed with variety of instruments and techniques covering a wide spectral
 | Alex             | Electronics         |
 | Nino             | Vocal with effects  |
 | Kristian         | Experimental Guitar |
-| Kristin Nordeval | Clean Vocals        |
+| Kristin Nordeval | Vocals        |
 
 __No-input mixing__ A no-input mixer was used. The signal from the mixer was sent out through the headphones output to a DI-box. On the midas mixer the signal was heavily limited since the no-input mixer is quite uncontrollable and is prone to suddenly jump in volume.
 
