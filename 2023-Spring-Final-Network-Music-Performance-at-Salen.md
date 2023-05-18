@@ -76,4 +76,5 @@ Pointing back at the performers is also two screens, one logged into the Zoom ca
 
 # Reflections
 
-Much of this project had to happen very close to the event's date.  Much practical information was only available to us after the rehearsal and technical test during thee Sunday evening prior to the event.  As such, while we prepared as much as possible 
+Much of this project had to happen very close to the event's date.  Much practical information was only available to us after the rehearsal and technical test during the Sunday evening prior to the event.  As such, while we prepared as much as possible ahead of time, the reality was we had to remain versatile and open to things changing.  The rehearsal was instrumental in trialling and troubleshooting
+our required audio routing, as well as understanding the parameters of the performance.  Despite difficulties however, we were able to successfully participate in the event without technical issue.
