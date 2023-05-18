@@ -14,7 +14,8 @@ An improvisational piece whereby all musicians responded to a variety of randomi
 
 # Latency Measurements
 
-Measurements have been done beforehand on two different jacktrip servers with a loopback. We used the same setup we had been utilizing for the other concerts.   
+Measurements have been done beforehand on two different jacktrip servers with a loopback. We used the same setup we had been utilizing for other [concerts](https://github.com/MCT-master/portal-wiki/wiki/2023-Mid-Semester-Networked-Music-Performance-in-Salen). Server 1 had a Roundtrip latency time of 188ms whereas server 2 came in on 261ms RTT. High latency times were expected and did not really affect performance since the concert and musical pieces were planned to be a latency-accepting. The final concert happened over server 1.
+
 
 
 # Performers and Instruments
