@@ -2,6 +2,10 @@
 
 For our final concert this semester we collaborated with composer Doug Van Nort as part of his intercontinental performance "Dispersionology and Other Tales"
 
+# Latency Measurements
+
+
+
 # Performers and Instruments
 
 We performed with variety of instruments and techniques covering a wide spectral range in addition to the balance between tone and noise. Some of the instruments ran through our computers while others directly connected to the mixer, all to be routed to JackTrip.
