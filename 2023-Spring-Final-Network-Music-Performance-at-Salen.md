@@ -67,4 +67,13 @@ In the below picture, it is possible to see the Midas mixer with 8 input channel
 
 # Video Routing
 
-The video element of this performance was handled predominately through a Zoom call.  For ours and our audience's needs we needed to see Doug Van Nort's conducting for the Dispersionology piece, as well as the online randomised graphical score for And Other Stories.  Be
+The video element of this performance was handled predominately through a Zoom call.  Our video feed was sent via the webcam in Salen.  For our performers' and audience's viewing needs, we needed to see Doug Van Nort's conducting for the Dispersionology piece, as well as the online randomised graphical score for And Other Stories.  As can be seen in the picture below, we were able to use the projector screen behind us to show both of these to the audience.
+
+![photo_2023-05-18_22-54-26](https://github.com/MCT-master/portal-wiki/assets/111791706/962bceef-d8cb-4e92-8465-1f367088f9c4)
+
+Pointing back at the performers is also two screens, one logged into the Zoom call from another computer to show the conducting and another showing the score via a browser.
+
+
+# Reflections
+
+Much of this project had to happen very close to the event's date.  Much practical information was only available to us after the rehearsal and technical test during thee Sunday evening prior to the event.  As such, while we prepared as much as possible 
