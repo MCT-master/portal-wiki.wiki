@@ -42,7 +42,7 @@ __Vocal__ -  Nino's vocal were run through an effects chain in Ableton
 
 __Guitar (Extended Techniques)__ - Kristian explored unorthodox techniques for acoustic guitar, laying the instrument flat, using a bottleneck to slide along the strings, tap the body of the instrument etc.  This was run through an effects chain in Ableton Live. Because of the low output and high noise floor of this signal, it was necessary to use an upward expander/gate to ensure the instrument did not generate background noise while not being played.
 
-__Ney, running through Ableton__ - We miked up the Ney with a shutgun microphone running into a laptop with Ableton Live with a combination of Reverb, Tremolo, Grain delay, and stereo panning effects.
+__Ney__ - We miked up the Ney with a shutgun microphone running into a laptop with Ableton Live with a combination of Reverb, Tremolo, Grain delay, and stereo panning effects.
 
 __Vocals__ - Kristin Nordeval's clean vocal input was directly routed to the mixer.
 
