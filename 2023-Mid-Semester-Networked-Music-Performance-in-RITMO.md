@@ -34,10 +34,7 @@ For this performance we used the portable NMP kits which are designed to work ov
 | Trumpet 1      | Shure SM57   | 3 | Group 3 |
 | Trumpet 2   | Shure SM57    | 4 | Group 4 |
 
-The audio was sent to Salen using the two stereo group outputs from the Yamaha mixer. Bass and guitar were bussed to groups 1 & 2, while the two trumpet mics to groups 3 & 4. By hard panning each instrument we were able to send all four instruments as their own isolated mono channel.  The group outputs were then connected to the first four inputs of the Behringer ADA8200 ADC.  It should be noted that currently by default the Yamaha mixers are cabled so that the network send is taken from aux sends 3 & 4, meaning that an independent mix can be sent from the mixer.  Pictures of the input and output sections of the mixer are shown below:
-
-![RITMO_Mixer_inputs](https://github.com/MCT-master/portal-wiki/assets/111791706/1cb6d080-8737-4cd8-a5e1-3d23edc210fc)![RITMO_Mixer_outputs](https://github.com/MCT-master/portal-wiki/assets/111791706/e63303fc-9390-4058-9395-55c0457b3a50)
-
+The audio was sent to Salen using the two stereo group outputs from the Yamaha mixer. Bass and guitar were bussed to groups 1 & 2, while the two trumpet mics to groups 3 & 4. By hard panning each instrument we were able to send all four instruments as their own isolated mono channel.  The group outputs were then connected to the first four inputs of the Behringer ADA8200 ADC.  It should be noted that currently by default the Yamaha mixers are cabled so that the network send is taken from aux sends 3 & 4, meaning that an independent mix can be sent from the mixer.
 
 Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.  The monitor feed was taken from aux sends 1 & 2 as is the default setup in the kits.  This was used in a stereo configuration, meaning only one monitor mix was available. This was chosen because of the amount of stereo information being received.
 
