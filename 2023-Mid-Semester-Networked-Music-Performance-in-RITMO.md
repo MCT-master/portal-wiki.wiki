@@ -31,12 +31,17 @@ For this performance we used the portable NMP kits which are designed to work ov
 | ----------- | ----------- |----------- | ----------- |
 | Bass      | DI    | 1 | Group 1 |
 | Guitar   | Sennheiserr e609  | 2 | Group 2 |
-| Horns 1      | Shure SM57   | 3 | Group 3 |
-| Horns 2   | Shure SM57    | 4 | Group 4 |
+| Trumpet 1      | Shure SM57   | 3 | Group 3 |
+| Trumpet 2   | Shure SM57    | 4 | Group 4 |
 
-The audio was sent to Salen using the two stereo group outputs from the Yamaha mixer. Bass and guitar were bussed to groups 1 & 2, while the two trumpet mics to groups 3 & 4. By hard panning each instrument we were able to send all four instruments as their own isolated mono channel.  For example, by bussing the bass to stereo groups 1 & 2 and hard panning it left, it meant the bass was only being sent through group output 1.  The group outputs were then connected to the first four inputs of the Behringer ADA8200 ADC.  It should be noted that currently by default the Yamaha mixers are cabled so that the network send is taken from aux sends 3 & 4, meaning that an independent mix can be sent from the mixer.  This is helpful for the "front of house" location, where the main faders would be used for the main mix.  In this instance though, as we were the "remote" location it was more helpful to be able to send the separated feeds from each instrument to be mixed by the main location.
+The audio was sent to Salen using the two stereo group outputs from the Yamaha mixer. Bass and guitar were bussed to groups 1 & 2, while the two trumpet mics to groups 3 & 4. By hard panning each instrument we were able to send all four instruments as their own isolated mono channel.  The group outputs were then connected to the first four inputs of the Behringer ADA8200 ADC.  It should be noted that currently by default the Yamaha mixers are cabled so that the network send is taken from aux sends 3 & 4, meaning that an independent mix can be sent from the mixer.  Pictures of the input and output sections of the mixer are shown below
 
-Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.  The monitor feed was taken from aux sends 1 & 2 as is the default setup in the kits.  This was used in a stereo configuration, meaning only one monitor mix was available. This was chosen because of the amount of stereo information (piano, drum overheads) being received.  These sounded much more pleasing and natural in the headphones in stereo than in mono.  Had we used mono headphone feeds however, that would have potentially allowed for two different headphones mixes, which is something to consider in future.
+![RITMO_Mixer_inputs](https://github.com/MCT-master/portal-wiki/assets/111791706/332f9201-7732-446d-912d-e8dca8564068)
+![RITMO_Mixer_outputs](https://github.com/MCT-master/portal-wiki/assets/111791706/e5d5810d-ac58-41fd-a6a5-b0108631530d)
+
+Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.  The monitor feed was taken from aux sends 1 & 2 as is the default setup in the kits.  This was used in a stereo configuration, meaning only one monitor mix was available. This was chosen because of the amount of stereo information being received.
+
+
 
 ## Video
 
