@@ -28,11 +28,11 @@ For this performance we used the portable NMP kits which are designed to work ov
 ## Audio and Monitoring
 
 | Instrument      | Capture | Mixer Input  | Output | 
-| ----------- | ----------- |
-| Bass      | DI    | 1 | Group 1
-| Guitar   | Sennheiserr e609  | 2 | Group 2
-| Horns 1      | Shure SM57   | 3 | Group 3
-| Horns 2   | Shure SM57    | 4 | Group 4
+| ----------- | ----------- |----------- | ----------- |
+| Bass      | DI    | 1 | Group 1 |
+| Guitar   | Sennheiserr e609  | 2 | Group 2 |
+| Horns 1      | Shure SM57   | 3 | Group 3 |
+| Horns 2   | Shure SM57    | 4 | Group 4 |
 
 The audio was sent to Salen using the two stereo group outputs from the Yamaha mixer. Bass and guitar were bussed to groups 1 & 2, while the two trumpet mics to groups 3 & 4. By hard panning each instrument we were able to send all four instruments as their own isolated mono channel.  For example, by bussing the bass to stereo groups 1 & 2 and hard panning it left, it meant the bass was only being sent through group output 1.  The group outputs were then connected to the first four inputs of the Behringer ADA8200 ADC.  It should be noted that currently by default the Yamaha mixers are cabled so that the network send is taken from aux sends 3 & 4, meaning that an independent mix can be sent from the mixer.  This is helpful for the "front of house" location, where the main faders would be used for the main mix.  In this instance though, as we were the "remote" location it was more helpful to be able to send the separated feeds from each instrument to be mixed by the main location.
 
