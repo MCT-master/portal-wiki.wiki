@@ -38,6 +38,9 @@ The audio was sent to Salen using the two stereo group outputs from the Yamaha m
 
 Each musician was provided with headphones for monitoring both their own sound and that from the musicans in Salen. The headphones were plugged into the Mackie HM-800 headphone amplifier provided as part of the NMP kit.  The monitor feed was taken from aux sends 1 & 2 as is the default setup in the kits.  This was used in a stereo configuration, meaning only one monitor mix was available. This was chosen because of the amount of stereo information being received.
 
+# Stage Plot
+
+![RITMO_stage_plot](https://user-images.githubusercontent.com/83730307/224559101-f3a9aef9-1ec2-40a9-bc7c-99ee385057c3.png)
 
 
 ## Video
@@ -78,11 +81,6 @@ During our telematic concert, we designed a simple yet impactful stage setup usi
 
 ![IMG_3538_(1)](https://user-images.githubusercontent.com/55641051/224851496-ec945d87-08b1-4945-b211-4349d97eabd6.jpg)
 
-
-
-# Stage Plot
-
-![RITMO_stage_plot](https://user-images.githubusercontent.com/83730307/224559101-f3a9aef9-1ec2-40a9-bc7c-99ee385057c3.png)
 
 # Takeaways & Troubleshooting
 
